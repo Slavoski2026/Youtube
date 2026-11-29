@@ -11,10 +11,10 @@ import { DetailProvider, useDetailLevel } from "./detail";
  * Time of day and weather. Vary these across an episode and between episodes (the user noticed every
  * video was night): night, dawn, day, sunset, overcast, storm, snow, plus dust (disaster) and space.
  */
-export type Mood = "night" | "dust" | "space" | "dawn" | "storm" | "day" | "sunset" | "overcast" | "snow";
+export type Mood = "night" | "dust" | "space" | "dawn" | "storm" | "day" | "sunset" | "overcast" | "snow" | "heat" | "mars";
 
 /** Moods drawn as a top-to-horizon linear gradient (daylight skies) rather than the radial night glow. */
-const GRADIENT: Mood[] = ["dawn", "day", "sunset", "overcast", "snow"];
+const GRADIENT: Mood[] = ["dawn", "day", "sunset", "overcast", "snow", "heat", "mars"];
 
 export type CameraSpec = {
   position: V3;
@@ -34,6 +34,8 @@ const SKY: Record<Mood, { sky: string; glow: string }> = {
   sunset: { sky: P.sunsetSky, glow: P.sunsetGlow },
   overcast: { sky: P.overcastSky, glow: P.overcastGlow },
   snow: { sky: P.snowSky, glow: P.snowGlow },
+  heat: { sky: P.heatSky, glow: P.heatGlow },
+  mars: { sky: P.marsSky, glow: P.marsGlow },
 };
 
 const CameraRig: React.FC<CameraSpec & { offset: V3 }> = ({ position, target, up, fov, offset }) => {
@@ -112,6 +114,10 @@ const Lights: React.FC<{ mood: Mood; keyDir?: V3; shadowSize?: number; shadows: 
     sunset: { hs: "#F2C8B4", hg: "#3A2A36", hi: 2.2, dc: "#FFB27A", di: 1.6, dir: [0.8, 0.32, -0.5] as V3 },
     overcast: { hs: "#C9D1DC", hg: "#454A55", hi: 2.7, dc: "#DDE4EE", di: 0.45, dir: [-0.2, 1, 0.3] as V3 },
     snow: { hs: "#E4ECF6", hg: "#8890A0", hi: 2.8, dc: "#F0F4FA", di: 0.6, dir: [0.3, 1, 0.4] as V3 },
+    // Blazing desert noon: a near-overhead white sun, short hard shadows, hot bounce from the sand.
+    heat: { hs: "#FFF2DE", hg: "#9A7A52", hi: 2.6, dc: "#FFF4DC", di: 1.9, dir: [0.25, 1, 0.3] as V3 },
+    // Mars by day: butterscotch sky light, a small cold sun, rusty ground bounce.
+    mars: { hs: "#F0C8A6", hg: "#6A3424", hi: 2.4, dc: "#FFE6CC", di: 1.35, dir: [0.65, 0.6, 0.45] as V3 },
   }[mood];
   const d = keyDir ?? cfg.dir;
   const len = Math.hypot(...d);
@@ -196,7 +202,7 @@ export const Stage: React.FC<StageProps> = ({
   const lightMood: Mood = mood === "night" && dust > 0.5 ? "dust" : mood;
   const gradient = GRADIENT.includes(mood);
   const fogColor = gradient ? mixHex(sky, glow, 0.6) : sky;
-  const starOpacity: Partial<Record<Mood, number>> = { space: 0.8, dawn: 0.25, sunset: 0.18, day: 0, overcast: 0, snow: 0, storm: 0 };
+  const starOpacity: Partial<Record<Mood, number>> = { space: 0.8, dawn: 0.25, sunset: 0.18, day: 0, overcast: 0, snow: 0, storm: 0, heat: 0, mars: 0 };
   // React context doesn't reliably cross into the R3F canvas: hand the detail level over explicitly.
   const detail = useDetailLevel();
   const hq = isHq();

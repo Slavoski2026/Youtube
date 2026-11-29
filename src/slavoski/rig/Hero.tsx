@@ -129,78 +129,154 @@ const S = (x: number, y: number, z: number) => M().makeScale(x, y, z);
 const chain = (...ms: THREE.Matrix4[]) => ms.reduce((acc, m) => acc.multiply(m), M());
 
 export type PartKind = "box" | "head" | "fist" | "ear" | "neck";
+
+/**
+ * Body proportions for evolved / alien variants on Slavoski's rig (ep. 8). Every field defaults to 1
+ * (or off), and the default shape draws exactly the original hero. Feet stay on y = 0 whatever the legs.
+ */
+export type BodyShape = {
+  /** Head scale, uniform or [x, y, z] (a tall dome is [1.3, 1.5, 1.3]). Hair and face scale with it. */
+  head?: number | V3;
+  /** Eye size multiplier. */
+  eyes?: number;
+  ears?: number;
+  /** Leg and arm length multipliers. */
+  legs?: number;
+  arms?: number;
+  /** Torso [width, height, depth] multipliers (a barrel chest is deep: [1.15, 0.95, 1.5]). */
+  torso?: V3;
+  /** Limb thickness multiplier (lanky < 1). */
+  limbs?: number;
+  /** Extra neck length in world units. */
+  neck?: number;
+  /** A heavy brow ridge (0..1), for early-human museum figures. */
+  brow?: number;
+  bald?: boolean;
+};
+
+const lerpN = (a: number, b: number, t: number) => a + (b - a) * t;
+const v3 = (x: number | V3 | undefined): V3 => (x === undefined ? [1, 1, 1] : typeof x === "number" ? [x, x, x] : x);
+/** Blend two body shapes (morphs). */
+export const lerpShape = (a: BodyShape, b: BodyShape, t: number): BodyShape => {
+  const ha = v3(a.head);
+  const hb = v3(b.head);
+  const ta = a.torso ?? [1, 1, 1];
+  const tb = b.torso ?? [1, 1, 1];
+  return {
+    head: [lerpN(ha[0], hb[0], t), lerpN(ha[1], hb[1], t), lerpN(ha[2], hb[2], t)],
+    eyes: lerpN(a.eyes ?? 1, b.eyes ?? 1, t),
+    ears: lerpN(a.ears ?? 1, b.ears ?? 1, t),
+    legs: lerpN(a.legs ?? 1, b.legs ?? 1, t),
+    arms: lerpN(a.arms ?? 1, b.arms ?? 1, t),
+    torso: [lerpN(ta[0], tb[0], t), lerpN(ta[1], tb[1], t), lerpN(ta[2], tb[2], t)],
+    limbs: lerpN(a.limbs ?? 1, b.limbs ?? 1, t),
+    neck: lerpN(a.neck ?? 0, b.neck ?? 0, t),
+    brow: lerpN(a.brow ?? 0, b.brow ?? 0, t),
+    bald: t < 0.5 ? a.bald : b.bald,
+  };
+};
+
+/** Height of the top of the head for a shape (the plain hero is ≈ 4.2). */
+export const shapeHeight = (shape: BodyShape = {}): number => {
+  const parts = heroParts(REST, SLAVOSKI, shape);
+  const head = parts.find((p) => p.name === "head")!;
+  const hs = v3(shape.head);
+  return new THREE.Vector3().applyMatrix4(head.matrix).y + DIM.headR * 1.06 * hs[1];
+};
 export type Part = { name: string; kind: PartKind; color: string; matrix: THREE.Matrix4 };
 
 /** All body parts in hero-root space (feet at y=0, facing +Z). */
-export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
+export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI, shape?: BodyShape): Part[] => {
   const d = DIM;
   const parts: Part[] = [];
   const add = (name: string, kind: PartKind, color: string, matrix: THREE.Matrix4) =>
     parts.push({ name, kind, color, matrix });
+  // Body shape (identity by default: every multiplier is exactly 1 and every offset exactly 0).
+  const L = shape?.legs ?? 1;
+  const A = shape?.arms ?? 1;
+  const [tw, th, td] = shape?.torso ?? [1, 1, 1];
+  const lw = shape?.limbs ?? 1;
+  const hs = v3(shape?.head);
+  const neck = shape?.neck ?? 0;
+  const thigh = d.thigh * L;
+  const shin = d.shin * L;
+  const upperArm = d.upperArm * A;
+  const forearm = d.forearm * A;
+  const torsoH = d.torsoH * th;
+  const torsoW = d.torsoW * tw;
+  const torsoD = d.torsoD * td;
 
-  const hips = chain(T(0, d.hipY + pose.bob, 0));
+  const hips = chain(T(0, d.hipY + (d.thigh + d.shin) * (L - 1) + pose.bob, 0));
   // Pelvis
-  add("pelvis", "box", look.jeans, chain(hips, T(0, 0.02, 0), S(1.12, 0.36, 0.64)));
+  add("pelvis", "box", look.jeans, chain(hips, T(0, 0.02, 0), S(1.12 * tw, 0.36, 0.64 * td)));
 
   // Legs
   for (const side of ["l", "r"] as const) {
     const sx = side === "l" ? 1 : -1;
     const [pitch, roll] = side === "l" ? pose.lHip : pose.rHip;
     const knee = side === "l" ? pose.lKnee : pose.rKnee;
-    const hip = chain(hips, T(sx * d.legX, -0.05, 0), R(-pitch, 0, sx * roll));
-    add(`${side}Thigh`, "box", look.jeans, chain(hip, T(0, -d.thigh / 2, 0), S(d.legW, d.thigh + 0.06, d.legD)));
-    const kneeM = chain(hip, T(0, -d.thigh, 0), R(knee, 0, 0));
-    add(`${side}Shin`, "box", look.jeans, chain(kneeM, T(0, -d.shin / 2, 0), S(d.legW * 0.96, d.shin + 0.04, d.legD * 0.96)));
-    const ankle = chain(kneeM, T(0, -d.shin, 0), R(-knee + pitch, 0, -sx * roll));
+    const hip = chain(hips, T(sx * d.legX * tw, -0.05, 0), R(-pitch, 0, sx * roll));
+    add(`${side}Thigh`, "box", look.jeans, chain(hip, T(0, -thigh / 2, 0), S(d.legW * lw, thigh + 0.06, d.legD * lw)));
+    const kneeM = chain(hip, T(0, -thigh, 0), R(knee, 0, 0));
+    add(`${side}Shin`, "box", look.jeans, chain(kneeM, T(0, -shin / 2, 0), S(d.legW * 0.96 * lw, shin + 0.04, d.legD * 0.96 * lw)));
+    const ankle = chain(kneeM, T(0, -shin, 0), R(-knee + pitch, 0, -sx * roll));
     add(`${side}Shoe`, "box", look.shoe, chain(ankle, T(0, -0.015, 0.1), S(0.5, 0.27, 0.78)));
   }
 
   // Torso
   const torso = chain(hips, R(pose.lean, pose.twist, -pose.side, "YXZ"));
-  add("torso", "box", look.jacket, chain(torso, T(0, 0.05 + d.torsoH / 2, 0), S(d.torsoW, d.torsoH, d.torsoD)));
-  add("zipper", "box", look.zipper, chain(torso, T(0, 0.05 + d.torsoH / 2 - 0.02, d.torsoD / 2 + 0.006), S(0.055, d.torsoH - 0.12, 0.02)));
-  add("hem", "box", look.jacketShade, chain(torso, T(0, 0.1, 0), S(d.torsoW + 0.02, 0.12, d.torsoD + 0.02)));
-  add("collar", "box", look.jacketShade, chain(torso, T(0, 0.05 + d.torsoH - 0.02, 0), S(0.62, 0.12, 0.5)));
-  add("neck", "neck", look.skin, chain(torso, T(0, d.torsoH + 0.12, 0)));
+  add("torso", "box", look.jacket, chain(torso, T(0, 0.05 + torsoH / 2, 0), S(torsoW, torsoH, torsoD)));
+  add("zipper", "box", look.zipper, chain(torso, T(0, 0.05 + torsoH / 2 - 0.02, torsoD / 2 + 0.006), S(0.055, torsoH - 0.12, 0.02)));
+  add("hem", "box", look.jacketShade, chain(torso, T(0, 0.1, 0), S(torsoW + 0.02, 0.12, torsoD + 0.02)));
+  add("collar", "box", look.jacketShade, chain(torso, T(0, 0.05 + torsoH - 0.02, 0), S(0.62 * tw, 0.12, 0.5 * td)));
+  add("neck", "neck", look.skin, neck > 0 ? chain(torso, T(0, torsoH + 0.12 + neck / 2, 0), S(lw, 1 + neck / 0.3, lw)) : chain(torso, T(0, torsoH + 0.12, 0)));
 
   // Arms
   for (const side of ["l", "r"] as const) {
     const sx = side === "l" ? 1 : -1;
     const [pitch, roll] = side === "l" ? pose.lShoulder : pose.rShoulder;
     const elbow = side === "l" ? pose.lElbow : pose.rElbow;
-    const sh = chain(torso, T(sx * d.shoulderX, d.shoulderY, 0), R(-pitch, 0, sx * roll));
-    add(`${side}UpperArm`, "box", look.jacket, chain(sh, T(0, -d.upperArm / 2 + 0.08, 0), S(d.armW, d.upperArm + 0.16, d.armW)));
-    const el = chain(sh, T(0, -d.upperArm, 0), R(-elbow, 0, 0));
-    add(`${side}Forearm`, "box", look.jacket, chain(el, T(0, -d.forearm / 2, 0), S(d.armW * 0.94, d.forearm + 0.06, d.armW * 0.94)));
-    add(`${side}Cuff`, "box", look.jacketShade, chain(el, T(0, -d.forearm + 0.02, 0), S(d.armW * 1.0, 0.08, d.armW * 1.0)));
-    add(`${side}Fist`, "fist", look.skin, chain(el, T(0, -d.forearm - d.fistR * 0.7, 0)));
+    const sh = chain(torso, T(sx * (d.shoulderX + (torsoW - d.torsoW) / 2 + (lw - 1) * d.armW * 0.5), d.shoulderY + (torsoH - d.torsoH), 0), R(-pitch, 0, sx * roll));
+    add(`${side}UpperArm`, "box", look.jacket, chain(sh, T(0, -upperArm / 2 + 0.08, 0), S(d.armW * lw, upperArm + 0.16, d.armW * lw)));
+    const el = chain(sh, T(0, -upperArm, 0), R(-elbow, 0, 0));
+    add(`${side}Forearm`, "box", look.jacket, chain(el, T(0, -forearm / 2, 0), S(d.armW * 0.94 * lw, forearm + 0.06, d.armW * 0.94 * lw)));
+    add(`${side}Cuff`, "box", look.jacketShade, chain(el, T(0, -forearm + 0.02, 0), S(d.armW * 1.0 * lw, 0.08, d.armW * 1.0 * lw)));
+    add(`${side}Fist`, "fist", look.skin, chain(el, T(0, -forearm - d.fistR * 0.7, 0)));
   }
 
   // Head
-  const head = chain(torso, T(0, d.headY, 0), R(-pose.headPitch, pose.headYaw, pose.headRoll, "YXZ"));
+  // A bigger head sits higher, so its chin clears the collar; the scale applies below the pivot.
+  const headLift = (torsoH - d.torsoH) + neck + (hs[1] - 1) * d.headR * 0.95;
+  const headPivot = chain(torso, T(0, d.headY + headLift, 0), R(-pose.headPitch, pose.headYaw, pose.headRoll, "YXZ"));
+  const head = chain(headPivot, S(hs[0], hs[1], hs[2]));
   add("head", "head", look.skin, head);
-  add("lEar", "ear", look.skin, chain(head, T(0.66, -0.02, -0.02)));
-  add("rEar", "ear", look.skin, chain(head, T(-0.66, -0.02, -0.02)));
+  const es = shape?.ears ?? 1;
+  add("lEar", "ear", look.skin, es !== 1 ? chain(head, T(0.66, -0.02, -0.02), S(es, es * 1.25, es * 0.6)) : chain(head, T(0.66, -0.02, -0.02)));
+  add("rEar", "ear", look.skin, es !== 1 ? chain(head, T(-0.66, -0.02, -0.02), S(es, es * 1.25, es * 0.6)) : chain(head, T(-0.66, -0.02, -0.02)));
   // Hair: cap, back, fringe, sideburns
   // Cap top sits above the head's crown (radius 0.68 × 1.06 ≈ 0.72), so no skin shows through on top.
-  add("hairCap", "box", look.hair, chain(head, T(0, 0.58, -0.04), R(-0.1, 0, 0), S(1.32, 0.36, 1.3)));
-  add("hairBack", "box", look.hair, chain(head, T(0, 0.12, -0.5), S(1.24, 0.7, 0.36)));
-  add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9, 0.2, 0.28)));
-  add("lSideburn", "box", look.hair, chain(head, T(0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
-  add("rSideburn", "box", look.hair, chain(head, T(-0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+  if (!shape?.bald) {
+    add("hairCap", "box", look.hair, chain(head, T(0, 0.58, -0.04), R(-0.1, 0, 0), S(1.32, 0.36, 1.3)));
+    add("hairBack", "box", look.hair, chain(head, T(0, 0.12, -0.5), S(1.24, 0.7, 0.36)));
+    add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9, 0.2, 0.28)));
+    add("lSideburn", "box", look.hair, chain(head, T(0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+    add("rSideburn", "box", look.hair, chain(head, T(-0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+  }
+  if (shape?.brow) add("brow", "box", look.skinShade, chain(head, T(0, 0.26, 0.56), R(0.25, 0, 0), S(0.78, 0.13 * shape.brow, 0.22)));
 
   // Face
   const e = EXPR[pose.expression];
   const faceZ = 0.625;
-  const eyeH = 0.26 * e.eyeH * (1 - pose.blink * 0.85);
+  const em = shape?.eyes ?? 1;
+  const eyeH = 0.26 * e.eyeH * (1 - pose.blink * 0.85) * em;
   for (const sx of [1, -1]) {
-    add(sx > 0 ? "lEye" : "rEye", "box", look.eyeWhite ?? P.eyeWhite, chain(head, T(sx * 0.21, 0.1, faceZ), S(0.22, eyeH, 0.06)));
+    add(sx > 0 ? "lEye" : "rEye", "box", look.eyeWhite ?? P.eyeWhite, chain(head, T(sx * 0.21 * (em > 1 ? 1 + (em - 1) * 0.35 : 1), 0.1, faceZ - (em - 1) * 0.04), S(0.22 * em, eyeH, 0.06)));
     if (pose.blink < 0.6) {
       add(
         sx > 0 ? "lPupil" : "rPupil",
         "box",
         P.pupil,
-        chain(head, T(sx * 0.21 + e.lookX, 0.09 + e.lookY, faceZ + 0.035), S(0.1 * e.pupil, 0.12 * e.pupil * (1 - pose.blink), 0.02)),
+        chain(head, T((sx * 0.21 + e.lookX) * (em > 1 ? 1 + (em - 1) * 0.35 : 1), 0.09 + e.lookY, faceZ + 0.035 - (em - 1) * 0.04), S(0.1 * e.pupil * em, 0.12 * e.pupil * (1 - pose.blink) * em, 0.02)),
       );
     }
   }
@@ -387,14 +463,19 @@ export const Hero: React.FC<{
   yaw?: number;
   scale?: number;
   look?: HeroLook;
+  /** Evolved / alien proportions (ep. 8); omit for the plain hero. */
+  shape?: BodyShape;
+  /** 0..1 self-lit glow toward `glowColor` (a luminous far-future being); keeps flat-shaded facets. */
+  glow?: number;
+  glowColor?: string;
   castShadow?: boolean;
   /** 0 = solid. >0 = see-through "ghost" Slavoski at this opacity (tinted pale blue, no shadow). */
   ghost?: number;
   /** 0..1 vanish: flash white and shrink to nothing (use with VanishPuff). */
   vanish?: number;
-}> = ({ pose = REST, position = [0, 0, 0], yaw = 0, scale = 1, look = SLAVOSKI, castShadow = true, ghost = 0, vanish = 0 }) => {
+}> = ({ pose = REST, position = [0, 0, 0], yaw = 0, scale = 1, look = SLAVOSKI, shape, glow = 0, glowColor = "#BFF4FF", castShadow = true, ghost = 0, vanish = 0 }) => {
   const { mid } = useDetail();
-  const parts = useMemo(() => drawParts(heroParts(pose, look), mid), [pose, look, mid]);
+  const parts = useMemo(() => drawParts(heroParts(pose, look, shape), mid), [pose, look, mid, shape]);
   if (vanish >= 1) return null;
   const ghostTint = (c: string) => new THREE.Color(c).lerp(new THREE.Color(P.ghost), 0.65).getStyle();
   const flash = (c: string) => new THREE.Color(c).lerp(new THREE.Color("#FFFFFF"), Math.min(1, vanish * 2)).getStyle();
@@ -437,7 +518,11 @@ export const Hero: React.FC<{
           castShadow={castShadow}
           receiveShadow
         >
-          <Flat color={p.color} />
+          {glow > 0 ? (
+            <meshLambertMaterial color={p.color} flatShading emissive={glowColor} emissiveIntensity={glow} />
+          ) : (
+            <Flat color={p.color} />
+          )}
         </mesh>
       ))}
     </group>

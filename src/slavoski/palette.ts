@@ -21,6 +21,15 @@ export const P = {
   overcastGlow: "#9AA3B0",
   snowSky: "#8592A6",
   snowGlow: "#DCE3EC",
+  /** Desert noon (white-hot horizon) and the Mars day sky (ep. 8). */
+  heatSky: "#5E9ED2",
+  heatGlow: "#FFF0D2",
+  marsSky: "#9A5A3C",
+  marsGlow: "#E8B98E",
+  marsGround: "#A8522E",
+  marsRock: "#7A3A22",
+  sand: "#E0B878",
+  sandShade: "#C89A5C",
   cloud: "#F4F6FA",
 
   // Nature
