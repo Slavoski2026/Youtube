@@ -1124,10 +1124,10 @@ export const thumbShot: ShotFn = () => {
   const cam: CameraSpec = { position: [14.6, 2.4, 17.5], target: [16.6, 7.4, 2] };
   return (
     <Shot mood="day" camera={cam} fog={[60, 400]} shadowSize={30}>
-      <BigStreet seed="hook" day lamps={false} />
+      <BigStreet seed="hook" day lamps={false} trees={false} />
       <Sky t={0} tint="day" seed="thumb" y={60} />
       <Person at={HOOK} cam={cam} t={0} lives={9} halo={0.5} size={0.3} pose={mergePose(REST, { headPitch: 0.6, expression: "alarm", lShoulder: [0.2, 0.75], rShoulder: [0.2, 0.75], lElbow: 0.3, rElbow: 0.3 })} />
-      <Safe position={[HOOK[0] + 0.3, 11.5, HOOK[2] - 0.5]} rotation={[0.15, 0.5, 0.08]} />
+      <Safe position={[HOOK[0] + 1.2, 5.7, HOOK[2] - 1.0]} rotation={[0.25, 0.6, 0.15]} />
     </Shot>
   );
 };
