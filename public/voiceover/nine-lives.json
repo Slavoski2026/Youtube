@@ -1,0 +1,1267 @@
+{
+  "slug": "nine-lives",
+  "audio": "voiceover/nine-lives.mp3",
+  "durationInSeconds": 65.77632653061225,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 100,
+      "endMs": 180,
+      "timestampMs": 140,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 220,
+      "endMs": 440,
+      "timestampMs": 330,
+      "confidence": null
+    },
+    {
+      "text": " nine",
+      "startMs": 520,
+      "endMs": 780,
+      "timestampMs": 650,
+      "confidence": null
+    },
+    {
+      "text": " lives.",
+      "startMs": 880,
+      "endMs": 1280,
+      "timestampMs": 1080,
+      "confidence": null
+    },
+    {
+      "text": " Every",
+      "startMs": 1740,
+      "endMs": 1900,
+      "timestampMs": 1820,
+      "confidence": null
+    },
+    {
+      "text": " time",
+      "startMs": 1980,
+      "endMs": 2140,
+      "timestampMs": 2060,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 2180,
+      "endMs": 2280,
+      "timestampMs": 2230,
+      "confidence": null
+    },
+    {
+      "text": " die,",
+      "startMs": 2320,
+      "endMs": 2580,
+      "timestampMs": 2450,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 2820,
+      "endMs": 2900,
+      "timestampMs": 2860,
+      "confidence": null
+    },
+    {
+      "text": " come",
+      "startMs": 2960,
+      "endMs": 3100,
+      "timestampMs": 3030,
+      "confidence": null
+    },
+    {
+      "text": " back",
+      "startMs": 3160,
+      "endMs": 3320,
+      "timestampMs": 3240,
+      "confidence": null
+    },
+    {
+      "text": " completely",
+      "startMs": 3380,
+      "endMs": 4059,
+      "timestampMs": 3720,
+      "confidence": null
+    },
+    {
+      "text": " unharmed.",
+      "startMs": 4120,
+      "endMs": 4640,
+      "timestampMs": 4380,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 4980,
+      "endMs": 5120,
+      "timestampMs": 5050,
+      "confidence": null
+    },
+    {
+      "text": " once",
+      "startMs": 5180,
+      "endMs": 5340,
+      "timestampMs": 5260,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 5380,
+      "endMs": 5500,
+      "timestampMs": 5440,
+      "confidence": null
+    },
+    {
+      "text": " ninth",
+      "startMs": 5580,
+      "endMs": 5820,
+      "timestampMs": 5700,
+      "confidence": null
+    },
+    {
+      "text": " life",
+      "startMs": 5880,
+      "endMs": 6060,
+      "timestampMs": 5970,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 6100,
+      "endMs": 6220,
+      "timestampMs": 6160,
+      "confidence": null
+    },
+    {
+      "text": " gone,",
+      "startMs": 6260,
+      "endMs": 6540,
+      "timestampMs": 6400,
+      "confidence": null
+    },
+    {
+      "text": " you're",
+      "startMs": 6980,
+      "endMs": 7140,
+      "timestampMs": 7060,
+      "confidence": null
+    },
+    {
+      "text": " gone",
+      "startMs": 7180,
+      "endMs": 7400,
+      "timestampMs": 7290,
+      "confidence": null
+    },
+    {
+      "text": " forever.",
+      "startMs": 7500,
+      "endMs": 8020,
+      "timestampMs": 7760,
+      "confidence": null
+    },
+    {
+      "text": " At",
+      "startMs": 8700,
+      "endMs": 8800,
+      "timestampMs": 8750,
+      "confidence": null
+    },
+    {
+      "text": " first,",
+      "startMs": 8920,
+      "endMs": 9260,
+      "timestampMs": 9090,
+      "confidence": null
+    },
+    {
+      "text": " humanity",
+      "startMs": 9480,
+      "endMs": 9920,
+      "timestampMs": 9700,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 9980,
+      "endMs": 10080,
+      "timestampMs": 10030,
+      "confidence": null
+    },
+    {
+      "text": " become",
+      "startMs": 10120,
+      "endMs": 10480,
+      "timestampMs": 10300,
+      "confidence": null
+    },
+    {
+      "text": " incredibly",
+      "startMs": 10520,
+      "endMs": 11240,
+      "timestampMs": 10880,
+      "confidence": null
+    },
+    {
+      "text": " reckless.",
+      "startMs": 11300,
+      "endMs": 11760,
+      "timestampMs": 11530,
+      "confidence": null
+    },
+    {
+      "text": " Extreme",
+      "startMs": 12120,
+      "endMs": 12520,
+      "timestampMs": 12320,
+      "confidence": null
+    },
+    {
+      "text": " sports",
+      "startMs": 12700,
+      "endMs": 13000,
+      "timestampMs": 12850,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 13040,
+      "endMs": 13140,
+      "timestampMs": 13090,
+      "confidence": null
+    },
+    {
+      "text": " become",
+      "startMs": 13180,
+      "endMs": 13480,
+      "timestampMs": 13330,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 13540,
+      "endMs": 13700,
+      "timestampMs": 13620,
+      "confidence": null
+    },
+    {
+      "text": " dangerous.",
+      "startMs": 13780,
+      "endMs": 14320,
+      "timestampMs": 14050,
+      "confidence": null
+    },
+    {
+      "text": " People",
+      "startMs": 14720,
+      "endMs": 14900,
+      "timestampMs": 14810,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 14940,
+      "endMs": 15060,
+      "timestampMs": 15000,
+      "confidence": null
+    },
+    {
+      "text": " take",
+      "startMs": 15120,
+      "endMs": 15320,
+      "timestampMs": 15220,
+      "confidence": null
+    },
+    {
+      "text": " risks",
+      "startMs": 15400,
+      "endMs": 15700,
+      "timestampMs": 15550,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 15760,
+      "endMs": 15840,
+      "timestampMs": 15800,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 15880,
+      "endMs": 16040,
+      "timestampMs": 15960,
+      "confidence": null
+    },
+    {
+      "text": " never",
+      "startMs": 16180,
+      "endMs": 16420,
+      "timestampMs": 16300,
+      "confidence": null
+    },
+    {
+      "text": " normally",
+      "startMs": 16500,
+      "endMs": 16840,
+      "timestampMs": 16670,
+      "confidence": null
+    },
+    {
+      "text": " consider.",
+      "startMs": 16860,
+      "endMs": 17320,
+      "timestampMs": 17090,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 17860,
+      "endMs": 18000,
+      "timestampMs": 17930,
+      "confidence": null
+    },
+    {
+      "text": " governments",
+      "startMs": 18060,
+      "endMs": 18500,
+      "timestampMs": 18280,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 18560,
+      "endMs": 18680,
+      "timestampMs": 18620,
+      "confidence": null
+    },
+    {
+      "text": " begin",
+      "startMs": 18720,
+      "endMs": 18980,
+      "timestampMs": 18850,
+      "confidence": null
+    },
+    {
+      "text": " counting",
+      "startMs": 19060,
+      "endMs": 19440,
+      "timestampMs": 19250,
+      "confidence": null
+    },
+    {
+      "text": " how",
+      "startMs": 19580,
+      "endMs": 19720,
+      "timestampMs": 19650,
+      "confidence": null
+    },
+    {
+      "text": " many",
+      "startMs": 19760,
+      "endMs": 19940,
+      "timestampMs": 19850,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 20020,
+      "endMs": 20380,
+      "timestampMs": 20200,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 20460,
+      "endMs": 20660,
+      "timestampMs": 20560,
+      "confidence": null
+    },
+    {
+      "text": " citizen",
+      "startMs": 20760,
+      "endMs": 21140,
+      "timestampMs": 20950,
+      "confidence": null
+    },
+    {
+      "text": " had",
+      "startMs": 21200,
+      "endMs": 21340,
+      "timestampMs": 21270,
+      "confidence": null
+    },
+    {
+      "text": " remaining.",
+      "startMs": 21380,
+      "endMs": 21840,
+      "timestampMs": 21610,
+      "confidence": null
+    },
+    {
+      "text": " Insurance",
+      "startMs": 22300,
+      "endMs": 22700,
+      "timestampMs": 22500,
+      "confidence": null
+    },
+    {
+      "text": " companies",
+      "startMs": 22760,
+      "endMs": 23140,
+      "timestampMs": 22950,
+      "confidence": null
+    },
+    {
+      "text": " might",
+      "startMs": 23180,
+      "endMs": 23320,
+      "timestampMs": 23250,
+      "confidence": null
+    },
+    {
+      "text": " charge",
+      "startMs": 23380,
+      "endMs": 23620,
+      "timestampMs": 23500,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 23740,
+      "endMs": 23980,
+      "timestampMs": 23860,
+      "confidence": null
+    },
+    {
+      "text": " if",
+      "startMs": 24040,
+      "endMs": 24120,
+      "timestampMs": 24080,
+      "confidence": null
+    },
+    {
+      "text": " you've",
+      "startMs": 24160,
+      "endMs": 24320,
+      "timestampMs": 24240,
+      "confidence": null
+    },
+    {
+      "text": " already",
+      "startMs": 24400,
+      "endMs": 24660,
+      "timestampMs": 24530,
+      "confidence": null
+    },
+    {
+      "text": " lost",
+      "startMs": 24740,
+      "endMs": 25000,
+      "timestampMs": 24870,
+      "confidence": null
+    },
+    {
+      "text": " several",
+      "startMs": 25060,
+      "endMs": 25300,
+      "timestampMs": 25180,
+      "confidence": null
+    },
+    {
+      "text": " lives,",
+      "startMs": 25360,
+      "endMs": 25760,
+      "timestampMs": 25560,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 26120,
+      "endMs": 26200,
+      "timestampMs": 26160,
+      "confidence": null
+    },
+    {
+      "text": " criminals",
+      "startMs": 26300,
+      "endMs": 26760,
+      "timestampMs": 26530,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 26800,
+      "endMs": 26920,
+      "timestampMs": 26860,
+      "confidence": null
+    },
+    {
+      "text": " face",
+      "startMs": 26980,
+      "endMs": 27140,
+      "timestampMs": 27060,
+      "confidence": null
+    },
+    {
+      "text": " punishments",
+      "startMs": 27260,
+      "endMs": 27740,
+      "timestampMs": 27500,
+      "confidence": null
+    },
+    {
+      "text": " measured",
+      "startMs": 27860,
+      "endMs": 28120,
+      "timestampMs": 27990,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 28160,
+      "endMs": 28260,
+      "timestampMs": 28210,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 28380,
+      "endMs": 28820,
+      "timestampMs": 28600,
+      "confidence": null
+    },
+    {
+      "text": " rather",
+      "startMs": 28960,
+      "endMs": 29180,
+      "timestampMs": 29070,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 29200,
+      "endMs": 29340,
+      "timestampMs": 29270,
+      "confidence": null
+    },
+    {
+      "text": " years.",
+      "startMs": 29440,
+      "endMs": 29820,
+      "timestampMs": 29630,
+      "confidence": null
+    },
+    {
+      "text": " Eventually,",
+      "startMs": 30380,
+      "endMs": 30900,
+      "timestampMs": 30640,
+      "confidence": null
+    },
+    {
+      "text": " having",
+      "startMs": 31180,
+      "endMs": 31460,
+      "timestampMs": 31320,
+      "confidence": null
+    },
+    {
+      "text": " nine",
+      "startMs": 31540,
+      "endMs": 31760,
+      "timestampMs": 31650,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 31840,
+      "endMs": 32100,
+      "timestampMs": 31970,
+      "confidence": null
+    },
+    {
+      "text": " remaining",
+      "startMs": 32140,
+      "endMs": 32560,
+      "timestampMs": 32350,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 32680,
+      "endMs": 32800,
+      "timestampMs": 32740,
+      "confidence": null
+    },
+    {
+      "text": " become",
+      "startMs": 32840,
+      "endMs": 33080,
+      "timestampMs": 32960,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 33120,
+      "endMs": 33180,
+      "timestampMs": 33150,
+      "confidence": null
+    },
+    {
+      "text": " symbol",
+      "startMs": 33240,
+      "endMs": 33480,
+      "timestampMs": 33360,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 33540,
+      "endMs": 33640,
+      "timestampMs": 33590,
+      "confidence": null
+    },
+    {
+      "text": " status.",
+      "startMs": 33740,
+      "endMs": 34200,
+      "timestampMs": 33970,
+      "confidence": null
+    },
+    {
+      "text": " Meanwhile,",
+      "startMs": 34700,
+      "endMs": 35120,
+      "timestampMs": 34910,
+      "confidence": null
+    },
+    {
+      "text": " someone",
+      "startMs": 35420,
+      "endMs": 35640,
+      "timestampMs": 35530,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 35680,
+      "endMs": 35780,
+      "timestampMs": 35730,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 35840,
+      "endMs": 36020,
+      "timestampMs": 35930,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 36180,
+      "endMs": 36320,
+      "timestampMs": 36250,
+      "confidence": null
+    },
+    {
+      "text": " life",
+      "startMs": 36380,
+      "endMs": 36600,
+      "timestampMs": 36490,
+      "confidence": null
+    },
+    {
+      "text": " left",
+      "startMs": 36660,
+      "endMs": 36920,
+      "timestampMs": 36790,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 37080,
+      "endMs": 37200,
+      "timestampMs": 37140,
+      "confidence": null
+    },
+    {
+      "text": " live",
+      "startMs": 37240,
+      "endMs": 37360,
+      "timestampMs": 37300,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 37400,
+      "endMs": 37520,
+      "timestampMs": 37460,
+      "confidence": null
+    },
+    {
+      "text": " constant",
+      "startMs": 37600,
+      "endMs": 38140,
+      "timestampMs": 37870,
+      "confidence": null
+    },
+    {
+      "text": " fear.",
+      "startMs": 38220,
+      "endMs": 38480,
+      "timestampMs": 38350,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 39140,
+      "endMs": 39200,
+      "timestampMs": 39170,
+      "confidence": null
+    },
+    {
+      "text": " imagine",
+      "startMs": 39240,
+      "endMs": 39640,
+      "timestampMs": 39440,
+      "confidence": null
+    },
+    {
+      "text": " being",
+      "startMs": 39680,
+      "endMs": 40000,
+      "timestampMs": 39840,
+      "confidence": null
+    },
+    {
+      "text": " eighty",
+      "startMs": 40080,
+      "endMs": 40280,
+      "timestampMs": 40180,
+      "confidence": null
+    },
+    {
+      "text": " years",
+      "startMs": 40360,
+      "endMs": 40580,
+      "timestampMs": 40470,
+      "confidence": null
+    },
+    {
+      "text": " old",
+      "startMs": 40660,
+      "endMs": 40880,
+      "timestampMs": 40770,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 40940,
+      "endMs": 41060,
+      "timestampMs": 41000,
+      "confidence": null
+    },
+    {
+      "text": " dying",
+      "startMs": 41160,
+      "endMs": 41440,
+      "timestampMs": 41300,
+      "confidence": null
+    },
+    {
+      "text": " naturally.",
+      "startMs": 41520,
+      "endMs": 42020,
+      "timestampMs": 41770,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 42440,
+      "endMs": 42500,
+      "timestampMs": 42470,
+      "confidence": null
+    },
+    {
+      "text": " come",
+      "startMs": 42560,
+      "endMs": 42700,
+      "timestampMs": 42630,
+      "confidence": null
+    },
+    {
+      "text": " back",
+      "startMs": 42760,
+      "endMs": 43000,
+      "timestampMs": 42880,
+      "confidence": null
+    },
+    {
+      "text": " completely",
+      "startMs": 43160,
+      "endMs": 43740,
+      "timestampMs": 43450,
+      "confidence": null
+    },
+    {
+      "text": " healed,",
+      "startMs": 43820,
+      "endMs": 44160,
+      "timestampMs": 43990,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 44560,
+      "endMs": 44640,
+      "timestampMs": 44600,
+      "confidence": null
+    },
+    {
+      "text": " you're",
+      "startMs": 44680,
+      "endMs": 44840,
+      "timestampMs": 44760,
+      "confidence": null
+    },
+    {
+      "text": " still",
+      "startMs": 44940,
+      "endMs": 45140,
+      "timestampMs": 45040,
+      "confidence": null
+    },
+    {
+      "text": " eighty.",
+      "startMs": 45300,
+      "endMs": 45600,
+      "timestampMs": 45450,
+      "confidence": null
+    },
+    {
+      "text": " Would",
+      "startMs": 46060,
+      "endMs": 46160,
+      "timestampMs": 46110,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 46200,
+      "endMs": 46280,
+      "timestampMs": 46240,
+      "confidence": null
+    },
+    {
+      "text": " remaining",
+      "startMs": 46320,
+      "endMs": 46740,
+      "timestampMs": 46530,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 46800,
+      "endMs": 47140,
+      "timestampMs": 46970,
+      "confidence": null
+    },
+    {
+      "text": " disappear",
+      "startMs": 47200,
+      "endMs": 47680,
+      "timestampMs": 47440,
+      "confidence": null
+    },
+    {
+      "text": " within",
+      "startMs": 47760,
+      "endMs": 47980,
+      "timestampMs": 47870,
+      "confidence": null
+    },
+    {
+      "text": " days?",
+      "startMs": 48080,
+      "endMs": 48460,
+      "timestampMs": 48270,
+      "confidence": null
+    },
+    {
+      "text": " And",
+      "startMs": 49080,
+      "endMs": 49160,
+      "timestampMs": 49120,
+      "confidence": null
+    },
+    {
+      "text": " perhaps",
+      "startMs": 49200,
+      "endMs": 49540,
+      "timestampMs": 49370,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 49580,
+      "endMs": 49640,
+      "timestampMs": 49610,
+      "confidence": null
+    },
+    {
+      "text": " most",
+      "startMs": 49680,
+      "endMs": 49880,
+      "timestampMs": 49780,
+      "confidence": null
+    },
+    {
+      "text": " heartbreaking",
+      "startMs": 49980,
+      "endMs": 50540,
+      "timestampMs": 50260,
+      "confidence": null
+    },
+    {
+      "text": " thing",
+      "startMs": 50640,
+      "endMs": 50880,
+      "timestampMs": 50760,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 50960,
+      "endMs": 51060,
+      "timestampMs": 51010,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 51100,
+      "endMs": 51220,
+      "timestampMs": 51160,
+      "confidence": null
+    },
+    {
+      "text": " watching",
+      "startMs": 51280,
+      "endMs": 51640,
+      "timestampMs": 51460,
+      "confidence": null
+    },
+    {
+      "text": " someone",
+      "startMs": 51700,
+      "endMs": 51960,
+      "timestampMs": 51830,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 52020,
+      "endMs": 52120,
+      "timestampMs": 52070,
+      "confidence": null
+    },
+    {
+      "text": " love",
+      "startMs": 52200,
+      "endMs": 52480,
+      "timestampMs": 52340,
+      "confidence": null
+    },
+    {
+      "text": " lose",
+      "startMs": 52640,
+      "endMs": 52900,
+      "timestampMs": 52770,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 52920,
+      "endMs": 53100,
+      "timestampMs": 53010,
+      "confidence": null
+    },
+    {
+      "text": " final",
+      "startMs": 53180,
+      "endMs": 53420,
+      "timestampMs": 53300,
+      "confidence": null
+    },
+    {
+      "text": " life",
+      "startMs": 53500,
+      "endMs": 53820,
+      "timestampMs": 53660,
+      "confidence": null
+    },
+    {
+      "text": " while",
+      "startMs": 54300,
+      "endMs": 54440,
+      "timestampMs": 54370,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 54580,
+      "endMs": 54740,
+      "timestampMs": 54660,
+      "confidence": null
+    },
+    {
+      "text": " still",
+      "startMs": 54840,
+      "endMs": 55000,
+      "timestampMs": 54920,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 55060,
+      "endMs": 55260,
+      "timestampMs": 55160,
+      "confidence": null
+    },
+    {
+      "text": " eight",
+      "startMs": 55320,
+      "endMs": 55480,
+      "timestampMs": 55400,
+      "confidence": null
+    },
+    {
+      "text": " remaining.",
+      "startMs": 55540,
+      "endMs": 56000,
+      "timestampMs": 55770,
+      "confidence": null
+    },
+    {
+      "text": " Because",
+      "startMs": 56520,
+      "endMs": 56740,
+      "timestampMs": 56630,
+      "confidence": null
+    },
+    {
+      "text": " having",
+      "startMs": 56800,
+      "endMs": 57040,
+      "timestampMs": 56920,
+      "confidence": null
+    },
+    {
+      "text": " nine",
+      "startMs": 57100,
+      "endMs": 57300,
+      "timestampMs": 57200,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 57380,
+      "endMs": 57720,
+      "timestampMs": 57550,
+      "confidence": null
+    },
+    {
+      "text": " wouldn't",
+      "startMs": 57900,
+      "endMs": 58120,
+      "timestampMs": 58010,
+      "confidence": null
+    },
+    {
+      "text": " eliminate",
+      "startMs": 58160,
+      "endMs": 58640,
+      "timestampMs": 58400,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 58660,
+      "endMs": 58780,
+      "timestampMs": 58720,
+      "confidence": null
+    },
+    {
+      "text": " fear",
+      "startMs": 58840,
+      "endMs": 59000,
+      "timestampMs": 58920,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 59040,
+      "endMs": 59140,
+      "timestampMs": 59090,
+      "confidence": null
+    },
+    {
+      "text": " death,",
+      "startMs": 59180,
+      "endMs": 59500,
+      "timestampMs": 59340,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 59920,
+      "endMs": 59980,
+      "timestampMs": 59950,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 60000,
+      "endMs": 60080,
+      "timestampMs": 60040,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 60120,
+      "endMs": 60260,
+      "timestampMs": 60190,
+      "confidence": null
+    },
+    {
+      "text": " give",
+      "startMs": 60300,
+      "endMs": 60440,
+      "timestampMs": 60370,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 60460,
+      "endMs": 60640,
+      "timestampMs": 60550,
+      "confidence": null
+    },
+    {
+      "text": " eight",
+      "startMs": 60700,
+      "endMs": 60860,
+      "timestampMs": 60780,
+      "confidence": null
+    },
+    {
+      "text": " opportunities",
+      "startMs": 60920,
+      "endMs": 61600,
+      "timestampMs": 61260,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 61640,
+      "endMs": 61720,
+      "timestampMs": 61680,
+      "confidence": null
+    },
+    {
+      "text": " underestimate",
+      "startMs": 61760,
+      "endMs": 62420,
+      "timestampMs": 62090,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 62460,
+      "endMs": 62580,
+      "timestampMs": 62520,
+      "confidence": null
+    },
+    {
+      "text": " How",
+      "startMs": 63220,
+      "endMs": 63300,
+      "timestampMs": 63260,
+      "confidence": null
+    },
+    {
+      "text": " many",
+      "startMs": 63340,
+      "endMs": 63500,
+      "timestampMs": 63420,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 63560,
+      "endMs": 63820,
+      "timestampMs": 63690,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 63860,
+      "endMs": 63960,
+      "timestampMs": 63910,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 64060,
+      "endMs": 64180,
+      "timestampMs": 64120,
+      "confidence": null
+    },
+    {
+      "text": " think",
+      "startMs": 64220,
+      "endMs": 64400,
+      "timestampMs": 64310,
+      "confidence": null
+    },
+    {
+      "text": " you'd",
+      "startMs": 64440,
+      "endMs": 64540,
+      "timestampMs": 64490,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 64580,
+      "endMs": 64720,
+      "timestampMs": 64650,
+      "confidence": null
+    },
+    {
+      "text": " left",
+      "startMs": 64760,
+      "endMs": 64959,
+      "timestampMs": 64860,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 65000,
+      "endMs": 65120,
+      "timestampMs": 65060,
+      "confidence": null
+    },
+    {
+      "text": " now?",
+      "startMs": 65160,
+      "endMs": 65340,
+      "timestampMs": 65250,
+      "confidence": null
+    }
+  ]
+}
