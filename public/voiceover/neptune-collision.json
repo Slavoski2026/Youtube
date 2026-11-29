@@ -1,0 +1,1358 @@
+{
+  "slug": "neptune-collision",
+  "audio": "voiceover/neptune-collision.mp3",
+  "durationInSeconds": 82.5469387755102,
+  "words": [
+    {
+      "text": "Neptune",
+      "startMs": 100,
+      "endMs": 480,
+      "timestampMs": 290,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 520,
+      "endMs": 620,
+      "timestampMs": 570,
+      "confidence": null
+    },
+    {
+      "text": " heading",
+      "startMs": 680,
+      "endMs": 880,
+      "timestampMs": 780,
+      "confidence": null
+    },
+    {
+      "text": " directly",
+      "startMs": 940,
+      "endMs": 1520,
+      "timestampMs": 1230,
+      "confidence": null
+    },
+    {
+      "text": " towards",
+      "startMs": 1580,
+      "endMs": 1920,
+      "timestampMs": 1750,
+      "confidence": null
+    },
+    {
+      "text": " Earth,",
+      "startMs": 2040,
+      "endMs": 2320,
+      "timestampMs": 2180,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 2720,
+      "endMs": 2780,
+      "timestampMs": 2750,
+      "confidence": null
+    },
+    {
+      "text": " it's",
+      "startMs": 2820,
+      "endMs": 2960,
+      "timestampMs": 2890,
+      "confidence": null
+    },
+    {
+      "text": " nearly",
+      "startMs": 3020,
+      "endMs": 3340,
+      "timestampMs": 3180,
+      "confidence": null
+    },
+    {
+      "text": " seventeen",
+      "startMs": 3460,
+      "endMs": 3980,
+      "timestampMs": 3720,
+      "confidence": null
+    },
+    {
+      "text": " times",
+      "startMs": 4100,
+      "endMs": 4460,
+      "timestampMs": 4280,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 4500,
+      "endMs": 4640,
+      "timestampMs": 4570,
+      "confidence": null
+    },
+    {
+      "text": " massive",
+      "startMs": 4780,
+      "endMs": 5160,
+      "timestampMs": 4970,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 5200,
+      "endMs": 5300,
+      "timestampMs": 5250,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 5320,
+      "endMs": 5440,
+      "timestampMs": 5380,
+      "confidence": null
+    },
+    {
+      "text": " planet.",
+      "startMs": 5480,
+      "endMs": 5880,
+      "timestampMs": 5680,
+      "confidence": null
+    },
+    {
+      "text": " Long",
+      "startMs": 6460,
+      "endMs": 6680,
+      "timestampMs": 6570,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 6740,
+      "endMs": 6980,
+      "timestampMs": 6860,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7020,
+      "endMs": 7100,
+      "timestampMs": 7060,
+      "confidence": null
+    },
+    {
+      "text": " collision,",
+      "startMs": 7140,
+      "endMs": 7560,
+      "timestampMs": 7350,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 7820,
+      "endMs": 7940,
+      "timestampMs": 7880,
+      "confidence": null
+    },
+    {
+      "text": " enormous",
+      "startMs": 7980,
+      "endMs": 8540,
+      "timestampMs": 8260,
+      "confidence": null
+    },
+    {
+      "text": " gravity",
+      "startMs": 8620,
+      "endMs": 9020,
+      "timestampMs": 8820,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 9060,
+      "endMs": 9180,
+      "timestampMs": 9120,
+      "confidence": null
+    },
+    {
+      "text": " begin",
+      "startMs": 9220,
+      "endMs": 9540,
+      "timestampMs": 9380,
+      "confidence": null
+    },
+    {
+      "text": " pulling",
+      "startMs": 9620,
+      "endMs": 9960,
+      "timestampMs": 9790,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 10000,
+      "endMs": 10100,
+      "timestampMs": 10050,
+      "confidence": null
+    },
+    {
+      "text": " Earth.",
+      "startMs": 10180,
+      "endMs": 10440,
+      "timestampMs": 10310,
+      "confidence": null
+    },
+    {
+      "text": " Ocean",
+      "startMs": 10940,
+      "endMs": 11220,
+      "timestampMs": 11080,
+      "confidence": null
+    },
+    {
+      "text": " tides",
+      "startMs": 11300,
+      "endMs": 11580,
+      "timestampMs": 11440,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 11600,
+      "endMs": 11700,
+      "timestampMs": 11650,
+      "confidence": null
+    },
+    {
+      "text": " become",
+      "startMs": 11740,
+      "endMs": 12040,
+      "timestampMs": 11890,
+      "confidence": null
+    },
+    {
+      "text": " increasingly",
+      "startMs": 12080,
+      "endMs": 12820,
+      "timestampMs": 12450,
+      "confidence": null
+    },
+    {
+      "text": " extreme,",
+      "startMs": 12860,
+      "endMs": 13380,
+      "timestampMs": 13120,
+      "confidence": null
+    },
+    {
+      "text": " flooding",
+      "startMs": 13840,
+      "endMs": 14140,
+      "timestampMs": 13990,
+      "confidence": null
+    },
+    {
+      "text": " coastal",
+      "startMs": 14200,
+      "endMs": 14540,
+      "timestampMs": 14370,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 14640,
+      "endMs": 14980,
+      "timestampMs": 14810,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 15040,
+      "endMs": 15140,
+      "timestampMs": 15090,
+      "confidence": null
+    },
+    {
+      "text": " Neptune",
+      "startMs": 15220,
+      "endMs": 15560,
+      "timestampMs": 15390,
+      "confidence": null
+    },
+    {
+      "text": " grew",
+      "startMs": 15640,
+      "endMs": 15800,
+      "timestampMs": 15720,
+      "confidence": null
+    },
+    {
+      "text": " larger",
+      "startMs": 15940,
+      "endMs": 16280,
+      "timestampMs": 16110,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 16320,
+      "endMs": 16400,
+      "timestampMs": 16360,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16420,
+      "endMs": 16500,
+      "timestampMs": 16460,
+      "confidence": null
+    },
+    {
+      "text": " sky.",
+      "startMs": 16560,
+      "endMs": 16900,
+      "timestampMs": 16730,
+      "confidence": null
+    },
+    {
+      "text": " Eventually,",
+      "startMs": 17440,
+      "endMs": 17960,
+      "timestampMs": 17700,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 18340,
+      "endMs": 18440,
+      "timestampMs": 18390,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 18480,
+      "endMs": 18660,
+      "timestampMs": 18570,
+      "confidence": null
+    },
+    {
+      "text": " giant",
+      "startMs": 18760,
+      "endMs": 19080,
+      "timestampMs": 18920,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 19120,
+      "endMs": 19300,
+      "timestampMs": 19210,
+      "confidence": null
+    },
+    {
+      "text": " dominate",
+      "startMs": 19360,
+      "endMs": 19800,
+      "timestampMs": 19580,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 19840,
+      "endMs": 19940,
+      "timestampMs": 19890,
+      "confidence": null
+    },
+    {
+      "text": " entire",
+      "startMs": 19980,
+      "endMs": 20580,
+      "timestampMs": 20280,
+      "confidence": null
+    },
+    {
+      "text": " horizon.",
+      "startMs": 20620,
+      "endMs": 21180,
+      "timestampMs": 20900,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 21740,
+      "endMs": 21860,
+      "timestampMs": 21800,
+      "confidence": null
+    },
+    {
+      "text": " here's",
+      "startMs": 21940,
+      "endMs": 22180,
+      "timestampMs": 22060,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 22220,
+      "endMs": 22340,
+      "timestampMs": 22280,
+      "confidence": null
+    },
+    {
+      "text": " things",
+      "startMs": 22380,
+      "endMs": 22620,
+      "timestampMs": 22500,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 22660,
+      "endMs": 22800,
+      "timestampMs": 22730,
+      "confidence": null
+    },
+    {
+      "text": " terrifying.",
+      "startMs": 22900,
+      "endMs": 23560,
+      "timestampMs": 23230,
+      "confidence": null
+    },
+    {
+      "text": " Neptune",
+      "startMs": 24100,
+      "endMs": 24500,
+      "timestampMs": 24300,
+      "confidence": null
+    },
+    {
+      "text": " doesn't",
+      "startMs": 24660,
+      "endMs": 24960,
+      "timestampMs": 24810,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 25040,
+      "endMs": 25200,
+      "timestampMs": 25120,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 25240,
+      "endMs": 25320,
+      "timestampMs": 25280,
+      "confidence": null
+    },
+    {
+      "text": " solid",
+      "startMs": 25380,
+      "endMs": 25680,
+      "timestampMs": 25530,
+      "confidence": null
+    },
+    {
+      "text": " surface",
+      "startMs": 25780,
+      "endMs": 26140,
+      "timestampMs": 25960,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 26200,
+      "endMs": 26340,
+      "timestampMs": 26270,
+      "confidence": null
+    },
+    {
+      "text": " Earth.",
+      "startMs": 26420,
+      "endMs": 26700,
+      "timestampMs": 26560,
+      "confidence": null
+    },
+    {
+      "text": " Instead,",
+      "startMs": 27180,
+      "endMs": 27700,
+      "timestampMs": 27440,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 27980,
+      "endMs": 28060,
+      "timestampMs": 28020,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 28140,
+      "endMs": 28260,
+      "timestampMs": 28200,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 28300,
+      "endMs": 28380,
+      "timestampMs": 28340,
+      "confidence": null
+    },
+    {
+      "text": " enormous",
+      "startMs": 28420,
+      "endMs": 29080,
+      "timestampMs": 28750,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere",
+      "startMs": 29160,
+      "endMs": 29660,
+      "timestampMs": 29410,
+      "confidence": null
+    },
+    {
+      "text": " containing",
+      "startMs": 29740,
+      "endMs": 30140,
+      "timestampMs": 29940,
+      "confidence": null
+    },
+    {
+      "text": " hydrogen,",
+      "startMs": 30220,
+      "endMs": 30700,
+      "timestampMs": 30460,
+      "confidence": null
+    },
+    {
+      "text": " helium,",
+      "startMs": 31040,
+      "endMs": 31460,
+      "timestampMs": 31250,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 31620,
+      "endMs": 31720,
+      "timestampMs": 31670,
+      "confidence": null
+    },
+    {
+      "text": " methane.",
+      "startMs": 31800,
+      "endMs": 32220,
+      "timestampMs": 32010,
+      "confidence": null
+    },
+    {
+      "text": " As",
+      "startMs": 32759,
+      "endMs": 32900,
+      "timestampMs": 32829,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 32960,
+      "endMs": 33160,
+      "timestampMs": 33060,
+      "confidence": null
+    },
+    {
+      "text": " entered",
+      "startMs": 33280,
+      "endMs": 33540,
+      "timestampMs": 33410,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 33580,
+      "endMs": 33700,
+      "timestampMs": 33640,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere,",
+      "startMs": 33780,
+      "endMs": 34300,
+      "timestampMs": 34040,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 34640,
+      "endMs": 34720,
+      "timestampMs": 34680,
+      "confidence": null
+    },
+    {
+      "text": " collision",
+      "startMs": 34760,
+      "endMs": 35140,
+      "timestampMs": 34950,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 35180,
+      "endMs": 35300,
+      "timestampMs": 35240,
+      "confidence": null
+    },
+    {
+      "text": " generate",
+      "startMs": 35360,
+      "endMs": 35720,
+      "timestampMs": 35540,
+      "confidence": null
+    },
+    {
+      "text": " unimaginable",
+      "startMs": 35920,
+      "endMs": 36740,
+      "timestampMs": 36330,
+      "confidence": null
+    },
+    {
+      "text": " temperatures",
+      "startMs": 36840,
+      "endMs": 37360,
+      "timestampMs": 37100,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 37420,
+      "endMs": 37500,
+      "timestampMs": 37460,
+      "confidence": null
+    },
+    {
+      "text": " powerful",
+      "startMs": 37660,
+      "endMs": 38140,
+      "timestampMs": 37900,
+      "confidence": null
+    },
+    {
+      "text": " shockwaves.",
+      "startMs": 38220,
+      "endMs": 38840,
+      "timestampMs": 38530,
+      "confidence": null
+    },
+    {
+      "text": " Our",
+      "startMs": 39300,
+      "endMs": 39440,
+      "timestampMs": 39370,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere",
+      "startMs": 39520,
+      "endMs": 39980,
+      "timestampMs": 39750,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 40020,
+      "endMs": 40120,
+      "timestampMs": 40070,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 40160,
+      "endMs": 40260,
+      "timestampMs": 40210,
+      "confidence": null
+    },
+    {
+      "text": " stripped",
+      "startMs": 40420,
+      "endMs": 40700,
+      "timestampMs": 40560,
+      "confidence": null
+    },
+    {
+      "text": " away,",
+      "startMs": 40760,
+      "endMs": 41080,
+      "timestampMs": 40920,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 41500,
+      "endMs": 41620,
+      "timestampMs": 41560,
+      "confidence": null
+    },
+    {
+      "text": " oceans",
+      "startMs": 41700,
+      "endMs": 42080,
+      "timestampMs": 41890,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 42120,
+      "endMs": 42220,
+      "timestampMs": 42170,
+      "confidence": null
+    },
+    {
+      "text": " vaporize,",
+      "startMs": 42380,
+      "endMs": 43000,
+      "timestampMs": 42690,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 43360,
+      "endMs": 43460,
+      "timestampMs": 43410,
+      "confidence": null
+    },
+    {
+      "text": " Earth's",
+      "startMs": 43560,
+      "endMs": 43880,
+      "timestampMs": 43720,
+      "confidence": null
+    },
+    {
+      "text": " rocky",
+      "startMs": 43940,
+      "endMs": 44220,
+      "timestampMs": 44080,
+      "confidence": null
+    },
+    {
+      "text": " surface",
+      "startMs": 44340,
+      "endMs": 44740,
+      "timestampMs": 44540,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 44820,
+      "endMs": 44920,
+      "timestampMs": 44870,
+      "confidence": null
+    },
+    {
+      "text": " begin",
+      "startMs": 44960,
+      "endMs": 45240,
+      "timestampMs": 45100,
+      "confidence": null
+    },
+    {
+      "text": " melting.",
+      "startMs": 45360,
+      "endMs": 45800,
+      "timestampMs": 45580,
+      "confidence": null
+    },
+    {
+      "text": " As",
+      "startMs": 46360,
+      "endMs": 46440,
+      "timestampMs": 46400,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 46460,
+      "endMs": 46580,
+      "timestampMs": 46520,
+      "confidence": null
+    },
+    {
+      "text": " planet",
+      "startMs": 46640,
+      "endMs": 46920,
+      "timestampMs": 46780,
+      "confidence": null
+    },
+    {
+      "text": " plunged",
+      "startMs": 47040,
+      "endMs": 47380,
+      "timestampMs": 47210,
+      "confidence": null
+    },
+    {
+      "text": " deeper,",
+      "startMs": 47480,
+      "endMs": 47780,
+      "timestampMs": 47630,
+      "confidence": null
+    },
+    {
+      "text": " extreme",
+      "startMs": 48160,
+      "endMs": 48740,
+      "timestampMs": 48450,
+      "confidence": null
+    },
+    {
+      "text": " pressure",
+      "startMs": 48840,
+      "endMs": 49240,
+      "timestampMs": 49040,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 49260,
+      "endMs": 49340,
+      "timestampMs": 49300,
+      "confidence": null
+    },
+    {
+      "text": " gravitational",
+      "startMs": 49420,
+      "endMs": 50080,
+      "timestampMs": 49750,
+      "confidence": null
+    },
+    {
+      "text": " forces",
+      "startMs": 50180,
+      "endMs": 50540,
+      "timestampMs": 50360,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 50600,
+      "endMs": 50780,
+      "timestampMs": 50690,
+      "confidence": null
+    },
+    {
+      "text": " tear",
+      "startMs": 50860,
+      "endMs": 51080,
+      "timestampMs": 50970,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 51120,
+      "endMs": 51180,
+      "timestampMs": 51150,
+      "confidence": null
+    },
+    {
+      "text": " apart.",
+      "startMs": 51220,
+      "endMs": 51660,
+      "timestampMs": 51440,
+      "confidence": null
+    },
+    {
+      "text": " Billions",
+      "startMs": 52140,
+      "endMs": 52600,
+      "timestampMs": 52370,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 52640,
+      "endMs": 52740,
+      "timestampMs": 52690,
+      "confidence": null
+    },
+    {
+      "text": " years",
+      "startMs": 52820,
+      "endMs": 53040,
+      "timestampMs": 52930,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 53080,
+      "endMs": 53180,
+      "timestampMs": 53130,
+      "confidence": null
+    },
+    {
+      "text": " evolution,",
+      "startMs": 53240,
+      "endMs": 53820,
+      "timestampMs": 53530,
+      "confidence": null
+    },
+    {
+      "text": " entire",
+      "startMs": 54140,
+      "endMs": 54600,
+      "timestampMs": 54370,
+      "confidence": null
+    },
+    {
+      "text": " civilizations,",
+      "startMs": 54700,
+      "endMs": 55540,
+      "timestampMs": 55120,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 55860,
+      "endMs": 55960,
+      "timestampMs": 55910,
+      "confidence": null
+    },
+    {
+      "text": " everything",
+      "startMs": 56160,
+      "endMs": 56600,
+      "timestampMs": 56380,
+      "confidence": null
+    },
+    {
+      "text": " humanity",
+      "startMs": 56660,
+      "endMs": 57140,
+      "timestampMs": 56900,
+      "confidence": null
+    },
+    {
+      "text": " had",
+      "startMs": 57220,
+      "endMs": 57440,
+      "timestampMs": 57330,
+      "confidence": null
+    },
+    {
+      "text": " ever",
+      "startMs": 57520,
+      "endMs": 57700,
+      "timestampMs": 57610,
+      "confidence": null
+    },
+    {
+      "text": " built",
+      "startMs": 57800,
+      "endMs": 58060,
+      "timestampMs": 57930,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 58460,
+      "endMs": 58620,
+      "timestampMs": 58540,
+      "confidence": null
+    },
+    {
+      "text": " disappear.",
+      "startMs": 58660,
+      "endMs": 59200,
+      "timestampMs": 58930,
+      "confidence": null
+    },
+    {
+      "text": " Neptune",
+      "startMs": 59860,
+      "endMs": 60240,
+      "timestampMs": 60050,
+      "confidence": null
+    },
+    {
+      "text": " wouldn't",
+      "startMs": 60300,
+      "endMs": 60500,
+      "timestampMs": 60400,
+      "confidence": null
+    },
+    {
+      "text": " escape",
+      "startMs": 60540,
+      "endMs": 60880,
+      "timestampMs": 60710,
+      "confidence": null
+    },
+    {
+      "text": " unharmed",
+      "startMs": 60920,
+      "endMs": 61320,
+      "timestampMs": 61120,
+      "confidence": null
+    },
+    {
+      "text": " either.",
+      "startMs": 61400,
+      "endMs": 61680,
+      "timestampMs": 61540,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 62200,
+      "endMs": 62280,
+      "timestampMs": 62240,
+      "confidence": null
+    },
+    {
+      "text": " collision",
+      "startMs": 62320,
+      "endMs": 62660,
+      "timestampMs": 62490,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 62740,
+      "endMs": 62860,
+      "timestampMs": 62800,
+      "confidence": null
+    },
+    {
+      "text": " dramatically",
+      "startMs": 62900,
+      "endMs": 63540,
+      "timestampMs": 63220,
+      "confidence": null
+    },
+    {
+      "text": " heat",
+      "startMs": 63620,
+      "endMs": 63760,
+      "timestampMs": 63690,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 63800,
+      "endMs": 63920,
+      "timestampMs": 63860,
+      "confidence": null
+    },
+    {
+      "text": " interior",
+      "startMs": 63960,
+      "endMs": 64500,
+      "timestampMs": 64230,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 64620,
+      "endMs": 64680,
+      "timestampMs": 64650,
+      "confidence": null
+    },
+    {
+      "text": " eject",
+      "startMs": 64720,
+      "endMs": 65060,
+      "timestampMs": 64890,
+      "confidence": null
+    },
+    {
+      "text": " enormous",
+      "startMs": 65120,
+      "endMs": 65660,
+      "timestampMs": 65390,
+      "confidence": null
+    },
+    {
+      "text": " amounts",
+      "startMs": 65720,
+      "endMs": 66000,
+      "timestampMs": 65860,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 66040,
+      "endMs": 66120,
+      "timestampMs": 66080,
+      "confidence": null
+    },
+    {
+      "text": " material",
+      "startMs": 66160,
+      "endMs": 66640,
+      "timestampMs": 66400,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 66680,
+      "endMs": 66860,
+      "timestampMs": 66770,
+      "confidence": null
+    },
+    {
+      "text": " space.",
+      "startMs": 66960,
+      "endMs": 67320,
+      "timestampMs": 67140,
+      "confidence": null
+    },
+    {
+      "text": " Eventually,",
+      "startMs": 67820,
+      "endMs": 68360,
+      "timestampMs": 68090,
+      "confidence": null
+    },
+    {
+      "text": " Earth's",
+      "startMs": 68680,
+      "endMs": 68940,
+      "timestampMs": 68810,
+      "confidence": null
+    },
+    {
+      "text": " remains",
+      "startMs": 69000,
+      "endMs": 69360,
+      "timestampMs": 69180,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 69420,
+      "endMs": 69500,
+      "timestampMs": 69460,
+      "confidence": null
+    },
+    {
+      "text": " become",
+      "startMs": 69540,
+      "endMs": 69800,
+      "timestampMs": 69670,
+      "confidence": null
+    },
+    {
+      "text": " incorporated",
+      "startMs": 69840,
+      "endMs": 70520,
+      "timestampMs": 70180,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 70580,
+      "endMs": 70760,
+      "timestampMs": 70670,
+      "confidence": null
+    },
+    {
+      "text": " Neptune,",
+      "startMs": 70800,
+      "endMs": 71200,
+      "timestampMs": 71000,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 71700,
+      "endMs": 71940,
+      "timestampMs": 71820,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 72080,
+      "endMs": 72200,
+      "timestampMs": 72140,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 72240,
+      "endMs": 72280,
+      "timestampMs": 72260,
+      "confidence": null
+    },
+    {
+      "text": " distant",
+      "startMs": 72360,
+      "endMs": 72680,
+      "timestampMs": 72520,
+      "confidence": null
+    },
+    {
+      "text": " solar",
+      "startMs": 72760,
+      "endMs": 72980,
+      "timestampMs": 72870,
+      "confidence": null
+    },
+    {
+      "text": " system,",
+      "startMs": 73060,
+      "endMs": 73380,
+      "timestampMs": 73220,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 73760,
+      "endMs": 73900,
+      "timestampMs": 73830,
+      "confidence": null
+    },
+    {
+      "text": " alien",
+      "startMs": 74000,
+      "endMs": 74300,
+      "timestampMs": 74150,
+      "confidence": null
+    },
+    {
+      "text": " civilization",
+      "startMs": 74400,
+      "endMs": 75100,
+      "timestampMs": 74750,
+      "confidence": null
+    },
+    {
+      "text": " might",
+      "startMs": 75180,
+      "endMs": 75380,
+      "timestampMs": 75280,
+      "confidence": null
+    },
+    {
+      "text": " witness",
+      "startMs": 75420,
+      "endMs": 75720,
+      "timestampMs": 75570,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 75780,
+      "endMs": 75840,
+      "timestampMs": 75810,
+      "confidence": null
+    },
+    {
+      "text": " extraordinary",
+      "startMs": 75880,
+      "endMs": 76740,
+      "timestampMs": 76310,
+      "confidence": null
+    },
+    {
+      "text": " flash",
+      "startMs": 76880,
+      "endMs": 77140,
+      "timestampMs": 77010,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 77200,
+      "endMs": 77280,
+      "timestampMs": 77240,
+      "confidence": null
+    },
+    {
+      "text": " light",
+      "startMs": 77340,
+      "endMs": 77600,
+      "timestampMs": 77470,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 78060,
+      "endMs": 78400,
+      "timestampMs": 78230,
+      "confidence": null
+    },
+    {
+      "text": " ever",
+      "startMs": 78480,
+      "endMs": 78640,
+      "timestampMs": 78560,
+      "confidence": null
+    },
+    {
+      "text": " knowing",
+      "startMs": 78700,
+      "endMs": 79100,
+      "timestampMs": 78900,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 79540,
+      "endMs": 79640,
+      "timestampMs": 79590,
+      "confidence": null
+    },
+    {
+      "text": " had",
+      "startMs": 79680,
+      "endMs": 79820,
+      "timestampMs": 79750,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 79920,
+      "endMs": 80160,
+      "timestampMs": 80040,
+      "confidence": null
+    },
+    {
+      "text": " witnessed",
+      "startMs": 80220,
+      "endMs": 80780,
+      "timestampMs": 80500,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 80840,
+      "endMs": 81020,
+      "timestampMs": 80930,
+      "confidence": null
+    },
+    {
+      "text": " end",
+      "startMs": 81100,
+      "endMs": 81320,
+      "timestampMs": 81210,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 81360,
+      "endMs": 81440,
+      "timestampMs": 81400,
+      "confidence": null
+    },
+    {
+      "text": " humanity.",
+      "startMs": 81480,
+      "endMs": 82040,
+      "timestampMs": 81760,
+      "confidence": null
+    }
+  ]
+}
