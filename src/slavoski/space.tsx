@@ -54,7 +54,7 @@ export const FacetedMoon: React.FC<{
 };
 
 /** Fresnel rim glow shell for atmospheres. */
-const RimMaterial: React.FC<{ color: string; power?: number; intensity?: number }> = ({ color, power = 2.6, intensity = 1.1 }) => {
+export const RimMaterial: React.FC<{ color: string; power?: number; intensity?: number }> = ({ color, power = 2.6, intensity = 1.1 }) => {
   const uniforms = useMemo(
     () => ({ uColor: { value: new THREE.Color(color) }, uPower: { value: power }, uIntensity: { value: intensity } }),
     [color, power, intensity],

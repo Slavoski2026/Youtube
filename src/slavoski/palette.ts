@@ -68,6 +68,22 @@ export const P = {
   atmosphere: "#4F9BFF",
   orbitDots: "#4F9BFF",
   star: "#C9D2F0",
+  /** Neptune (ep. 8): banded blues, the dark storm spot, faint dusty rings. */
+  neptune: "#3A6AD8",
+  neptuneDeep: "#22449E",
+  neptuneLight: "#7FB0F0",
+  neptuneHaze: "#C4E2FA",
+  neptuneSpot: "#16286A",
+  neptuneRing: "#9AB0D0",
+  neptuneMantle: "#2E8FA0",
+  rockCore: "#7A5A48",
+  /** An alien world (ep. 8): violet night sky, teal glow, lavender skin. */
+  alienSky: "#1E1238",
+  alienGlow: "#3A8F9A",
+  alienGround: "#3C2E5E",
+  alienSkin: "#A08CE6",
+  alienRobe: "#2E8A8A",
+  crystal: "#5FE0D0",
 
   // FX
   fire: "#FAA628",

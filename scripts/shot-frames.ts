@@ -30,6 +30,10 @@ const EPISODES: Record<string, () => Promise<{ schedule: (w: VoiceoverManifest["
     const ep = await import("../src/episodes/satellites-dark/SatellitesDarkEpisode");
     return { schedule: ep.schedule, estimated: ep.estimatedSatellitesDark };
   },
+  "neptune-collision": async () => {
+    const ep = await import("../src/episodes/neptune-collision/NeptuneCollisionEpisode");
+    return { schedule: ep.schedule, estimated: ep.estimatedNeptuneCollision };
+  },
   "no-work-2036": async () => {
     const ep = await import("../src/episodes/no-work-2036/NoWork2036Episode");
     return { schedule: ep.schedule, estimated: ep.estimatedNoWork2036 };
