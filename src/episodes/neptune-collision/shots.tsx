@@ -1014,8 +1014,8 @@ export const thumbShot: ShotFn = (c) => {
   return (
     <Shot mood="sunset" camera={cam} fog={[90, 900]} shadowSize={14} keyDir={[0.2, 0.3, 1]}>
       <Rooftop t={c.t} seed="thumb" />
-      <FacetedNeptune radius={260} position={[-30, 150, -900]} rotation={[0.15, 0.5, 0.1]} ringTilt={0.22} detail={5} emissive="#1A2A66" />
-      <Sky t={c.t} tint="sunset" seed="thumb" y={40} radius={320} count={10} />
+      <FacetedNeptune radius={135} position={[-12, 118, -900]} rotation={[0.15, 0.5, 0.1]} ringTilt={0.26} detail={5} emissive="#1A2A66" />
+      <Sky t={c.t} tint="sunset" seed="thumb" y={22} radius={320} count={10} />
       <Hero pose={mergePose(REST, { headPitch: 0.25, headYaw: 0.5, expression: "alarm", lShoulder: [0.4, 0.5], rShoulder: [0.4, 0.5], lElbow: 0.5, rElbow: 0.5 })} position={[1.2, ROOF_Y, -6.6]} yaw={0.4} />
       <pointLight position={[1.2, 4, -3]} color={P.neptuneLight} intensity={14} distance={10} decay={2} />
     </Shot>
