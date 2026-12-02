@@ -1,0 +1,1246 @@
+{
+  "slug": "mosquito-pop",
+  "audio": "voiceover/mosquito-pop.mp3",
+  "durationInSeconds": 70.4261224489796,
+  "words": [
+    {
+      "text": "What",
+      "startMs": 140,
+      "endMs": 240,
+      "timestampMs": 190,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 280,
+      "endMs": 400,
+      "timestampMs": 340,
+      "confidence": null
+    },
+    {
+      "text": " happen",
+      "startMs": 460,
+      "endMs": 800,
+      "timestampMs": 630,
+      "confidence": null
+    },
+    {
+      "text": " if",
+      "startMs": 900,
+      "endMs": 1100,
+      "timestampMs": 1000,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 1180,
+      "endMs": 1400,
+      "timestampMs": 1290,
+      "confidence": null
+    },
+    {
+      "text": " mosquito",
+      "startMs": 1480,
+      "endMs": 1920,
+      "timestampMs": 1700,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 1980,
+      "endMs": 2160,
+      "timestampMs": 2070,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 2220,
+      "endMs": 2440,
+      "timestampMs": 2330,
+      "confidence": null
+    },
+    {
+      "text": " suddenly",
+      "startMs": 2720,
+      "endMs": 3060,
+      "timestampMs": 2890,
+      "confidence": null
+    },
+    {
+      "text": " exploded",
+      "startMs": 3120,
+      "endMs": 3880,
+      "timestampMs": 3500,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 3940,
+      "endMs": 4019,
+      "timestampMs": 3980,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 4059,
+      "endMs": 4140,
+      "timestampMs": 4100,
+      "confidence": null
+    },
+    {
+      "text": " exact",
+      "startMs": 4180,
+      "endMs": 4720,
+      "timestampMs": 4450,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 4780,
+      "endMs": 4980,
+      "timestampMs": 4880,
+      "confidence": null
+    },
+    {
+      "text": " time?",
+      "startMs": 5060,
+      "endMs": 5380,
+      "timestampMs": 5220,
+      "confidence": null
+    },
+    {
+      "text": " There",
+      "startMs": 6120,
+      "endMs": 6240,
+      "timestampMs": 6180,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 6260,
+      "endMs": 6340,
+      "timestampMs": 6300,
+      "confidence": null
+    },
+    {
+      "text": " potentially",
+      "startMs": 6380,
+      "endMs": 6960,
+      "timestampMs": 6670,
+      "confidence": null
+    },
+    {
+      "text": " trillions",
+      "startMs": 7060,
+      "endMs": 7640,
+      "timestampMs": 7350,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 7680,
+      "endMs": 7760,
+      "timestampMs": 7720,
+      "confidence": null
+    },
+    {
+      "text": " mosquitoes",
+      "startMs": 7780,
+      "endMs": 8260,
+      "timestampMs": 8020,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 8300,
+      "endMs": 8380,
+      "timestampMs": 8340,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 8400,
+      "endMs": 8500,
+      "timestampMs": 8450,
+      "confidence": null
+    },
+    {
+      "text": " planet,",
+      "startMs": 8560,
+      "endMs": 8900,
+      "timestampMs": 8730,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 9240,
+      "endMs": 9320,
+      "timestampMs": 9280,
+      "confidence": null
+    },
+    {
+      "text": " within",
+      "startMs": 9360,
+      "endMs": 9540,
+      "timestampMs": 9450,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 9580,
+      "endMs": 9680,
+      "timestampMs": 9630,
+      "confidence": null
+    },
+    {
+      "text": " single",
+      "startMs": 9780,
+      "endMs": 10060,
+      "timestampMs": 9920,
+      "confidence": null
+    },
+    {
+      "text": " second,",
+      "startMs": 10200,
+      "endMs": 10520,
+      "timestampMs": 10360,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 10940,
+      "endMs": 11200,
+      "timestampMs": 11070,
+      "confidence": null
+    },
+    {
+      "text": " single",
+      "startMs": 11320,
+      "endMs": 11560,
+      "timestampMs": 11440,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 11720,
+      "endMs": 11840,
+      "timestampMs": 11780,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 11880,
+      "endMs": 12000,
+      "timestampMs": 11940,
+      "confidence": null
+    },
+    {
+      "text": " burst",
+      "startMs": 12220,
+      "endMs": 12500,
+      "timestampMs": 12360,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 12560,
+      "endMs": 12720,
+      "timestampMs": 12640,
+      "confidence": null
+    },
+    {
+      "text": " tiny",
+      "startMs": 12800,
+      "endMs": 13120,
+      "timestampMs": 12960,
+      "confidence": null
+    },
+    {
+      "text": " pieces.",
+      "startMs": 13200,
+      "endMs": 13640,
+      "timestampMs": 13420,
+      "confidence": null
+    },
+    {
+      "text": " Swamps",
+      "startMs": 14320,
+      "endMs": 14680,
+      "timestampMs": 14500,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 14720,
+      "endMs": 14840,
+      "timestampMs": 14780,
+      "confidence": null
+    },
+    {
+      "text": " sound",
+      "startMs": 14900,
+      "endMs": 15060,
+      "timestampMs": 14980,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 15100,
+      "endMs": 15280,
+      "timestampMs": 15190,
+      "confidence": null
+    },
+    {
+      "text": " giant",
+      "startMs": 15380,
+      "endMs": 15700,
+      "timestampMs": 15540,
+      "confidence": null
+    },
+    {
+      "text": " bowls",
+      "startMs": 15780,
+      "endMs": 16000,
+      "timestampMs": 15890,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 16040,
+      "endMs": 16120,
+      "timestampMs": 16080,
+      "confidence": null
+    },
+    {
+      "text": " Rice",
+      "startMs": 16180,
+      "endMs": 16360,
+      "timestampMs": 16270,
+      "confidence": null
+    },
+    {
+      "text": " Krispies.",
+      "startMs": 16440,
+      "endMs": 16980,
+      "timestampMs": 16710,
+      "confidence": null
+    },
+    {
+      "text": " Anyone",
+      "startMs": 17480,
+      "endMs": 17740,
+      "timestampMs": 17610,
+      "confidence": null
+    },
+    {
+      "text": " standing",
+      "startMs": 17860,
+      "endMs": 18200,
+      "timestampMs": 18030,
+      "confidence": null
+    },
+    {
+      "text": " near",
+      "startMs": 18280,
+      "endMs": 18420,
+      "timestampMs": 18350,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18480,
+      "endMs": 18500,
+      "timestampMs": 18490,
+      "confidence": null
+    },
+    {
+      "text": " mosquito",
+      "startMs": 18540,
+      "endMs": 18920,
+      "timestampMs": 18730,
+      "confidence": null
+    },
+    {
+      "text": " swarm",
+      "startMs": 19020,
+      "endMs": 19320,
+      "timestampMs": 19170,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 19380,
+      "endMs": 19480,
+      "timestampMs": 19430,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 19520,
+      "endMs": 19660,
+      "timestampMs": 19590,
+      "confidence": null
+    },
+    {
+      "text": " covered",
+      "startMs": 19740,
+      "endMs": 20180,
+      "timestampMs": 19960,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 20220,
+      "endMs": 20340,
+      "timestampMs": 20280,
+      "confidence": null
+    },
+    {
+      "text": " insect",
+      "startMs": 20400,
+      "endMs": 20740,
+      "timestampMs": 20570,
+      "confidence": null
+    },
+    {
+      "text": " remains.",
+      "startMs": 20800,
+      "endMs": 21200,
+      "timestampMs": 21000,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 21840,
+      "endMs": 22100,
+      "timestampMs": 21970,
+      "confidence": null
+    },
+    {
+      "text": " after",
+      "startMs": 22200,
+      "endMs": 22400,
+      "timestampMs": 22300,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 22440,
+      "endMs": 22520,
+      "timestampMs": 22480,
+      "confidence": null
+    },
+    {
+      "text": " initial",
+      "startMs": 22560,
+      "endMs": 22860,
+      "timestampMs": 22710,
+      "confidence": null
+    },
+    {
+      "text": " chaos,",
+      "startMs": 22960,
+      "endMs": 23480,
+      "timestampMs": 23220,
+      "confidence": null
+    },
+    {
+      "text": " humanity",
+      "startMs": 23800,
+      "endMs": 24260,
+      "timestampMs": 24030,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 24300,
+      "endMs": 24400,
+      "timestampMs": 24350,
+      "confidence": null
+    },
+    {
+      "text": " experience",
+      "startMs": 24420,
+      "endMs": 25020,
+      "timestampMs": 24720,
+      "confidence": null
+    },
+    {
+      "text": " something",
+      "startMs": 25100,
+      "endMs": 25400,
+      "timestampMs": 25250,
+      "confidence": null
+    },
+    {
+      "text": " incredible.",
+      "startMs": 25500,
+      "endMs": 26200,
+      "timestampMs": 25850,
+      "confidence": null
+    },
+    {
+      "text": " Diseases",
+      "startMs": 26820,
+      "endMs": 27240,
+      "timestampMs": 27030,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 27300,
+      "endMs": 27420,
+      "timestampMs": 27360,
+      "confidence": null
+    },
+    {
+      "text": " malaria",
+      "startMs": 27480,
+      "endMs": 28000,
+      "timestampMs": 27740,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 28080,
+      "endMs": 28200,
+      "timestampMs": 28140,
+      "confidence": null
+    },
+    {
+      "text": " dengue",
+      "startMs": 28280,
+      "endMs": 28700,
+      "timestampMs": 28490,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 28760,
+      "endMs": 28920,
+      "timestampMs": 28840,
+      "confidence": null
+    },
+    {
+      "text": " lose",
+      "startMs": 29000,
+      "endMs": 29240,
+      "timestampMs": 29120,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 29280,
+      "endMs": 29440,
+      "timestampMs": 29360,
+      "confidence": null
+    },
+    {
+      "text": " primary",
+      "startMs": 29500,
+      "endMs": 29900,
+      "timestampMs": 29700,
+      "confidence": null
+    },
+    {
+      "text": " method",
+      "startMs": 29980,
+      "endMs": 30180,
+      "timestampMs": 30080,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 30220,
+      "endMs": 30300,
+      "timestampMs": 30260,
+      "confidence": null
+    },
+    {
+      "text": " transmission,",
+      "startMs": 30340,
+      "endMs": 30920,
+      "timestampMs": 30630,
+      "confidence": null
+    },
+    {
+      "text": " potentially",
+      "startMs": 31280,
+      "endMs": 31760,
+      "timestampMs": 31520,
+      "confidence": null
+    },
+    {
+      "text": " saving",
+      "startMs": 31860,
+      "endMs": 32119,
+      "timestampMs": 31990,
+      "confidence": null
+    },
+    {
+      "text": " hundreds",
+      "startMs": 32299,
+      "endMs": 32720,
+      "timestampMs": 32510,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 32780,
+      "endMs": 32880,
+      "timestampMs": 32830,
+      "confidence": null
+    },
+    {
+      "text": " thousands",
+      "startMs": 33000,
+      "endMs": 33420,
+      "timestampMs": 33210,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 33460,
+      "endMs": 33540,
+      "timestampMs": 33500,
+      "confidence": null
+    },
+    {
+      "text": " lives",
+      "startMs": 33580,
+      "endMs": 33880,
+      "timestampMs": 33730,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 34060,
+      "endMs": 34280,
+      "timestampMs": 34170,
+      "confidence": null
+    },
+    {
+      "text": " year.",
+      "startMs": 34400,
+      "endMs": 34640,
+      "timestampMs": 34520,
+      "confidence": null
+    },
+    {
+      "text": " However,",
+      "startMs": 35280,
+      "endMs": 35720,
+      "timestampMs": 35500,
+      "confidence": null
+    },
+    {
+      "text": " nature",
+      "startMs": 36120,
+      "endMs": 36520,
+      "timestampMs": 36320,
+      "confidence": null
+    },
+    {
+      "text": " wouldn't",
+      "startMs": 36700,
+      "endMs": 36940,
+      "timestampMs": 36820,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 36980,
+      "endMs": 37100,
+      "timestampMs": 37040,
+      "confidence": null
+    },
+    {
+      "text": " celebrating.",
+      "startMs": 37140,
+      "endMs": 37700,
+      "timestampMs": 37420,
+      "confidence": null
+    },
+    {
+      "text": " Fish,",
+      "startMs": 38300,
+      "endMs": 38600,
+      "timestampMs": 38450,
+      "confidence": null
+    },
+    {
+      "text": " frogs,",
+      "startMs": 38920,
+      "endMs": 39420,
+      "timestampMs": 39170,
+      "confidence": null
+    },
+    {
+      "text": " spiders,",
+      "startMs": 39680,
+      "endMs": 40080,
+      "timestampMs": 39880,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 40140,
+      "endMs": 40340,
+      "timestampMs": 40240,
+      "confidence": null
+    },
+    {
+      "text": " other",
+      "startMs": 40420,
+      "endMs": 40560,
+      "timestampMs": 40490,
+      "confidence": null
+    },
+    {
+      "text": " animals",
+      "startMs": 40660,
+      "endMs": 41040,
+      "timestampMs": 40850,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 41100,
+      "endMs": 41280,
+      "timestampMs": 41190,
+      "confidence": null
+    },
+    {
+      "text": " suddenly",
+      "startMs": 41380,
+      "endMs": 41760,
+      "timestampMs": 41570,
+      "confidence": null
+    },
+    {
+      "text": " lose",
+      "startMs": 41860,
+      "endMs": 42100,
+      "timestampMs": 41980,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 42160,
+      "endMs": 42200,
+      "timestampMs": 42180,
+      "confidence": null
+    },
+    {
+      "text": " source",
+      "startMs": 42260,
+      "endMs": 42480,
+      "timestampMs": 42370,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 42500,
+      "endMs": 42600,
+      "timestampMs": 42550,
+      "confidence": null
+    },
+    {
+      "text": " food.",
+      "startMs": 42680,
+      "endMs": 42980,
+      "timestampMs": 42830,
+      "confidence": null
+    },
+    {
+      "text": " Certain",
+      "startMs": 43580,
+      "endMs": 43820,
+      "timestampMs": 43700,
+      "confidence": null
+    },
+    {
+      "text": " plants",
+      "startMs": 43920,
+      "endMs": 44220,
+      "timestampMs": 44070,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 44260,
+      "endMs": 44340,
+      "timestampMs": 44300,
+      "confidence": null
+    },
+    {
+      "text": " rely",
+      "startMs": 44380,
+      "endMs": 44680,
+      "timestampMs": 44530,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 44720,
+      "endMs": 44820,
+      "timestampMs": 44770,
+      "confidence": null
+    },
+    {
+      "text": " mosquitoes",
+      "startMs": 44840,
+      "endMs": 45300,
+      "timestampMs": 45070,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 45340,
+      "endMs": 45440,
+      "timestampMs": 45390,
+      "confidence": null
+    },
+    {
+      "text": " pollination",
+      "startMs": 45480,
+      "endMs": 46100,
+      "timestampMs": 45790,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 46220,
+      "endMs": 46380,
+      "timestampMs": 46300,
+      "confidence": null
+    },
+    {
+      "text": " struggle",
+      "startMs": 46480,
+      "endMs": 46780,
+      "timestampMs": 46630,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 46840,
+      "endMs": 46900,
+      "timestampMs": 46870,
+      "confidence": null
+    },
+    {
+      "text": " reproduce.",
+      "startMs": 46960,
+      "endMs": 47540,
+      "timestampMs": 47250,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 48140,
+      "endMs": 48320,
+      "timestampMs": 48230,
+      "confidence": null
+    },
+    {
+      "text": " surprisingly,",
+      "startMs": 48420,
+      "endMs": 49100,
+      "timestampMs": 48760,
+      "confidence": null
+    },
+    {
+      "text": " many",
+      "startMs": 49480,
+      "endMs": 49720,
+      "timestampMs": 49600,
+      "confidence": null
+    },
+    {
+      "text": " ecosystems",
+      "startMs": 49800,
+      "endMs": 50420,
+      "timestampMs": 50110,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 50560,
+      "endMs": 50720,
+      "timestampMs": 50640,
+      "confidence": null
+    },
+    {
+      "text": " eventually",
+      "startMs": 50780,
+      "endMs": 51200,
+      "timestampMs": 50990,
+      "confidence": null
+    },
+    {
+      "text": " adapt,",
+      "startMs": 51260,
+      "endMs": 51680,
+      "timestampMs": 51470,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 51920,
+      "endMs": 52100,
+      "timestampMs": 52010,
+      "confidence": null
+    },
+    {
+      "text": " other",
+      "startMs": 52180,
+      "endMs": 52360,
+      "timestampMs": 52270,
+      "confidence": null
+    },
+    {
+      "text": " insects",
+      "startMs": 52420,
+      "endMs": 52800,
+      "timestampMs": 52610,
+      "confidence": null
+    },
+    {
+      "text": " filling",
+      "startMs": 52860,
+      "endMs": 53080,
+      "timestampMs": 52970,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 53100,
+      "endMs": 53180,
+      "timestampMs": 53140,
+      "confidence": null
+    },
+    {
+      "text": " gap.",
+      "startMs": 53220,
+      "endMs": 53520,
+      "timestampMs": 53370,
+      "confidence": null
+    },
+    {
+      "text": " And",
+      "startMs": 54120,
+      "endMs": 54200,
+      "timestampMs": 54160,
+      "confidence": null
+    },
+    {
+      "text": " because",
+      "startMs": 54260,
+      "endMs": 54560,
+      "timestampMs": 54410,
+      "confidence": null
+    },
+    {
+      "text": " mosquitoes",
+      "startMs": 54600,
+      "endMs": 55100,
+      "timestampMs": 54850,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 55140,
+      "endMs": 55280,
+      "timestampMs": 55210,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 55340,
+      "endMs": 55460,
+      "timestampMs": 55400,
+      "confidence": null
+    },
+    {
+      "text": " longer",
+      "startMs": 55540,
+      "endMs": 55780,
+      "timestampMs": 55660,
+      "confidence": null
+    },
+    {
+      "text": " exist,",
+      "startMs": 55840,
+      "endMs": 56300,
+      "timestampMs": 56070,
+      "confidence": null
+    },
+    {
+      "text": " humanity",
+      "startMs": 56640,
+      "endMs": 57080,
+      "timestampMs": 56860,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 57160,
+      "endMs": 57260,
+      "timestampMs": 57210,
+      "confidence": null
+    },
+    {
+      "text": " finally",
+      "startMs": 57480,
+      "endMs": 57860,
+      "timestampMs": 57670,
+      "confidence": null
+    },
+    {
+      "text": " enjoy",
+      "startMs": 57900,
+      "endMs": 58260,
+      "timestampMs": 58080,
+      "confidence": null
+    },
+    {
+      "text": " summer",
+      "startMs": 58420,
+      "endMs": 58700,
+      "timestampMs": 58560,
+      "confidence": null
+    },
+    {
+      "text": " evenings",
+      "startMs": 58780,
+      "endMs": 59140,
+      "timestampMs": 58960,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 59180,
+      "endMs": 59500,
+      "timestampMs": 59340,
+      "confidence": null
+    },
+    {
+      "text": " constantly",
+      "startMs": 59580,
+      "endMs": 60200,
+      "timestampMs": 59890,
+      "confidence": null
+    },
+    {
+      "text": " slapping",
+      "startMs": 60280,
+      "endMs": 60620,
+      "timestampMs": 60450,
+      "confidence": null
+    },
+    {
+      "text": " themselves.",
+      "startMs": 60640,
+      "endMs": 61140,
+      "timestampMs": 60890,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 61740,
+      "endMs": 61820,
+      "timestampMs": 61780,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 61880,
+      "endMs": 62040,
+      "timestampMs": 61960,
+      "confidence": null
+    },
+    {
+      "text": " itchy",
+      "startMs": 62080,
+      "endMs": 62300,
+      "timestampMs": 62190,
+      "confidence": null
+    },
+    {
+      "text": " bites,",
+      "startMs": 62360,
+      "endMs": 62720,
+      "timestampMs": 62540,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 63140,
+      "endMs": 63220,
+      "timestampMs": 63180,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 63280,
+      "endMs": 63440,
+      "timestampMs": 63360,
+      "confidence": null
+    },
+    {
+      "text": " buzzing",
+      "startMs": 63640,
+      "endMs": 63980,
+      "timestampMs": 63810,
+      "confidence": null
+    },
+    {
+      "text": " next",
+      "startMs": 64040,
+      "endMs": 64200,
+      "timestampMs": 64120,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 64239,
+      "endMs": 64300,
+      "timestampMs": 64269,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 64340,
+      "endMs": 64480,
+      "timestampMs": 64410,
+      "confidence": null
+    },
+    {
+      "text": " ear",
+      "startMs": 64560,
+      "endMs": 64700,
+      "timestampMs": 64630,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 64739,
+      "endMs": 64879,
+      "timestampMs": 64809,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 64959,
+      "endMs": 65140,
+      "timestampMs": 65049,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 65180,
+      "endMs": 65239,
+      "timestampMs": 65210,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 65280,
+      "endMs": 65340,
+      "timestampMs": 65310,
+      "confidence": null
+    },
+    {
+      "text": " morning.",
+      "startMs": 65379,
+      "endMs": 65740,
+      "timestampMs": 65560,
+      "confidence": null
+    },
+    {
+      "text": " For",
+      "startMs": 66300,
+      "endMs": 66420,
+      "timestampMs": 66360,
+      "confidence": null
+    },
+    {
+      "text": " once,",
+      "startMs": 66500,
+      "endMs": 66800,
+      "timestampMs": 66650,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 67100,
+      "endMs": 67160,
+      "timestampMs": 67130,
+      "confidence": null
+    },
+    {
+      "text": " explosion",
+      "startMs": 67200,
+      "endMs": 67800,
+      "timestampMs": 67500,
+      "confidence": null
+    },
+    {
+      "text": " might",
+      "startMs": 67920,
+      "endMs": 68140,
+      "timestampMs": 68030,
+      "confidence": null
+    },
+    {
+      "text": " actually",
+      "startMs": 68260,
+      "endMs": 68600,
+      "timestampMs": 68430,
+      "confidence": null
+    },
+    {
+      "text": " make",
+      "startMs": 68640,
+      "endMs": 68780,
+      "timestampMs": 68710,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 68820,
+      "endMs": 68900,
+      "timestampMs": 68860,
+      "confidence": null
+    },
+    {
+      "text": " world",
+      "startMs": 68960,
+      "endMs": 69160,
+      "timestampMs": 69060,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 69200,
+      "endMs": 69240,
+      "timestampMs": 69220,
+      "confidence": null
+    },
+    {
+      "text": " better",
+      "startMs": 69360,
+      "endMs": 69560,
+      "timestampMs": 69460,
+      "confidence": null
+    },
+    {
+      "text": " place.",
+      "startMs": 69640,
+      "endMs": 70040,
+      "timestampMs": 69840,
+      "confidence": null
+    }
+  ]
+}
