@@ -278,14 +278,27 @@ const c1Lick: ShotFn = (c) => {
 };
 
 /** Low angle: the sky turns blinding, the lawn yellows, the ice cream runs, he shields his eyes. */
-const c1Flash: ShotFn = (c) => {
+const c1Flash: ShotFn = (c) => flashScene(c, false);
+
+/** The flash beat; `thumb` adds heat haze and a drier park for the cover still. */
+function flashScene(c: Parameters<ShotFn>[0], thumb: boolean) {
   const k = k01(c.lt, 0, 0.5);
   const base = coneStance(HP, HYAW, { headPitch: 0.25, headYaw: -0.1, expression: "alarm", lean: -0.05 });
   const pose = shadeEyes(base.pose, HP, HYAW);
   const cam = move({ position: [HP[0] - 3.2, 1.3, HP[2] + 10], target: [HP[0] - 0.3, 4.3, HP[2] - 2] }, { position: [HP[0] - 2.8, 1.1, HP[2] + 9], target: [HP[0] - 0.3, 4.4, HP[2] - 2] }, c);
   return (
-    <Shot mood="day" camera={cam} fog={[50, 300]} shadowSize={16} light={1.35} shake={0.05 * (1 - k01(c.lt, 0.4, 1.4))} overlay={<Glare amount={0.55 - 0.2 * k01(c.lt, 0.5, 1.5)} x={0.72} y={0.08} />}>
-      <ParkSet dry={0.15 + 0.45 * k} />
+    <Shot mood={thumb ? "sunset" : "day"} camera={cam} fog={[50, 300]} shadowSize={16} light={thumb ? 1.6 : 1.35} shake={0.05 * (1 - k01(c.lt, 0.4, 1.4))} overlay={
+        thumb ? (
+          <>
+            <Haze amount={0.5} color="255,110,30" />
+            <Glare amount={0.6} x={0.95} y={0.55} color="255,214,140" />
+          </>
+        ) : (
+          <Glare amount={0.55 - 0.2 * k01(c.lt, 0.5, 1.5)} x={0.72} y={0.08} />
+        )
+      }
+    >
+      <ParkSet dry={thumb ? 0.8 : 0.15 + 0.45 * k} />
       <Sky t={c.t} tint="day" seed="park" />
       <SkySun position={[HP[0] + 22, 64, HP[2] - 110]} r={7} heat={1} glow={2.2} />
       <Hero pose={pose} position={HP} yaw={HYAW} />
@@ -293,7 +306,7 @@ const c1Flash: ShotFn = (c) => {
       <Sweat head={headPosition(pose, HP, HYAW)} t={c.t} amount={k} />
     </Shot>
   );
-};
+}
 
 // ---------------------------------------------------------------- 02 16× brighter
 
@@ -921,4 +934,4 @@ export const SHOTS: Record<string, CuedShot<ShotFn>[]> = {
 };
 
 /** Thumbnail: Slavoski shielding his eyes from a white-hot sun, his ice cream running. */
-export const thumbShot: ShotFn = (c) => c1Flash({ ...c, lt: 0.9, dur: 1.7, t: 10.5 });
+export const thumbShot: ShotFn = (c) => flashScene({ ...c, lt: 0.9, dur: 1.7, t: 10.5 }, true);
