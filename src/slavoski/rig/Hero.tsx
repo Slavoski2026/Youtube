@@ -370,7 +370,8 @@ const midGeoms = {
 };
 
 const scaleOf = new THREE.Vector3();
-const drawParts = (parts: Part[], mid: boolean) =>
+/** Geometry and matrix per body part (exported for effects that take the hero apart). */
+export const drawParts = (parts: Part[], mid: boolean) =>
   parts.map((p) => {
     if (!mid) return { ...p, geometry: geoms[p.kind] };
     if (p.kind !== "box") return { ...p, geometry: midGeoms[p.kind] };

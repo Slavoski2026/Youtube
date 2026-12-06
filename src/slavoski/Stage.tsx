@@ -162,6 +162,8 @@ export type StageProps = {
   children: React.ReactNode;
   /** HTML overlays drawn above the canvas but under the vignette. */
   overlay?: React.ReactNode;
+  /** Custom sky colours (top, horizon) drawn as a daylight gradient, e.g. a thin-air violet sky. Lighting still follows `mood`. */
+  skyColors?: { sky: string; glow: string };
 };
 
 const mixHex = (a: string, b: string, t: number) => new THREE.Color(a).lerp(new THREE.Color(b), t).getStyle();
@@ -183,18 +185,19 @@ export const Stage: React.FC<StageProps> = ({
   vignette = true,
   children,
   overlay,
+  skyColors,
 }) => {
   const video = useVideoConfig();
   const { fps } = video;
   const width = size?.width ?? video.width;
   const height = size?.height ?? video.height;
   const frame = useCurrentFrame();
-  const base = SKY[mood];
+  const base = skyColors ?? SKY[mood];
   const sky = dust > 0 ? mixHex(base.sky, P.dustSky, dust) : base.sky;
   const glow = dust > 0 ? mixHex(base.glow, P.dustSkyGlow, dust) : base.glow;
   const offset = shake(shakeSeed, frame / fps, shakeAmp);
   const lightMood: Mood = mood === "night" && dust > 0.5 ? "dust" : mood;
-  const gradient = GRADIENT.includes(mood);
+  const gradient = skyColors ? true : GRADIENT.includes(mood);
   const fogColor = gradient ? mixHex(sky, glow, 0.6) : sky;
   const starOpacity: Partial<Record<Mood, number>> = { space: 0.8, dawn: 0.25, sunset: 0.18, day: 0, overcast: 0, snow: 0, storm: 0 };
   // React context doesn't reliably cross into the R3F canvas: hand the detail level over explicitly.
