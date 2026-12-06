@@ -1,0 +1,1113 @@
+{
+  "slug": "atoms-double",
+  "audio": "voiceover/atoms-double.mp3",
+  "durationInSeconds": 58.2530612244898,
+  "words": [
+    {
+      "text": "What",
+      "startMs": 100,
+      "endMs": 180,
+      "timestampMs": 140,
+      "confidence": null
+    },
+    {
+      "text": " if",
+      "startMs": 240,
+      "endMs": 460,
+      "timestampMs": 350,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 560,
+      "endMs": 880,
+      "timestampMs": 720,
+      "confidence": null
+    },
+    {
+      "text": " atom",
+      "startMs": 960,
+      "endMs": 1160,
+      "timestampMs": 1060,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 1200,
+      "endMs": 1360,
+      "timestampMs": 1280,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 1420,
+      "endMs": 1640,
+      "timestampMs": 1530,
+      "confidence": null
+    },
+    {
+      "text": " suddenly",
+      "startMs": 1820,
+      "endMs": 2180,
+      "timestampMs": 2000,
+      "confidence": null
+    },
+    {
+      "text": " doubled",
+      "startMs": 2360,
+      "endMs": 2660,
+      "timestampMs": 2510,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 2700,
+      "endMs": 2800,
+      "timestampMs": 2750,
+      "confidence": null
+    },
+    {
+      "text": " size?",
+      "startMs": 2900,
+      "endMs": 3340,
+      "timestampMs": 3120,
+      "confidence": null
+    },
+    {
+      "text": " In",
+      "startMs": 3780,
+      "endMs": 3840,
+      "timestampMs": 3810,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 3880,
+      "endMs": 4019,
+      "timestampMs": 3950,
+      "confidence": null
+    },
+    {
+      "text": " instant,",
+      "startMs": 4100,
+      "endMs": 4500,
+      "timestampMs": 4300,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 4700,
+      "endMs": 4780,
+      "timestampMs": 4740,
+      "confidence": null
+    },
+    {
+      "text": " phone,",
+      "startMs": 4920,
+      "endMs": 5300,
+      "timestampMs": 5110,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 5480,
+      "endMs": 5560,
+      "timestampMs": 5520,
+      "confidence": null
+    },
+    {
+      "text": " house,",
+      "startMs": 5680,
+      "endMs": 6040,
+      "timestampMs": 5860,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 6220,
+      "endMs": 6360,
+      "timestampMs": 6290,
+      "confidence": null
+    },
+    {
+      "text": " oceans,",
+      "startMs": 6440,
+      "endMs": 6880,
+      "timestampMs": 6660,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7140,
+      "endMs": 7240,
+      "timestampMs": 7190,
+      "confidence": null
+    },
+    {
+      "text": " whole",
+      "startMs": 7320,
+      "endMs": 7520,
+      "timestampMs": 7420,
+      "confidence": null
+    },
+    {
+      "text": " planet",
+      "startMs": 7680,
+      "endMs": 8119,
+      "timestampMs": 7900,
+      "confidence": null
+    },
+    {
+      "text": " swell",
+      "startMs": 8300,
+      "endMs": 8660,
+      "timestampMs": 8480,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 8720,
+      "endMs": 8800,
+      "timestampMs": 8760,
+      "confidence": null
+    },
+    {
+      "text": " twice",
+      "startMs": 8880,
+      "endMs": 9240,
+      "timestampMs": 9060,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 9280,
+      "endMs": 9400,
+      "timestampMs": 9340,
+      "confidence": null
+    },
+    {
+      "text": " size.",
+      "startMs": 9500,
+      "endMs": 9900,
+      "timestampMs": 9700,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 10340,
+      "endMs": 10500,
+      "timestampMs": 10420,
+      "confidence": null
+    },
+    {
+      "text": " Earth's",
+      "startMs": 10560,
+      "endMs": 10860,
+      "timestampMs": 10710,
+      "confidence": null
+    },
+    {
+      "text": " mass",
+      "startMs": 10960,
+      "endMs": 11300,
+      "timestampMs": 11130,
+      "confidence": null
+    },
+    {
+      "text": " stays",
+      "startMs": 11440,
+      "endMs": 11640,
+      "timestampMs": 11540,
+      "confidence": null
+    },
+    {
+      "text": " exactly",
+      "startMs": 11680,
+      "endMs": 12220,
+      "timestampMs": 11950,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 12260,
+      "endMs": 12340,
+      "timestampMs": 12300,
+      "confidence": null
+    },
+    {
+      "text": " same.",
+      "startMs": 12400,
+      "endMs": 12680,
+      "timestampMs": 12540,
+      "confidence": null
+    },
+    {
+      "text": " So",
+      "startMs": 13140,
+      "endMs": 13280,
+      "timestampMs": 13210,
+      "confidence": null
+    },
+    {
+      "text": " surface",
+      "startMs": 13360,
+      "endMs": 13680,
+      "timestampMs": 13520,
+      "confidence": null
+    },
+    {
+      "text": " gravity",
+      "startMs": 13740,
+      "endMs": 14080,
+      "timestampMs": 13910,
+      "confidence": null
+    },
+    {
+      "text": " becomes",
+      "startMs": 14140,
+      "endMs": 14440,
+      "timestampMs": 14290,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 14640,
+      "endMs": 14820,
+      "timestampMs": 14730,
+      "confidence": null
+    },
+    {
+      "text": " times",
+      "startMs": 14920,
+      "endMs": 15240,
+      "timestampMs": 15080,
+      "confidence": null
+    },
+    {
+      "text": " weaker.",
+      "startMs": 15300,
+      "endMs": 15640,
+      "timestampMs": 15470,
+      "confidence": null
+    },
+    {
+      "text": " You'd",
+      "startMs": 16059,
+      "endMs": 16180,
+      "timestampMs": 16120,
+      "confidence": null
+    },
+    {
+      "text": " weigh",
+      "startMs": 16219,
+      "endMs": 16320,
+      "timestampMs": 16270,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 16379,
+      "endMs": 16460,
+      "timestampMs": 16420,
+      "confidence": null
+    },
+    {
+      "text": " quarter",
+      "startMs": 16540,
+      "endMs": 16880,
+      "timestampMs": 16710,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 16940,
+      "endMs": 17000,
+      "timestampMs": 16970,
+      "confidence": null
+    },
+    {
+      "text": " what",
+      "startMs": 17040,
+      "endMs": 17140,
+      "timestampMs": 17090,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 17200,
+      "endMs": 17280,
+      "timestampMs": 17240,
+      "confidence": null
+    },
+    {
+      "text": " do",
+      "startMs": 17300,
+      "endMs": 17400,
+      "timestampMs": 17350,
+      "confidence": null
+    },
+    {
+      "text": " now,",
+      "startMs": 17480,
+      "endMs": 17740,
+      "timestampMs": 17610,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 18180,
+      "endMs": 18260,
+      "timestampMs": 18220,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 18300,
+      "endMs": 18420,
+      "timestampMs": 18360,
+      "confidence": null
+    },
+    {
+      "text": " bigger",
+      "startMs": 18460,
+      "endMs": 18680,
+      "timestampMs": 18570,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 18760,
+      "endMs": 18980,
+      "timestampMs": 18870,
+      "confidence": null
+    },
+    {
+      "text": " spins",
+      "startMs": 19160,
+      "endMs": 19440,
+      "timestampMs": 19300,
+      "confidence": null
+    },
+    {
+      "text": " slower.",
+      "startMs": 19540,
+      "endMs": 19900,
+      "timestampMs": 19720,
+      "confidence": null
+    },
+    {
+      "text": " One",
+      "startMs": 20360,
+      "endMs": 20520,
+      "timestampMs": 20440,
+      "confidence": null
+    },
+    {
+      "text": " day",
+      "startMs": 20620,
+      "endMs": 20880,
+      "timestampMs": 20750,
+      "confidence": null
+    },
+    {
+      "text": " now",
+      "startMs": 21000,
+      "endMs": 21160,
+      "timestampMs": 21080,
+      "confidence": null
+    },
+    {
+      "text": " lasts",
+      "startMs": 21220,
+      "endMs": 21600,
+      "timestampMs": 21410,
+      "confidence": null
+    },
+    {
+      "text": " ninety-six",
+      "startMs": 21700,
+      "endMs": 22340,
+      "timestampMs": 22020,
+      "confidence": null
+    },
+    {
+      "text": " hours.",
+      "startMs": 22500,
+      "endMs": 22880,
+      "timestampMs": 22690,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 23380,
+      "endMs": 23480,
+      "timestampMs": 23430,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere",
+      "startMs": 23520,
+      "endMs": 23960,
+      "timestampMs": 23740,
+      "confidence": null
+    },
+    {
+      "text": " puffs",
+      "startMs": 24100,
+      "endMs": 24360,
+      "timestampMs": 24230,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 24420,
+      "endMs": 24540,
+      "timestampMs": 24480,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 24720,
+      "endMs": 24880,
+      "timestampMs": 24800,
+      "confidence": null
+    },
+    {
+      "text": " times",
+      "startMs": 24980,
+      "endMs": 25260,
+      "timestampMs": 25120,
+      "confidence": null
+    },
+    {
+      "text": " higher,",
+      "startMs": 25320,
+      "endMs": 25620,
+      "timestampMs": 25470,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 25900,
+      "endMs": 26000,
+      "timestampMs": 25950,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 26040,
+      "endMs": 26140,
+      "timestampMs": 26090,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 26220,
+      "endMs": 26480,
+      "timestampMs": 26350,
+      "confidence": null
+    },
+    {
+      "text": " air",
+      "startMs": 26580,
+      "endMs": 26760,
+      "timestampMs": 26670,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 26800,
+      "endMs": 26900,
+      "timestampMs": 26850,
+      "confidence": null
+    },
+    {
+      "text": " spread",
+      "startMs": 26940,
+      "endMs": 27160,
+      "timestampMs": 27050,
+      "confidence": null
+    },
+    {
+      "text": " over",
+      "startMs": 27200,
+      "endMs": 27340,
+      "timestampMs": 27270,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 27500,
+      "endMs": 27640,
+      "timestampMs": 27570,
+      "confidence": null
+    },
+    {
+      "text": " times",
+      "startMs": 27740,
+      "endMs": 28000,
+      "timestampMs": 27870,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 28040,
+      "endMs": 28120,
+      "timestampMs": 28080,
+      "confidence": null
+    },
+    {
+      "text": " area.",
+      "startMs": 28200,
+      "endMs": 28540,
+      "timestampMs": 28370,
+      "confidence": null
+    },
+    {
+      "text": " Air",
+      "startMs": 28980,
+      "endMs": 29080,
+      "timestampMs": 29030,
+      "confidence": null
+    },
+    {
+      "text": " pressure",
+      "startMs": 29160,
+      "endMs": 29440,
+      "timestampMs": 29300,
+      "confidence": null
+    },
+    {
+      "text": " drops",
+      "startMs": 29520,
+      "endMs": 29800,
+      "timestampMs": 29660,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 29840,
+      "endMs": 29940,
+      "timestampMs": 29890,
+      "confidence": null
+    },
+    {
+      "text": " one-sixteenth,",
+      "startMs": 30080,
+      "endMs": 30940,
+      "timestampMs": 30510,
+      "confidence": null
+    },
+    {
+      "text": " almost",
+      "startMs": 31360,
+      "endMs": 31680,
+      "timestampMs": 31520,
+      "confidence": null
+    },
+    {
+      "text": " thin",
+      "startMs": 31740,
+      "endMs": 31860,
+      "timestampMs": 31800,
+      "confidence": null
+    },
+    {
+      "text": " enough",
+      "startMs": 31900,
+      "endMs": 32100,
+      "timestampMs": 32000,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 32140,
+      "endMs": 32220,
+      "timestampMs": 32180,
+      "confidence": null
+    },
+    {
+      "text": " boil",
+      "startMs": 32340,
+      "endMs": 32560,
+      "timestampMs": 32450,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 32619,
+      "endMs": 32720,
+      "timestampMs": 32670,
+      "confidence": null
+    },
+    {
+      "text": " spit",
+      "startMs": 32840,
+      "endMs": 33100,
+      "timestampMs": 32970,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 33160,
+      "endMs": 33240,
+      "timestampMs": 33200,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 33280,
+      "endMs": 33380,
+      "timestampMs": 33330,
+      "confidence": null
+    },
+    {
+      "text": " tongue.",
+      "startMs": 33440,
+      "endMs": 33740,
+      "timestampMs": 33590,
+      "confidence": null
+    },
+    {
+      "text": " In",
+      "startMs": 34220,
+      "endMs": 34340,
+      "timestampMs": 34280,
+      "confidence": null
+    },
+    {
+      "text": " orbit,",
+      "startMs": 34420,
+      "endMs": 34700,
+      "timestampMs": 34560,
+      "confidence": null
+    },
+    {
+      "text": " nothing",
+      "startMs": 35160,
+      "endMs": 35480,
+      "timestampMs": 35320,
+      "confidence": null
+    },
+    {
+      "text": " moved.",
+      "startMs": 35540,
+      "endMs": 35860,
+      "timestampMs": 35700,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 36280,
+      "endMs": 36340,
+      "timestampMs": 36310,
+      "confidence": null
+    },
+    {
+      "text": " ground",
+      "startMs": 36420,
+      "endMs": 36820,
+      "timestampMs": 36620,
+      "confidence": null
+    },
+    {
+      "text": " rose",
+      "startMs": 36900,
+      "endMs": 37120,
+      "timestampMs": 37010,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 37160,
+      "endMs": 37240,
+      "timestampMs": 37200,
+      "confidence": null
+    },
+    {
+      "text": " meet",
+      "startMs": 37300,
+      "endMs": 37460,
+      "timestampMs": 37380,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 37500,
+      "endMs": 37620,
+      "timestampMs": 37560,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 38080,
+      "endMs": 38160,
+      "timestampMs": 38120,
+      "confidence": null
+    },
+    {
+      "text": " space",
+      "startMs": 38240,
+      "endMs": 38460,
+      "timestampMs": 38350,
+      "confidence": null
+    },
+    {
+      "text": " station",
+      "startMs": 38500,
+      "endMs": 38800,
+      "timestampMs": 38650,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 38840,
+      "endMs": 38940,
+      "timestampMs": 38890,
+      "confidence": null
+    },
+    {
+      "text": " now",
+      "startMs": 38980,
+      "endMs": 39140,
+      "timestampMs": 39060,
+      "confidence": null
+    },
+    {
+      "text": " buried",
+      "startMs": 39200,
+      "endMs": 39460,
+      "timestampMs": 39330,
+      "confidence": null
+    },
+    {
+      "text": " six",
+      "startMs": 39640,
+      "endMs": 39880,
+      "timestampMs": 39760,
+      "confidence": null
+    },
+    {
+      "text": " thousand",
+      "startMs": 40020,
+      "endMs": 40420,
+      "timestampMs": 40220,
+      "confidence": null
+    },
+    {
+      "text": " kilometers",
+      "startMs": 40500,
+      "endMs": 41020,
+      "timestampMs": 40760,
+      "confidence": null
+    },
+    {
+      "text": " underground.",
+      "startMs": 41080,
+      "endMs": 41640,
+      "timestampMs": 41360,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 42080,
+      "endMs": 42180,
+      "timestampMs": 42130,
+      "confidence": null
+    },
+    {
+      "text": " here's",
+      "startMs": 42240,
+      "endMs": 42460,
+      "timestampMs": 42350,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 42480,
+      "endMs": 42600,
+      "timestampMs": 42540,
+      "confidence": null
+    },
+    {
+      "text": " real",
+      "startMs": 42660,
+      "endMs": 42840,
+      "timestampMs": 42750,
+      "confidence": null
+    },
+    {
+      "text": " twist.",
+      "startMs": 42920,
+      "endMs": 43280,
+      "timestampMs": 43100,
+      "confidence": null
+    },
+    {
+      "text": " Atoms",
+      "startMs": 43760,
+      "endMs": 44020,
+      "timestampMs": 43890,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 44060,
+      "endMs": 44200,
+      "timestampMs": 44130,
+      "confidence": null
+    },
+    {
+      "text": " this",
+      "startMs": 44280,
+      "endMs": 44440,
+      "timestampMs": 44360,
+      "confidence": null
+    },
+    {
+      "text": " size",
+      "startMs": 44500,
+      "endMs": 44800,
+      "timestampMs": 44650,
+      "confidence": null
+    },
+    {
+      "text": " because",
+      "startMs": 44860,
+      "endMs": 45100,
+      "timestampMs": 44980,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 45140,
+      "endMs": 45240,
+      "timestampMs": 45190,
+      "confidence": null
+    },
+    {
+      "text": " nature's",
+      "startMs": 45320,
+      "endMs": 45700,
+      "timestampMs": 45510,
+      "confidence": null
+    },
+    {
+      "text": " constants.",
+      "startMs": 45760,
+      "endMs": 46320,
+      "timestampMs": 46040,
+      "confidence": null
+    },
+    {
+      "text": " To",
+      "startMs": 46680,
+      "endMs": 46780,
+      "timestampMs": 46730,
+      "confidence": null
+    },
+    {
+      "text": " double",
+      "startMs": 46860,
+      "endMs": 47100,
+      "timestampMs": 46980,
+      "confidence": null
+    },
+    {
+      "text": " them,",
+      "startMs": 47160,
+      "endMs": 47340,
+      "timestampMs": 47250,
+      "confidence": null
+    },
+    {
+      "text": " you'd",
+      "startMs": 47620,
+      "endMs": 47700,
+      "timestampMs": 47660,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 47740,
+      "endMs": 47860,
+      "timestampMs": 47800,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 47900,
+      "endMs": 48020,
+      "timestampMs": 47960,
+      "confidence": null
+    },
+    {
+      "text": " weaken",
+      "startMs": 48100,
+      "endMs": 48380,
+      "timestampMs": 48240,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 48420,
+      "endMs": 48520,
+      "timestampMs": 48470,
+      "confidence": null
+    },
+    {
+      "text": " force",
+      "startMs": 48580,
+      "endMs": 48840,
+      "timestampMs": 48710,
+      "confidence": null
+    },
+    {
+      "text": " holding",
+      "startMs": 48900,
+      "endMs": 49140,
+      "timestampMs": 49020,
+      "confidence": null
+    },
+    {
+      "text": " electrons",
+      "startMs": 49180,
+      "endMs": 49680,
+      "timestampMs": 49430,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 49720,
+      "endMs": 49820,
+      "timestampMs": 49770,
+      "confidence": null
+    },
+    {
+      "text": " place.",
+      "startMs": 49860,
+      "endMs": 50240,
+      "timestampMs": 50050,
+      "confidence": null
+    },
+    {
+      "text": " Bonds",
+      "startMs": 50760,
+      "endMs": 51080,
+      "timestampMs": 50920,
+      "confidence": null
+    },
+    {
+      "text": " loosen,",
+      "startMs": 51180,
+      "endMs": 51600,
+      "timestampMs": 51390,
+      "confidence": null
+    },
+    {
+      "text": " colors",
+      "startMs": 51860,
+      "endMs": 52200,
+      "timestampMs": 52030,
+      "confidence": null
+    },
+    {
+      "text": " shift,",
+      "startMs": 52280,
+      "endMs": 52580,
+      "timestampMs": 52430,
+      "confidence": null
+    },
+    {
+      "text": " mountains",
+      "startMs": 52980,
+      "endMs": 53400,
+      "timestampMs": 53190,
+      "confidence": null
+    },
+    {
+      "text": " crumble,",
+      "startMs": 53540,
+      "endMs": 54000,
+      "timestampMs": 53770,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 54460,
+      "endMs": 54540,
+      "timestampMs": 54500,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 54560,
+      "endMs": 54640,
+      "timestampMs": 54600,
+      "confidence": null
+    },
+    {
+      "text": " chemistry",
+      "startMs": 54680,
+      "endMs": 55060,
+      "timestampMs": 54870,
+      "confidence": null
+    },
+    {
+      "text": " keeping",
+      "startMs": 55140,
+      "endMs": 55380,
+      "timestampMs": 55260,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 55420,
+      "endMs": 55480,
+      "timestampMs": 55450,
+      "confidence": null
+    },
+    {
+      "text": " alive,",
+      "startMs": 55520,
+      "endMs": 55920,
+      "timestampMs": 55720,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 56380,
+      "endMs": 56460,
+      "timestampMs": 56420,
+      "confidence": null
+    },
+    {
+      "text": " might",
+      "startMs": 56520,
+      "endMs": 56700,
+      "timestampMs": 56610,
+      "confidence": null
+    },
+    {
+      "text": " simply",
+      "startMs": 56760,
+      "endMs": 57040,
+      "timestampMs": 56900,
+      "confidence": null
+    },
+    {
+      "text": " stop",
+      "startMs": 57180,
+      "endMs": 57400,
+      "timestampMs": 57290,
+      "confidence": null
+    },
+    {
+      "text": " working.",
+      "startMs": 57480,
+      "endMs": 57860,
+      "timestampMs": 57670,
+      "confidence": null
+    }
+  ]
+}
