@@ -240,14 +240,30 @@ export const LightningBolt: React.FC<{ top: V3; bottom: V3; flash: number; seed?
   );
 };
 
-/** Snow: slow, drifting faceted flakes in a box around `center` (seeded, frame-driven). */
-export const Snow: React.FC<{ center: V3; size?: [number, number, number]; t: number; count?: number; seed?: string; speed?: number }> = ({
+/** Snow: slow, drifting faceted flakes in a box around `center` (seeded, frame-driven). `color` grey for ash fall. */
+export const Snow: React.FC<{
+  center: V3;
+  size?: [number, number, number];
+  t: number;
+  count?: number;
+  seed?: string;
+  speed?: number;
+  color?: string;
+  flake?: number;
+  /** Camera position: flakes nearer than `capDist` shrink so none looks bigger than one at that distance (no giant blobs over the lens). */
+  near?: V3;
+  capDist?: number;
+}> = ({
   center,
   size = [30, 20, 30],
   t,
   count = 400,
   seed = "snow",
   speed = 2.2,
+  color = "#F4F8FF",
+  flake = 1,
+  near,
+  capDist = 14,
 }) => {
   const ref = useRef<THREE.InstancedMesh>(null);
   const flakes = useMemo(
@@ -268,7 +284,9 @@ export const Snow: React.FC<{ center: V3; size?: [number, number, number]; t: nu
       const k = (f.o + (t * speed) / size[1]) % 1;
       tmp.position.set(center[0] + f.x + Math.sin(t * 0.9 + f.w) * 0.6, center[1] + size[1] / 2 - k * size[1], center[2] + f.z + Math.cos(t * 0.7 + f.w) * 0.4);
       tmp.rotation.set(t + f.w, t * 0.7, 0);
-      tmp.scale.setScalar(f.s / 0.1);
+      const d = near ? Math.hypot(tmp.position.x - near[0], tmp.position.y - near[1], tmp.position.z - near[2]) : Infinity;
+      const cap = d < 1.2 ? 0.0001 : Math.min(1, d / capDist);
+      tmp.scale.setScalar((f.s / 0.1) * flake * cap);
       tmp.updateMatrix();
       m.setMatrixAt(i, tmp.matrix);
     });
@@ -277,7 +295,7 @@ export const Snow: React.FC<{ center: V3; size?: [number, number, number]; t: nu
   return (
     <instancedMesh ref={ref} args={[undefined, undefined, flakes.length]} key={flakes.length}>
       <IcoG args={[0.1, 0]} />
-      <meshBasicMaterial color="#F4F8FF" toneMapped={false} />
+      <meshBasicMaterial color={color} toneMapped={false} />
     </instancedMesh>
   );
 };
