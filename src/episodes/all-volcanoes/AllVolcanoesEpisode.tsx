@@ -46,7 +46,6 @@ export const AllVolcanoesEpisode: React.FC<AllVolcanoesProps> = ({ manifest }) =
       { src: "sfx/impact-boom.mp3", at: start("cold.1") + 0.15, volume: 0.35 },
       { src: "sfx/quake-rumble.mp3", at: start("cold.1") + 0.4, volume: 0.3, duration: 2.6, fade: 0.6 },
       { src: "sfx/eruption-roar.mp3", at: start("cold.2"), volume: 0.6 },
-      { src: "sfx/eruption-roar.mp3", at: start("cold.2") + 0.35, volume: 0.4 },
       // underwater rumble
       { src: "sfx/quake-rumble.mp3", at: start("c1.2"), volume: 0.18, duration: 1.8, fade: 0.5 },
       // all at once
@@ -54,9 +53,7 @@ export const AllVolcanoesEpisode: React.FC<AllVolcanoesProps> = ({ manifest }) =
       { src: "sfx/impact-boom.mp3", at: wordAt(words, "erupted", start("c2.0"), start("c2.0") + 0.6) + 0.1, volume: 0.3 },
       { src: "sfx/quake-rumble.mp3", at: start("c2.1"), volume: 0.28, duration: 2.6, fade: 0.6 },
       { src: "sfx/eruption-roar.mp3", at: start("c2.1") + 0.2, volume: 0.35 },
-      // ash, the airport, the sea blast, the wave
-      { src: "sfx/blizzard-wind.mp3", at: start("c3.0") + 0.2, volume: 0.18 },
-      { src: "sfx/blizzard-wind.mp3", at: start("c3.0") + 1.1, volume: 0.18 },
+      // the airport, the sea blast, the wave
       { src: "sfx/power-down.mp3", at: start("c3.1") + 0.2, volume: 0.14, duration: 1.0, fade: 0.4 },
       { src: "sfx/impact-boom.mp3", at: start("c3.2") + 0.2, volume: 0.32 },
       { src: "sfx/moon-whoosh.mp3", at: start("c3.3") - 0.1, volume: 0.25 },
@@ -64,19 +61,13 @@ export const AllVolcanoesEpisode: React.FC<AllVolcanoesProps> = ({ manifest }) =
       { src: "sfx/tsunami-wave.mp3", at: start("c3.3") + 0.8, volume: 0.45 },
       // lava night
       { src: "sfx/quake-rumble.mp3", at: start("c4.0"), volume: 0.2, duration: 2.8, fade: 0.8 },
-      // the cold comes: wind, chained (the effect is only ~1 s long)
-      ...[0, 0.9].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c5.2") + 0.3 + d, volume: 0.2 })),
-      ...[0, 0.9, 1.8].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c6.2") + 0.1 + d, volume: 0.24 })),
-      ...[0, 0.9].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c6.3") + 0.2 + d, volume: 0.22 })),
+      // the cold acts stay quiet under the voice (no wind loop: the old "blizzard-wind" was a whistle that read as an alarm)
       // 1815
       { src: "sfx/eruption-roar.mp3", at: wordAt(words, "eruption", start("c7.0"), start("c7.0") + 1.4), volume: 0.6 },
       { src: "sfx/impact-boom.mp3", at: wordAt(words, "eruption", start("c7.0"), start("c7.0") + 1.4) + 0.05, volume: 0.25 },
-      ...[0, 0.9].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c7.2") + 0.2 + d, volume: 0.2 })),
       // hundreds at once, then years of cold, then the fire
       { src: "sfx/eruption-roar.mp3", at: start("c8.1"), volume: 0.45 },
       { src: "sfx/quake-rumble.mp3", at: start("c8.1"), volume: 0.2, duration: 1.6, fade: 0.5 },
-      ...[0, 0.9, 1.8].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c8.2") + 0.1 + d, volume: 0.22 })),
-      ...[0, 0.9, 1.8, 2.7].map((d) => ({ src: "sfx/blizzard-wind.mp3", at: start("c8.3") + 0.1 + d, volume: 0.13 })),
       { src: "sfx/end-sting.mp3", at: last.end + 0.6, volume: 0.7 },
     ];
     return cues.filter((c) => c.at >= 0);

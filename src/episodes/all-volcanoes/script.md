@@ -3,7 +3,8 @@
 The user's script with the light trim they picked (option B). Voiceover: Mark, 1 take, 65.8 s, pauses
 tightened (cap 0.2 s, beats kept before "It would be the sky", after it, and before "Ironically") to 61.0 s.
 ElevenLabs spend: voiceover 1,025 + Scribe 362 + 3 sound effects (eruption-roar, blizzard-wind,
-tsunami-wave) 50 = 1,437 credits.
+tsunami-wave) 50 = 1,437 credits. blizzard-wind turned out to be a whistle that read as an alarm;
+the user disliked it, so it was removed.
 
 **Title card:** WHAT IF EVERY / VOLCANO / ERUPTED AT ONCE?
 What would happen if every volcano on Earth erupted at the exact same time?

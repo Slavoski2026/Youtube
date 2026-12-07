@@ -86,11 +86,14 @@ const SeaTint: React.FC = () => (
   <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(90,170,220,0.32) 0%, rgba(30,90,150,0.18) 35%, rgba(10,40,80,0.22) 100%)", pointerEvents: "none" }} />
 );
 
-/** Hero pose: both arms hugging the chest (cold). Hands sit in front of the torso, clear of it. */
-const hugPose = (pos: V3, over: Partial<Pose> = {}): Pose => {
+/** A point given in the hero's own frame (x to his left, z forward) placed in the world for a hero at `pos` turned by `yaw`. */
+const local = (pos: V3, yaw: number, [x, y, z]: V3): V3 => [pos[0] + x * Math.cos(yaw) + z * Math.sin(yaw), pos[1] + y, pos[2] - x * Math.sin(yaw) + z * Math.cos(yaw)];
+
+/** Hero pose: both arms hugging the chest (cold). Hands sit in front of the torso, clear of it. Pass the hero's yaw. */
+const hugPose = (pos: V3, over: Partial<Pose> = {}, yaw = 0): Pose => {
   const base = mergePose(REST, { expression: "worried", ...over });
-  const l = reach(base, "l", [pos[0] + 0.35, pos[1] + 2.75, pos[2] + 0.62], { position: pos }).pose;
-  return reach(l, "r", [pos[0] - 0.35, pos[1] + 2.6, pos[2] + 0.66], { position: pos }).pose;
+  const l = reach(base, "l", local(pos, yaw, [0.35, 2.75, 0.62]), { position: pos, yaw }).pose;
+  return reach(l, "r", local(pos, yaw, [-0.35, 2.6, 0.66]), { position: pos, yaw }).pose;
 };
 
 /** A seeded shiver offset (cold). */
@@ -430,7 +433,7 @@ const c5Yard: ShotFn = (c) => {
   return (
     <Shot mood="overcast" camera={cam} fog={[60, 900]} shadowSize={16} dust={0.35} light={0.75}>
       <Backyard t={c.t} temp={temp} fade={0.55} ash={0.5} volcano={{ erupt: 0.8, drift: 0.3 }} lemonade={false} />
-      <Hero pose={hugPose(pos, { headYaw: 0.35, headPitch: 0.05 })} position={pos} yaw={-0.25} />
+      <Hero pose={hugPose(pos, { headYaw: 0.35, headPitch: 0.05 }, -0.25)} position={pos} yaw={-0.25} />
       <HazySun position={[-40, 230, -500]} size={18} dim={0.75} />
       <AshCeiling y={140} t={c.t} radius={600} color="#8A827E" count={50} opacity={0.9} />
     </Shot>
@@ -501,7 +504,7 @@ const c6Winter: ShotFn = (c) => {
   return (
     <Shot mood="snow" camera={cam} fog={[40, 700]} shadowSize={20} light={0.85}>
       <Backyard t={c.t} snow={1} temp={-6} volcano={{ erupt: 0.6, drift: 0.35, ash: 0.6 }} />
-      <Hero pose={hugPose(pos, { headYaw: 0.2, headPitch: 0.15 })} position={pos} yaw={0.2} />
+      <Hero pose={hugPose(pos, { headYaw: 0.2, headPitch: 0.15 }, 0.2)} position={pos} yaw={0.2} />
       <Snow center={[1, 8, 8]} size={[26, 16, 24]} t={c.t} count={600} seed="yardsnow" speed={2} near={cam.position} />
     </Shot>
   );
@@ -621,13 +624,18 @@ const c8Years: ShotFn = (c) => {
   );
 };
 
-/** "Ironically": snowed in, Slavoski lights the barbecue and holds his hands to the flames. */
+/** "Ironically": snowed in, Slavoski lights the barbecue and holds his hands out over the flames (he faces −Z, the grill). */
 const FIRE_HERO: V3 = [GRILL_AT[0] - 0.2, 0, GRILL_AT[2] + 2.0];
+const FIRE_YAW = Math.PI;
 const firePose = (lt: number) => {
   const base = mergePose(REST, { expression: "worried", headPitch: -0.25, lean: 0.12 });
   const reachK = k01(lt, 0.2, 1.0);
-  const l = reach(base, "l", [FIRE_HERO[0] + 0.55, GRILL.top + 1.0 + (1 - reachK) * 0.6, FIRE_HERO[2] - 0.95 * reachK - 0.2], { position: FIRE_HERO }).pose;
-  return reach(l, "r", [FIRE_HERO[0] - 0.55 + 0.4, GRILL.top + 1.0 + (1 - reachK) * 0.6, FIRE_HERO[2] - 0.95 * reachK - 0.2], { position: FIRE_HERO }).pose;
+  // hands in front of him, palms over the grill's near rim (local: x to his left, z forward)
+  // chest height, just over the near rim (z ≈ -0.6), clear of the flames (they reach y ≈ 3.2 inside r ≈ 0.8)
+  const y = GRILL.top + 0.7 + (1 - reachK) * 0.5;
+  const fwd = 0.6 + 0.4 * reachK;
+  const l = reach(base, "l", local(FIRE_HERO, FIRE_YAW, [0.5, y, fwd]), { position: FIRE_HERO, yaw: FIRE_YAW }).pose;
+  return reach(l, "r", local(FIRE_HERO, FIRE_YAW, [-0.5, y, fwd]), { position: FIRE_HERO, yaw: FIRE_YAW }).pose;
 };
 const c8Fire: ShotFn = (c) => {
   const cam = move({ position: [-1.5, 4.2, 15], target: [2.6, 3.2, -1] }, { position: [-1.0, 4.0, 13.4], target: [2.6, 3.2, -1] }, c);
@@ -635,7 +643,7 @@ const c8Fire: ShotFn = (c) => {
   return (
     <Shot mood="snow" camera={cam} fog={[40, 700]} shadowSize={16} light={0.7}>
       <Backyard t={c.t} snow={1} temp={-14} grillFire={fire} volcano={{ erupt: 0.5, drift: 0.4, glow: 0.6, ash: 0.6 }} />
-      <Hero pose={firePose(c.lt)} position={FIRE_HERO} yaw={Math.PI} />
+      <Hero pose={firePose(c.lt)} position={FIRE_HERO} yaw={FIRE_YAW} />
       <Snow center={[2, 8, 6]} size={[24, 16, 22]} t={c.t} count={500} seed="firesnow" speed={2} near={cam.position} />
     </Shot>
   );
@@ -644,13 +652,13 @@ const c8Fire: ShotFn = (c) => {
 /** "Caused by fire": his face, lit orange by the flames, snow drifting past. */
 const c8Face: ShotFn = (c) => {
   const pose = mergePose(firePose(2), { expression: c.lt > 1.1 ? "relief" : "worried", headPitch: -0.1 });
-  const head = headPosition(pose, FIRE_HERO, Math.PI);
+  const head = headPosition(pose, FIRE_HERO, FIRE_YAW);
   // from his left-front, clear of the grill lid (front) and the thermometer post (right)
   const cam = move({ position: [head[0] - 6.0, head[1] + 0.3, head[2] - 6.4], target: [head[0], head[1] - 0.8, head[2]] }, { position: [head[0] - 5.4, head[1] + 0.25, head[2] - 5.8], target: [head[0], head[1] - 0.8, head[2]] }, c);
   return (
     <Shot mood="snow" camera={cam} fog={[30, 500]} shadowSize={10} light={0.6}>
       <Backyard t={c.t} snow={1} temp={-14} grillFire={1} volcano={{ erupt: 0.5, drift: 0.4, glow: 0.6, ash: 0.6 }} />
-      <Hero pose={pose} position={FIRE_HERO} yaw={Math.PI} />
+      <Hero pose={pose} position={FIRE_HERO} yaw={FIRE_YAW} />
       <pointLight position={[GRILL_AT[0], GRILL.top + 1.4, GRILL_AT[2] + 0.8]} color="#FF9A3A" intensity={12} distance={6} decay={2} />
       <Snow center={[head[0] - 2.2, head[1], head[2] - 2.2]} size={[7, 5, 7]} t={c.t} count={90} seed="facesnow" speed={0.9} near={cam.position} />
     </Shot>
@@ -664,7 +672,7 @@ const c8Away: ShotFn = (c) => {
   return (
     <Shot mood="snow" camera={cam} fog={[60, 900]} shadowSize={60} light={0.7}>
       <Backyard t={c.t} snow={1} temp={-14} grillFire={1} volcano={{ erupt: 0.5, drift: 0.4, glow: 0.6, ash: 0.6 }} />
-      <Hero pose={firePose(2)} position={FIRE_HERO} yaw={Math.PI} />
+      <Hero pose={firePose(2)} position={FIRE_HERO} yaw={FIRE_YAW} />
       <Halo position={[GRILL_AT[0], GRILL.top + 1, GRILL_AT[2]]} size={16} color={P.fire} opacity={0.45} />
       <Snow center={[cam.position[0], cam.position[1] - 4, cam.position[2] - 12]} size={[40, 20, 30]} t={c.t} count={600} seed="awaysnow" speed={2} flake={1.6} near={cam.position} />
     </Shot>
