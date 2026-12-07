@@ -1,0 +1,1162 @@
+{
+  "slug": "all-volcanoes",
+  "audio": "voiceover/all-volcanoes.mp3",
+  "durationInSeconds": 61.02204081632653,
+  "words": [
+    {
+      "text": "What",
+      "startMs": 140,
+      "endMs": 240,
+      "timestampMs": 190,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 300,
+      "endMs": 420,
+      "timestampMs": 360,
+      "confidence": null
+    },
+    {
+      "text": " happen",
+      "startMs": 500,
+      "endMs": 820,
+      "timestampMs": 660,
+      "confidence": null
+    },
+    {
+      "text": " if",
+      "startMs": 940,
+      "endMs": 1140,
+      "timestampMs": 1040,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 1220,
+      "endMs": 1460,
+      "timestampMs": 1340,
+      "confidence": null
+    },
+    {
+      "text": " volcano",
+      "startMs": 1540,
+      "endMs": 2040,
+      "timestampMs": 1790,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 2080,
+      "endMs": 2260,
+      "timestampMs": 2170,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 2320,
+      "endMs": 2580,
+      "timestampMs": 2450,
+      "confidence": null
+    },
+    {
+      "text": " erupted",
+      "startMs": 2660,
+      "endMs": 3100,
+      "timestampMs": 2880,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 3160,
+      "endMs": 3240,
+      "timestampMs": 3200,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3280,
+      "endMs": 3360,
+      "timestampMs": 3320,
+      "confidence": null
+    },
+    {
+      "text": " exact",
+      "startMs": 3420,
+      "endMs": 3980,
+      "timestampMs": 3700,
+      "confidence": null
+    },
+    {
+      "text": " same",
+      "startMs": 4040,
+      "endMs": 4260,
+      "timestampMs": 4150,
+      "confidence": null
+    },
+    {
+      "text": " time?",
+      "startMs": 4340,
+      "endMs": 4660,
+      "timestampMs": 4500,
+      "confidence": null
+    },
+    {
+      "text": " There",
+      "startMs": 4909,
+      "endMs": 5049,
+      "timestampMs": 4979,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 5089,
+      "endMs": 5209,
+      "timestampMs": 5149,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 5289,
+      "endMs": 5549,
+      "timestampMs": 5419,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 5729,
+      "endMs": 5849,
+      "timestampMs": 5789,
+      "confidence": null
+    },
+    {
+      "text": " thousand",
+      "startMs": 5929,
+      "endMs": 6289,
+      "timestampMs": 6109,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 6409,
+      "endMs": 6629,
+      "timestampMs": 6519,
+      "confidence": null
+    },
+    {
+      "text": " hundred",
+      "startMs": 6709,
+      "endMs": 6929,
+      "timestampMs": 6819,
+      "confidence": null
+    },
+    {
+      "text": " fifty",
+      "startMs": 7149,
+      "endMs": 7449,
+      "timestampMs": 7299,
+      "confidence": null
+    },
+    {
+      "text": " potentially",
+      "startMs": 7569,
+      "endMs": 8149,
+      "timestampMs": 7859,
+      "confidence": null
+    },
+    {
+      "text": " active",
+      "startMs": 8249,
+      "endMs": 8489,
+      "timestampMs": 8369,
+      "confidence": null
+    },
+    {
+      "text": " volcanoes",
+      "startMs": 8549,
+      "endMs": 9069,
+      "timestampMs": 8809,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 9109,
+      "endMs": 9189,
+      "timestampMs": 9149,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 9209,
+      "endMs": 9329,
+      "timestampMs": 9269,
+      "confidence": null
+    },
+    {
+      "text": " planet,",
+      "startMs": 9369,
+      "endMs": 9709,
+      "timestampMs": 9539,
+      "confidence": null
+    },
+    {
+      "text": " plus",
+      "startMs": 9866,
+      "endMs": 10166,
+      "timestampMs": 10016,
+      "confidence": null
+    },
+    {
+      "text": " many",
+      "startMs": 10406,
+      "endMs": 10606,
+      "timestampMs": 10506,
+      "confidence": null
+    },
+    {
+      "text": " more",
+      "startMs": 10686,
+      "endMs": 10886,
+      "timestampMs": 10786,
+      "confidence": null
+    },
+    {
+      "text": " underwater.",
+      "startMs": 10926,
+      "endMs": 11486,
+      "timestampMs": 11206,
+      "confidence": null
+    },
+    {
+      "text": " If",
+      "startMs": 11735,
+      "endMs": 11795,
+      "timestampMs": 11765,
+      "confidence": null
+    },
+    {
+      "text": " they",
+      "startMs": 11835,
+      "endMs": 12035,
+      "timestampMs": 11935,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 12135,
+      "endMs": 12275,
+      "timestampMs": 12205,
+      "confidence": null
+    },
+    {
+      "text": " erupted",
+      "startMs": 12335,
+      "endMs": 12695,
+      "timestampMs": 12515,
+      "confidence": null
+    },
+    {
+      "text": " simultaneously,",
+      "startMs": 12795,
+      "endMs": 13635,
+      "timestampMs": 13215,
+      "confidence": null
+    },
+    {
+      "text": " enormous",
+      "startMs": 13948,
+      "endMs": 14528,
+      "timestampMs": 14238,
+      "confidence": null
+    },
+    {
+      "text": " clouds",
+      "startMs": 14628,
+      "endMs": 14908,
+      "timestampMs": 14768,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 14948,
+      "endMs": 15068,
+      "timestampMs": 15008,
+      "confidence": null
+    },
+    {
+      "text": " ash",
+      "startMs": 15168,
+      "endMs": 15388,
+      "timestampMs": 15278,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 15428,
+      "endMs": 15588,
+      "timestampMs": 15508,
+      "confidence": null
+    },
+    {
+      "text": " rise",
+      "startMs": 15688,
+      "endMs": 15928,
+      "timestampMs": 15808,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 15968,
+      "endMs": 16108,
+      "timestampMs": 16038,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 16148,
+      "endMs": 16228,
+      "timestampMs": 16188,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere.",
+      "startMs": 16288,
+      "endMs": 16808,
+      "timestampMs": 16548,
+      "confidence": null
+    },
+    {
+      "text": " Entire",
+      "startMs": 17023,
+      "endMs": 17443,
+      "timestampMs": 17233,
+      "confidence": null
+    },
+    {
+      "text": " cities",
+      "startMs": 17663,
+      "endMs": 17983,
+      "timestampMs": 17823,
+      "confidence": null
+    },
+    {
+      "text": " near",
+      "startMs": 18023,
+      "endMs": 18163,
+      "timestampMs": 18093,
+      "confidence": null
+    },
+    {
+      "text": " volcanoes",
+      "startMs": 18203,
+      "endMs": 18723,
+      "timestampMs": 18463,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 18763,
+      "endMs": 18863,
+      "timestampMs": 18813,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 18903,
+      "endMs": 18983,
+      "timestampMs": 18943,
+      "confidence": null
+    },
+    {
+      "text": " buried,",
+      "startMs": 19123,
+      "endMs": 19483,
+      "timestampMs": 19303,
+      "confidence": null
+    },
+    {
+      "text": " aircraft",
+      "startMs": 19736,
+      "endMs": 20196,
+      "timestampMs": 19966,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 20216,
+      "endMs": 20316,
+      "timestampMs": 20266,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 20336,
+      "endMs": 20436,
+      "timestampMs": 20386,
+      "confidence": null
+    },
+    {
+      "text": " grounded,",
+      "startMs": 20496,
+      "endMs": 20896,
+      "timestampMs": 20696,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 21138,
+      "endMs": 21278,
+      "timestampMs": 21208,
+      "confidence": null
+    },
+    {
+      "text": " underwater",
+      "startMs": 21338,
+      "endMs": 21778,
+      "timestampMs": 21558,
+      "confidence": null
+    },
+    {
+      "text": " eruptions",
+      "startMs": 21838,
+      "endMs": 22358,
+      "timestampMs": 22098,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 22418,
+      "endMs": 22558,
+      "timestampMs": 22488,
+      "confidence": null
+    },
+    {
+      "text": " trigger",
+      "startMs": 22618,
+      "endMs": 22858,
+      "timestampMs": 22738,
+      "confidence": null
+    },
+    {
+      "text": " tsunamis.",
+      "startMs": 22938,
+      "endMs": 23658,
+      "timestampMs": 23298,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 23886,
+      "endMs": 24026,
+      "timestampMs": 23956,
+      "confidence": null
+    },
+    {
+      "text": " lava",
+      "startMs": 24126,
+      "endMs": 24526,
+      "timestampMs": 24326,
+      "confidence": null
+    },
+    {
+      "text": " wouldn't",
+      "startMs": 24626,
+      "endMs": 24846,
+      "timestampMs": 24736,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 24886,
+      "endMs": 24986,
+      "timestampMs": 24936,
+      "confidence": null
+    },
+    {
+      "text": " humanity's",
+      "startMs": 25046,
+      "endMs": 25566,
+      "timestampMs": 25306,
+      "confidence": null
+    },
+    {
+      "text": " biggest",
+      "startMs": 25686,
+      "endMs": 25966,
+      "timestampMs": 25826,
+      "confidence": null
+    },
+    {
+      "text": " problem.",
+      "startMs": 26046,
+      "endMs": 26426,
+      "timestampMs": 26236,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 26846,
+      "endMs": 26906,
+      "timestampMs": 26876,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 26926,
+      "endMs": 27026,
+      "timestampMs": 26976,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 27066,
+      "endMs": 27146,
+      "timestampMs": 27106,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 27186,
+      "endMs": 27306,
+      "timestampMs": 27246,
+      "confidence": null
+    },
+    {
+      "text": " sky.",
+      "startMs": 27406,
+      "endMs": 27846,
+      "timestampMs": 27626,
+      "confidence": null
+    },
+    {
+      "text": " If",
+      "startMs": 28240,
+      "endMs": 28320,
+      "timestampMs": 28280,
+      "confidence": null
+    },
+    {
+      "text": " enough",
+      "startMs": 28340,
+      "endMs": 28660,
+      "timestampMs": 28500,
+      "confidence": null
+    },
+    {
+      "text": " volcanic",
+      "startMs": 28700,
+      "endMs": 29160,
+      "timestampMs": 28930,
+      "confidence": null
+    },
+    {
+      "text": " sulfur",
+      "startMs": 29260,
+      "endMs": 29580,
+      "timestampMs": 29420,
+      "confidence": null
+    },
+    {
+      "text": " reached",
+      "startMs": 29660,
+      "endMs": 29860,
+      "timestampMs": 29760,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 29900,
+      "endMs": 29980,
+      "timestampMs": 29940,
+      "confidence": null
+    },
+    {
+      "text": " upper",
+      "startMs": 30040,
+      "endMs": 30239,
+      "timestampMs": 30139,
+      "confidence": null
+    },
+    {
+      "text": " atmosphere,",
+      "startMs": 30300,
+      "endMs": 30780,
+      "timestampMs": 30540,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 31052,
+      "endMs": 31132,
+      "timestampMs": 31092,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 31152,
+      "endMs": 31292,
+      "timestampMs": 31222,
+      "confidence": null
+    },
+    {
+      "text": " form",
+      "startMs": 31352,
+      "endMs": 31512,
+      "timestampMs": 31432,
+      "confidence": null
+    },
+    {
+      "text": " particles",
+      "startMs": 31612,
+      "endMs": 32072,
+      "timestampMs": 31842,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 32112,
+      "endMs": 32192,
+      "timestampMs": 32152,
+      "confidence": null
+    },
+    {
+      "text": " reflect",
+      "startMs": 32232,
+      "endMs": 32672,
+      "timestampMs": 32452,
+      "confidence": null
+    },
+    {
+      "text": " sunlight",
+      "startMs": 32752,
+      "endMs": 33152,
+      "timestampMs": 32952,
+      "confidence": null
+    },
+    {
+      "text": " back",
+      "startMs": 33192,
+      "endMs": 33372,
+      "timestampMs": 33282,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 33412,
+      "endMs": 33592,
+      "timestampMs": 33502,
+      "confidence": null
+    },
+    {
+      "text": " space.",
+      "startMs": 33652,
+      "endMs": 34052,
+      "timestampMs": 33852,
+      "confidence": null
+    },
+    {
+      "text": " Global",
+      "startMs": 34306,
+      "endMs": 34586,
+      "timestampMs": 34446,
+      "confidence": null
+    },
+    {
+      "text": " temperatures",
+      "startMs": 34686,
+      "endMs": 35186,
+      "timestampMs": 34936,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 35246,
+      "endMs": 35406,
+      "timestampMs": 35326,
+      "confidence": null
+    },
+    {
+      "text": " plummet,",
+      "startMs": 35486,
+      "endMs": 35946,
+      "timestampMs": 35716,
+      "confidence": null
+    },
+    {
+      "text": " crops",
+      "startMs": 36207,
+      "endMs": 36487,
+      "timestampMs": 36347,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 36527,
+      "endMs": 36647,
+      "timestampMs": 36587,
+      "confidence": null
+    },
+    {
+      "text": " fail,",
+      "startMs": 36747,
+      "endMs": 37007,
+      "timestampMs": 36877,
+      "confidence": null
+    },
+    {
+      "text": " food",
+      "startMs": 37367,
+      "endMs": 37567,
+      "timestampMs": 37467,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 37627,
+      "endMs": 37747,
+      "timestampMs": 37687,
+      "confidence": null
+    },
+    {
+      "text": " run",
+      "startMs": 37807,
+      "endMs": 37947,
+      "timestampMs": 37877,
+      "confidence": null
+    },
+    {
+      "text": " out,",
+      "startMs": 38007,
+      "endMs": 38147,
+      "timestampMs": 38077,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 38356,
+      "endMs": 38456,
+      "timestampMs": 38406,
+      "confidence": null
+    },
+    {
+      "text": " whole",
+      "startMs": 38556,
+      "endMs": 38736,
+      "timestampMs": 38646,
+      "confidence": null
+    },
+    {
+      "text": " countries",
+      "startMs": 38856,
+      "endMs": 39336,
+      "timestampMs": 39096,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 39396,
+      "endMs": 39496,
+      "timestampMs": 39446,
+      "confidence": null
+    },
+    {
+      "text": " freeze",
+      "startMs": 39676,
+      "endMs": 40016,
+      "timestampMs": 39846,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 40036,
+      "endMs": 40096,
+      "timestampMs": 40066,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 40136,
+      "endMs": 40196,
+      "timestampMs": 40166,
+      "confidence": null
+    },
+    {
+      "text": " middle",
+      "startMs": 40256,
+      "endMs": 40456,
+      "timestampMs": 40356,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 40496,
+      "endMs": 40596,
+      "timestampMs": 40546,
+      "confidence": null
+    },
+    {
+      "text": " summer.",
+      "startMs": 40676,
+      "endMs": 40956,
+      "timestampMs": 40816,
+      "confidence": null
+    },
+    {
+      "text": " It's",
+      "startMs": 41165,
+      "endMs": 41285,
+      "timestampMs": 41225,
+      "confidence": null
+    },
+    {
+      "text": " called",
+      "startMs": 41345,
+      "endMs": 41685,
+      "timestampMs": 41515,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 41745,
+      "endMs": 41785,
+      "timestampMs": 41765,
+      "confidence": null
+    },
+    {
+      "text": " volcanic",
+      "startMs": 41825,
+      "endMs": 42385,
+      "timestampMs": 42105,
+      "confidence": null
+    },
+    {
+      "text": " winter.",
+      "startMs": 42525,
+      "endMs": 42865,
+      "timestampMs": 42695,
+      "confidence": null
+    },
+    {
+      "text": " In",
+      "startMs": 43056,
+      "endMs": 43156,
+      "timestampMs": 43106,
+      "confidence": null
+    },
+    {
+      "text": " eighteen",
+      "startMs": 43216,
+      "endMs": 43516,
+      "timestampMs": 43366,
+      "confidence": null
+    },
+    {
+      "text": " fifteen,",
+      "startMs": 43636,
+      "endMs": 44136,
+      "timestampMs": 43886,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 44336,
+      "endMs": 44416,
+      "timestampMs": 44376,
+      "confidence": null
+    },
+    {
+      "text": " eruption",
+      "startMs": 44456,
+      "endMs": 44856,
+      "timestampMs": 44656,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 44896,
+      "endMs": 44956,
+      "timestampMs": 44926,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 45016,
+      "endMs": 45156,
+      "timestampMs": 45086,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 45376,
+      "endMs": 45536,
+      "timestampMs": 45456,
+      "confidence": null
+    },
+    {
+      "text": " volcano,",
+      "startMs": 45616,
+      "endMs": 46196,
+      "timestampMs": 45906,
+      "confidence": null
+    },
+    {
+      "text": " Mount",
+      "startMs": 46436,
+      "endMs": 46576,
+      "timestampMs": 46506,
+      "confidence": null
+    },
+    {
+      "text": " Tambora,",
+      "startMs": 46656,
+      "endMs": 47156,
+      "timestampMs": 46906,
+      "confidence": null
+    },
+    {
+      "text": " helped",
+      "startMs": 47422,
+      "endMs": 47622,
+      "timestampMs": 47522,
+      "confidence": null
+    },
+    {
+      "text": " cause",
+      "startMs": 47722,
+      "endMs": 47982,
+      "timestampMs": 47852,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 48022,
+      "endMs": 48102,
+      "timestampMs": 48062,
+      "confidence": null
+    },
+    {
+      "text": " year",
+      "startMs": 48242,
+      "endMs": 48422,
+      "timestampMs": 48332,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 48502,
+      "endMs": 48722,
+      "timestampMs": 48612,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 48782,
+      "endMs": 48862,
+      "timestampMs": 48822,
+      "confidence": null
+    },
+    {
+      "text": " summer.",
+      "startMs": 48942,
+      "endMs": 49222,
+      "timestampMs": 49082,
+      "confidence": null
+    },
+    {
+      "text": " Now",
+      "startMs": 49510,
+      "endMs": 49630,
+      "timestampMs": 49570,
+      "confidence": null
+    },
+    {
+      "text": " imagine",
+      "startMs": 49690,
+      "endMs": 50010,
+      "timestampMs": 49850,
+      "confidence": null
+    },
+    {
+      "text": " hundreds",
+      "startMs": 50230,
+      "endMs": 50670,
+      "timestampMs": 50450,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 50710,
+      "endMs": 50790,
+      "timestampMs": 50750,
+      "confidence": null
+    },
+    {
+      "text": " major",
+      "startMs": 50850,
+      "endMs": 51090,
+      "timestampMs": 50970,
+      "confidence": null
+    },
+    {
+      "text": " eruptions",
+      "startMs": 51150,
+      "endMs": 51610,
+      "timestampMs": 51380,
+      "confidence": null
+    },
+    {
+      "text": " happening",
+      "startMs": 51670,
+      "endMs": 51990,
+      "timestampMs": 51830,
+      "confidence": null
+    },
+    {
+      "text": " simultaneously.",
+      "startMs": 52110,
+      "endMs": 53070,
+      "timestampMs": 52590,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 53247,
+      "endMs": 53307,
+      "timestampMs": 53277,
+      "confidence": null
+    },
+    {
+      "text": " effects",
+      "startMs": 53347,
+      "endMs": 53787,
+      "timestampMs": 53567,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 53847,
+      "endMs": 53987,
+      "timestampMs": 53917,
+      "confidence": null
+    },
+    {
+      "text": " last",
+      "startMs": 54047,
+      "endMs": 54307,
+      "timestampMs": 54177,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 54387,
+      "endMs": 54507,
+      "timestampMs": 54447,
+      "confidence": null
+    },
+    {
+      "text": " years.",
+      "startMs": 54687,
+      "endMs": 55107,
+      "timestampMs": 54897,
+      "confidence": null
+    },
+    {
+      "text": " Ironically,",
+      "startMs": 55594,
+      "endMs": 56154,
+      "timestampMs": 55874,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 56394,
+      "endMs": 56434,
+      "timestampMs": 56414,
+      "confidence": null
+    },
+    {
+      "text": " catastrophe",
+      "startMs": 56474,
+      "endMs": 57074,
+      "timestampMs": 56774,
+      "confidence": null
+    },
+    {
+      "text": " caused",
+      "startMs": 57174,
+      "endMs": 57454,
+      "timestampMs": 57314,
+      "confidence": null
+    },
+    {
+      "text": " by",
+      "startMs": 57494,
+      "endMs": 57734,
+      "timestampMs": 57614,
+      "confidence": null
+    },
+    {
+      "text": " fire",
+      "startMs": 57794,
+      "endMs": 58174,
+      "timestampMs": 57984,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 58334,
+      "endMs": 58514,
+      "timestampMs": 58424,
+      "confidence": null
+    },
+    {
+      "text": " leave",
+      "startMs": 58554,
+      "endMs": 58714,
+      "timestampMs": 58634,
+      "confidence": null
+    },
+    {
+      "text": " humanity",
+      "startMs": 58774,
+      "endMs": 59194,
+      "timestampMs": 58984,
+      "confidence": null
+    },
+    {
+      "text": " fighting",
+      "startMs": 59394,
+      "endMs": 59653,
+      "timestampMs": 59523,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 59714,
+      "endMs": 59794,
+      "timestampMs": 59754,
+      "confidence": null
+    },
+    {
+      "text": " survive",
+      "startMs": 59854,
+      "endMs": 60233,
+      "timestampMs": 60043,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 60254,
+      "endMs": 60354,
+      "timestampMs": 60304,
+      "confidence": null
+    },
+    {
+      "text": " cold.",
+      "startMs": 60414,
+      "endMs": 60814,
+      "timestampMs": 60614,
+      "confidence": null
+    }
+  ]
+}
