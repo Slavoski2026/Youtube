@@ -74,7 +74,7 @@ export const AgeTenAgainEpisode: React.FC<AgeTenAgainProps> = ({ manifest }) => 
       { src: "sfx/alarm-ring.mp3", at: 0, volume: 0.5, duration: 0.56, fade: 0.04 },
       { src: "sfx/impact-boom.mp3", at: 0.5, volume: 0.12, duration: 0.4, fade: 0.2 },
       { src: "sfx/moon-whoosh.mp3", at: start("cold.3") - 0.1, volume: 0.22 },
-      { src: "sfx/school-bell.mp3", at: start("c1.0") + 0.05, volume: 0.32, duration: 2.0, fade: 0.5 },
+      { src: "sfx/school-bell.mp3", at: start("c1.0") + 0.05, volume: 0.24, duration: 2.0, fade: 0.5 },
       { src: "sfx/piggy-smash.mp3", at: start("c2.0") + 1.36, volume: 0.6, duration: 2.2, fade: 0.6 },
       { src: "sfx/moon-whoosh.mp3", at: start("c2.3"), volume: 0.35 },
       { src: "sfx/notify-chime.mp3", at: start("c3.0") + 0.2, volume: 0.25 },
