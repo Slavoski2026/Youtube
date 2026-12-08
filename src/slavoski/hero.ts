@@ -11,6 +11,8 @@ export type HeroLook = {
   shoe: string;
   /** Eye whites (red-tinted for tired, burning eyes). */
   eyeWhite?: string;
+  /** Head size relative to the body (1 = adult). Children use ~1.4 with the Hero drawn at ~0.66 scale. */
+  headScale?: number;
 };
 
 /** Slavoski: orange zip jacket, dark jeans, light block sneakers, dark-brown blocky hair. */
@@ -70,6 +72,16 @@ export const crowdLook = (seed: number): HeroLook => {
   const [jacket, jacketShade] = pick(JACKETS, 2);
   return { skin, skinShade, hair: pick(HAIRS, 3), jacket, jacketShade, zipper: "#D8D2C4", jeans: pick(LEGS, 4), shoe: pick(SHOES, 5) };
 };
+
+/**
+ * Kids: draw `<Hero scale={KID_SCALE} look={kidLook(...)}>`. The bigger head on a smaller body reads as a
+ * child next to adults (≈ 3.2 tall vs 4.2). Use the same `scale` in handPosition/headPosition queries.
+ */
+export const KID_SCALE = 0.66;
+export const KID_HEAD = 1.42;
+export const kidLook = (look: HeroLook): HeroLook => ({ ...look, headScale: KID_HEAD });
+/** Kid Slavoski: the same orange jacket, a bigger head. */
+export const KID: HeroLook = kidLook(SLAVOSKI);
 
 /** A dark suit for officials and world leaders (generic: no flags, no badges). */
 export const suitLook = (seed: number): HeroLook => ({ ...crowdLook(seed), jacket: "#22283A", jacketShade: "#1A1F2E", zipper: "#E8E4DA", jeans: "#22283A", shoe: "#141418" });

@@ -15,7 +15,7 @@ import { Flat } from "../materials";
 import { SLAVOSKI, type HeroLook } from "../hero";
 import { chamferBox, useDetail } from "../detail";
 
-export type Expression = "neutral" | "alarm" | "smile" | "worried" | "awe" | "relief";
+export type Expression = "neutral" | "alarm" | "smile" | "worried" | "awe" | "relief" | "shock" | "laugh";
 
 export type Pose = {
   /** Extra vertical offset of the whole body (use groundedBob for crouches). */
@@ -177,7 +177,9 @@ export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
   }
 
   // Head
-  const head = chain(torso, T(0, d.headY, 0), R(-pose.headPitch, pose.headYaw, pose.headRoll, "YXZ"));
+  // A bigger head (children) grows from the neck: lift its centre so the chin stays where it was.
+  const hs = look.headScale ?? 1;
+  const head = chain(torso, T(0, d.headY + d.headR * 1.06 * (hs - 1) * 0.92, 0), R(-pose.headPitch, pose.headYaw, pose.headRoll, "YXZ"), S(hs, hs, hs));
   add("head", "head", look.skin, head);
   add("lEar", "ear", look.skin, chain(head, T(0.66, -0.02, -0.02)));
   add("rEar", "ear", look.skin, chain(head, T(-0.66, -0.02, -0.02)));
@@ -219,14 +221,18 @@ const EXPR: Record<
   worried: { eyeH: 1.05, pupil: 0.9, lookX: 0.01, lookY: 0, mouthW: 0.14, mouthH: 0.05, mouthX: 0.03, mouthTilt: 0.18 },
   awe: { eyeH: 1.15, pupil: 0.85, lookX: 0, lookY: 0.02, mouthW: 0.12, mouthH: 0.13, mouthX: 0, mouthTilt: 0 },
   relief: { eyeH: 0.55, pupil: 1, lookX: 0, lookY: -0.02, mouthW: 0.24, mouthH: 0.05, mouthX: 0, mouthTilt: 0 },
+  /** Jaw drop: tall open mouth, huge eyes, tiny pupils. */
+  shock: { eyeH: 1.3, pupil: 0.6, lookX: 0, lookY: 0.01, mouthW: 0.2, mouthH: 0.3, mouthX: 0, mouthTilt: 0 },
+  /** Laughing: squeezed eyes, wide open mouth. */
+  laugh: { eyeH: 0.45, pupil: 1, lookX: 0, lookY: -0.02, mouthW: 0.3, mouthH: 0.17, mouthX: 0, mouthTilt: 0 },
 };
 
 // ---------- Queries ----------
 const rootMatrix = (position: V3 = [0, 0, 0], yaw = 0, scale = 1) =>
   chain(T(...position), R(0, yaw, 0), S(scale, scale, scale));
 
-const partCenter = (pose: Pose, name: string, root: THREE.Matrix4, offset: V3 = [0, 0, 0]): V3 => {
-  const part = heroParts(pose).find((p) => p.name === name);
+const partCenter = (pose: Pose, name: string, root: THREE.Matrix4, offset: V3 = [0, 0, 0], look?: HeroLook): V3 => {
+  const part = heroParts(pose, look).find((p) => p.name === name);
   if (!part) throw new Error(`No part ${name}`);
   const v = new THREE.Vector3(...offset).applyMatrix4(chain(root, part.matrix));
   return [v.x, v.y, v.z];
@@ -236,8 +242,9 @@ const partCenter = (pose: Pose, name: string, root: THREE.Matrix4, offset: V3 = 
 export const handPosition = (pose: Pose, side: "l" | "r", position?: V3, yaw?: number, scale?: number): V3 =>
   partCenter(pose, `${side}Fist`, rootMatrix(position, yaw, scale));
 
-export const headPosition = (pose: Pose, position?: V3, yaw?: number, scale?: number): V3 =>
-  partCenter(pose, "head", rootMatrix(position, yaw, scale));
+/** Head centre. Pass the look for children (`headScale` lifts the head). */
+export const headPosition = (pose: Pose, position?: V3, yaw?: number, scale?: number, look?: HeroLook): V3 =>
+  partCenter(pose, "head", rootMatrix(position, yaw, scale), [0, 0, 0], look);
 
 /** Joint positions for placing props. */
 export const armJoints = (pose: Pose, side: "l" | "r", position?: V3, yaw?: number, scale?: number) => {
