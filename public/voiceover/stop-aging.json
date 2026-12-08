@@ -1,0 +1,735 @@
+{
+  "slug": "stop-aging",
+  "audio": "voiceover/stop-aging.mp3",
+  "durationInSeconds": 46.21061224489796,
+  "words": [
+    {
+      "text": "At",
+      "startMs": 0,
+      "endMs": 160,
+      "timestampMs": 80,
+      "confidence": null
+    },
+    {
+      "text": " midnight,",
+      "startMs": 240,
+      "endMs": 960,
+      "timestampMs": 600,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 1080,
+      "endMs": 1200,
+      "timestampMs": 1140,
+      "confidence": null
+    },
+    {
+      "text": " human",
+      "startMs": 1360,
+      "endMs": 1600,
+      "timestampMs": 1480,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 1680,
+      "endMs": 1760,
+      "timestampMs": 1720,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 1840,
+      "endMs": 2080,
+      "timestampMs": 1960,
+      "confidence": null
+    },
+    {
+      "text": " stops",
+      "startMs": 2160,
+      "endMs": 2480,
+      "timestampMs": 2320,
+      "confidence": null
+    },
+    {
+      "text": " aging",
+      "startMs": 2640,
+      "endMs": 2960,
+      "timestampMs": 2800,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 3040,
+      "endMs": 3120,
+      "timestampMs": 3080,
+      "confidence": null
+    },
+    {
+      "text": " twenty-five.",
+      "startMs": 3200,
+      "endMs": 4400,
+      "timestampMs": 3800,
+      "confidence": null
+    },
+    {
+      "text": " Your",
+      "startMs": 4480,
+      "endMs": 4560,
+      "timestampMs": 4520,
+      "confidence": null
+    },
+    {
+      "text": " grandparents",
+      "startMs": 4720,
+      "endMs": 5200,
+      "timestampMs": 4960,
+      "confidence": null
+    },
+    {
+      "text": " wake",
+      "startMs": 5280,
+      "endMs": 5440,
+      "timestampMs": 5360,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 5520,
+      "endMs": 5600,
+      "timestampMs": 5560,
+      "confidence": null
+    },
+    {
+      "text": " looking",
+      "startMs": 5760,
+      "endMs": 5920,
+      "timestampMs": 5840,
+      "confidence": null
+    },
+    {
+      "text": " younger",
+      "startMs": 6080,
+      "endMs": 6320,
+      "timestampMs": 6200,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 6400,
+      "endMs": 6480,
+      "timestampMs": 6440,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 6560,
+      "endMs": 6640,
+      "timestampMs": 6600,
+      "confidence": null
+    },
+    {
+      "text": " parents.",
+      "startMs": 6720,
+      "endMs": 7640,
+      "timestampMs": 7180,
+      "confidence": null
+    },
+    {
+      "text": " Day",
+      "startMs": 8080,
+      "endMs": 8240,
+      "timestampMs": 8160,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 8320,
+      "endMs": 9040,
+      "timestampMs": 8680,
+      "confidence": null
+    },
+    {
+      "text": " anti-aging",
+      "startMs": 9200,
+      "endMs": 9760,
+      "timestampMs": 9480,
+      "confidence": null
+    },
+    {
+      "text": " cream",
+      "startMs": 9840,
+      "endMs": 10080,
+      "timestampMs": 9960,
+      "confidence": null
+    },
+    {
+      "text": " becomes",
+      "startMs": 10160,
+      "endMs": 10400,
+      "timestampMs": 10280,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 10480,
+      "endMs": 10520,
+      "timestampMs": 10500,
+      "confidence": null
+    },
+    {
+      "text": " most",
+      "startMs": 10560,
+      "endMs": 10800,
+      "timestampMs": 10680,
+      "confidence": null
+    },
+    {
+      "text": " useless",
+      "startMs": 11040,
+      "endMs": 11360,
+      "timestampMs": 11200,
+      "confidence": null
+    },
+    {
+      "text": " product",
+      "startMs": 11440,
+      "endMs": 11840,
+      "timestampMs": 11640,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 11920,
+      "endMs": 12080,
+      "timestampMs": 12000,
+      "confidence": null
+    },
+    {
+      "text": " Earth.",
+      "startMs": 12160,
+      "endMs": 12840,
+      "timestampMs": 12500,
+      "confidence": null
+    },
+    {
+      "text": " Year",
+      "startMs": 13200,
+      "endMs": 13360,
+      "timestampMs": 13280,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 13520,
+      "endMs": 14240,
+      "timestampMs": 13880,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 14320,
+      "endMs": 14720,
+      "timestampMs": 14520,
+      "confidence": null
+    },
+    {
+      "text": " dies",
+      "startMs": 14800,
+      "endMs": 15040,
+      "timestampMs": 14920,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 15120,
+      "endMs": 15200,
+      "timestampMs": 15160,
+      "confidence": null
+    },
+    {
+      "text": " old",
+      "startMs": 15280,
+      "endMs": 15440,
+      "timestampMs": 15360,
+      "confidence": null
+    },
+    {
+      "text": " age.",
+      "startMs": 15520,
+      "endMs": 16080,
+      "timestampMs": 15800,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 16320,
+      "endMs": 16480,
+      "timestampMs": 16400,
+      "confidence": null
+    },
+    {
+      "text": " babies",
+      "startMs": 16640,
+      "endMs": 17040,
+      "timestampMs": 16840,
+      "confidence": null
+    },
+    {
+      "text": " keep",
+      "startMs": 17120,
+      "endMs": 17200,
+      "timestampMs": 17160,
+      "confidence": null
+    },
+    {
+      "text": " being",
+      "startMs": 17280,
+      "endMs": 17440,
+      "timestampMs": 17360,
+      "confidence": null
+    },
+    {
+      "text": " born…",
+      "startMs": 17520,
+      "endMs": 18320,
+      "timestampMs": 17920,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 18440,
+      "endMs": 18560,
+      "timestampMs": 18500,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 18640,
+      "endMs": 18960,
+      "timestampMs": 18800,
+      "confidence": null
+    },
+    {
+      "text": " leaves.",
+      "startMs": 19120,
+      "endMs": 19600,
+      "timestampMs": 19360,
+      "confidence": null
+    },
+    {
+      "text": " Year",
+      "startMs": 20240,
+      "endMs": 20480,
+      "timestampMs": 20360,
+      "confidence": null
+    },
+    {
+      "text": " twenty:",
+      "startMs": 20560,
+      "endMs": 21360,
+      "timestampMs": 20960,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21440,
+      "endMs": 21520,
+      "timestampMs": 21480,
+      "confidence": null
+    },
+    {
+      "text": " planet",
+      "startMs": 21600,
+      "endMs": 21920,
+      "timestampMs": 21760,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 22080,
+      "endMs": 22320,
+      "timestampMs": 22200,
+      "confidence": null
+    },
+    {
+      "text": " packed.",
+      "startMs": 22400,
+      "endMs": 22880,
+      "timestampMs": 22640,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 23200,
+      "endMs": 23280,
+      "timestampMs": 23240,
+      "confidence": null
+    },
+    {
+      "text": " one-bed",
+      "startMs": 23360,
+      "endMs": 23760,
+      "timestampMs": 23560,
+      "confidence": null
+    },
+    {
+      "text": " flat",
+      "startMs": 23840,
+      "endMs": 24080,
+      "timestampMs": 23960,
+      "confidence": null
+    },
+    {
+      "text": " costs",
+      "startMs": 24160,
+      "endMs": 24560,
+      "timestampMs": 24360,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 24720,
+      "endMs": 24880,
+      "timestampMs": 24800,
+      "confidence": null
+    },
+    {
+      "text": " million",
+      "startMs": 25120,
+      "endMs": 25520,
+      "timestampMs": 25320,
+      "confidence": null
+    },
+    {
+      "text": " pounds.",
+      "startMs": 25600,
+      "endMs": 26080,
+      "timestampMs": 25840,
+      "confidence": null
+    },
+    {
+      "text": " Year",
+      "startMs": 26720,
+      "endMs": 26960,
+      "timestampMs": 26840,
+      "confidence": null
+    },
+    {
+      "text": " eighty:",
+      "startMs": 27120,
+      "endMs": 27920,
+      "timestampMs": 27520,
+      "confidence": null
+    },
+    {
+      "text": " five",
+      "startMs": 28000,
+      "endMs": 28240,
+      "timestampMs": 28120,
+      "confidence": null
+    },
+    {
+      "text": " generations,",
+      "startMs": 28320,
+      "endMs": 29280,
+      "timestampMs": 28800,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 29360,
+      "endMs": 29520,
+      "timestampMs": 29440,
+      "confidence": null
+    },
+    {
+      "text": " twenty-five.",
+      "startMs": 29680,
+      "endMs": 30720,
+      "timestampMs": 30200,
+      "confidence": null
+    },
+    {
+      "text": " Pensions",
+      "startMs": 30760,
+      "endMs": 31120,
+      "timestampMs": 30940,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 31160,
+      "endMs": 31200,
+      "timestampMs": 31180,
+      "confidence": null
+    },
+    {
+      "text": " scrapped,",
+      "startMs": 31280,
+      "endMs": 31760,
+      "timestampMs": 31520,
+      "confidence": null
+    },
+    {
+      "text": " because",
+      "startMs": 31920,
+      "endMs": 32080,
+      "timestampMs": 32000,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 32240,
+      "endMs": 32560,
+      "timestampMs": 32400,
+      "confidence": null
+    },
+    {
+      "text": " ever",
+      "startMs": 32720,
+      "endMs": 32880,
+      "timestampMs": 32800,
+      "confidence": null
+    },
+    {
+      "text": " retires.",
+      "startMs": 32960,
+      "endMs": 33600,
+      "timestampMs": 33280,
+      "confidence": null
+    },
+    {
+      "text": " Year",
+      "startMs": 34240,
+      "endMs": 34480,
+      "timestampMs": 34360,
+      "confidence": null
+    },
+    {
+      "text": " five",
+      "startMs": 34640,
+      "endMs": 34800,
+      "timestampMs": 34720,
+      "confidence": null
+    },
+    {
+      "text": " hundred:",
+      "startMs": 34960,
+      "endMs": 35760,
+      "timestampMs": 35360,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 35840,
+      "endMs": 35920,
+      "timestampMs": 35880,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 36000,
+      "endMs": 36160,
+      "timestampMs": 36080,
+      "confidence": null
+    },
+    {
+      "text": " way",
+      "startMs": 36240,
+      "endMs": 36320,
+      "timestampMs": 36280,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 36400,
+      "endMs": 36480,
+      "timestampMs": 36440,
+      "confidence": null
+    },
+    {
+      "text": " die",
+      "startMs": 36560,
+      "endMs": 36800,
+      "timestampMs": 36680,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 36960,
+      "endMs": 37040,
+      "timestampMs": 37000,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 37120,
+      "endMs": 37200,
+      "timestampMs": 37160,
+      "confidence": null
+    },
+    {
+      "text": " accident.",
+      "startMs": 37280,
+      "endMs": 38080,
+      "timestampMs": 37680,
+      "confidence": null
+    },
+    {
+      "text": " So",
+      "startMs": 38200,
+      "endMs": 38320,
+      "timestampMs": 38260,
+      "confidence": null
+    },
+    {
+      "text": " crossing",
+      "startMs": 38400,
+      "endMs": 38720,
+      "timestampMs": 38560,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 38800,
+      "endMs": 38880,
+      "timestampMs": 38840,
+      "confidence": null
+    },
+    {
+      "text": " road",
+      "startMs": 38960,
+      "endMs": 39200,
+      "timestampMs": 39080,
+      "confidence": null
+    },
+    {
+      "text": " feels",
+      "startMs": 39360,
+      "endMs": 39520,
+      "timestampMs": 39440,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 39600,
+      "endMs": 39680,
+      "timestampMs": 39640,
+      "confidence": null
+    },
+    {
+      "text": " skydiving.",
+      "startMs": 39840,
+      "endMs": 41200,
+      "timestampMs": 40520,
+      "confidence": null
+    },
+    {
+      "text": " So…",
+      "startMs": 41360,
+      "endMs": 41840,
+      "timestampMs": 41600,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 41920,
+      "endMs": 42000,
+      "timestampMs": 41960,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 42080,
+      "endMs": 42160,
+      "timestampMs": 42120,
+      "confidence": null
+    },
+    {
+      "text": " stop",
+      "startMs": 42240,
+      "endMs": 42480,
+      "timestampMs": 42360,
+      "confidence": null
+    },
+    {
+      "text": " at",
+      "startMs": 42560,
+      "endMs": 42640,
+      "timestampMs": 42600,
+      "confidence": null
+    },
+    {
+      "text": " twenty-five,",
+      "startMs": 42760,
+      "endMs": 43520,
+      "timestampMs": 43140,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 43600,
+      "endMs": 43680,
+      "timestampMs": 43640,
+      "confidence": null
+    },
+    {
+      "text": " keep",
+      "startMs": 43840,
+      "endMs": 44000,
+      "timestampMs": 43920,
+      "confidence": null
+    },
+    {
+      "text": " getting",
+      "startMs": 44120,
+      "endMs": 44240,
+      "timestampMs": 44180,
+      "confidence": null
+    },
+    {
+      "text": " older?",
+      "startMs": 44320,
+      "endMs": 44960,
+      "timestampMs": 44640,
+      "confidence": null
+    },
+    {
+      "text": " Tell",
+      "startMs": 45040,
+      "endMs": 45120,
+      "timestampMs": 45080,
+      "confidence": null
+    },
+    {
+      "text": " me",
+      "startMs": 45160,
+      "endMs": 45200,
+      "timestampMs": 45180,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 45240,
+      "endMs": 45280,
+      "timestampMs": 45260,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 45320,
+      "endMs": 45360,
+      "timestampMs": 45340,
+      "confidence": null
+    },
+    {
+      "text": " comments.",
+      "startMs": 45440,
+      "endMs": 46160,
+      "timestampMs": 45800,
+      "confidence": null
+    }
+  ]
+}

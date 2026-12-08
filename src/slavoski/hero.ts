@@ -11,6 +11,17 @@ export type HeroLook = {
   shoe: string;
   /** Eye whites (red-tinted for tired, burning eyes). */
   eyeWhite?: string;
+  // ---- optional extras (all off by default; added for the elderly in ep. 8)
+  /** Glasses frame colour: square rims over both eyes, temples back to the ears. */
+  glasses?: string;
+  /** Hair on top: 1 = full (default), 0 = bald crown (cap and fringe shrink away; back and sides stay). */
+  hairTop?: number;
+  /** A round hair bun at the back of the head. */
+  bun?: boolean;
+  /** Moustache colour. */
+  moustache?: string;
+  /** Lines under the eyes and beside the mouth. */
+  wrinkles?: boolean;
 };
 
 /** Slavoski: orange zip jacket, dark jeans, light block sneakers, dark-brown blocky hair. */

@@ -183,9 +183,14 @@ export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
   add("rEar", "ear", look.skin, chain(head, T(-0.66, -0.02, -0.02)));
   // Hair: cap, back, fringe, sideburns
   // Cap top sits above the head's crown (radius 0.68 × 1.06 ≈ 0.72), so no skin shows through on top.
-  add("hairCap", "box", look.hair, chain(head, T(0, 0.58, -0.04), R(-0.1, 0, 0), S(1.32, 0.36, 1.3)));
+  const top = Math.max(0, Math.min(1, look.hairTop ?? 1));
+  if (top > 0.02) {
+    const k = 0.55 + 0.45 * top;
+    add("hairCap", "box", look.hair, chain(head, T(0, 0.58 - (1 - top) * 0.12, -0.04), R(-0.1, 0, 0), S(1.32 * k, 0.36 * top, 1.3 * k)));
+    add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9 * k, 0.2 * top, 0.28)));
+  }
   add("hairBack", "box", look.hair, chain(head, T(0, 0.12, -0.5), S(1.24, 0.7, 0.36)));
-  add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9, 0.2, 0.28)));
+  if (look.bun) add("hairBun", "fist", look.hair, chain(head, T(0, 0.5, -0.56), S(1.7, 1.45, 1.6)));
   add("lSideburn", "box", look.hair, chain(head, T(0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
   add("rSideburn", "box", look.hair, chain(head, T(-0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
 
@@ -205,6 +210,27 @@ export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
     }
   }
   add("nose", "box", look.skinShade, chain(head, T(0, -0.08, faceZ + 0.06), R(0.15, 0, 0), S(0.14, 0.2, 0.16)));
+  if (look.glasses) {
+    const g = look.glasses;
+    const gz = faceZ + 0.07;
+    for (const sx of [1, -1]) {
+      const s = sx > 0 ? "l" : "r";
+      add(`${s}RimTop`, "box", g, chain(head, T(sx * 0.21, 0.27, gz), S(0.36, 0.045, 0.03)));
+      add(`${s}RimBot`, "box", g, chain(head, T(sx * 0.21, -0.07, gz), S(0.36, 0.045, 0.03)));
+      add(`${s}RimIn`, "box", g, chain(head, T(sx * 0.045, 0.1, gz), S(0.04, 0.38, 0.03)));
+      add(`${s}RimOut`, "box", g, chain(head, T(sx * 0.375, 0.1, gz), S(0.04, 0.38, 0.03)));
+      add(`${s}GlassEnd`, "box", g, chain(head, T(sx * 0.53, 0.24, gz - 0.04), S(0.32, 0.04, 0.03)));
+      add(`${s}Temple`, "box", g, chain(head, T(sx * 0.69, 0.22, 0.3), S(0.03, 0.04, 0.72)));
+    }
+    add("glassBridge", "box", g, chain(head, T(0, 0.14, gz + 0.01), S(0.1, 0.04, 0.03)));
+  }
+  if (look.moustache) add("moustache", "box", look.moustache, chain(head, T(0, -0.21, faceZ + 0.05), S(0.38, 0.09, 0.08)));
+  if (look.wrinkles) {
+    for (const sx of [1, -1]) {
+      add(`${sx > 0 ? "l" : "r"}EyeLine`, "box", look.skinShade, chain(head, T(sx * 0.21, -0.1, faceZ - 0.005), S(0.2, 0.03, 0.05)));
+      add(`${sx > 0 ? "l" : "r"}SmileLine`, "box", look.skinShade, chain(head, T(sx * 0.25, -0.3, faceZ - 0.06), R(0, 0, sx * 0.45), S(0.03, 0.18, 0.05)));
+    }
+  }
   add("mouth", "box", P.mouth, chain(head, T(e.mouthX, -0.32, faceZ - 0.04), R(0, 0, e.mouthTilt), S(e.mouthW, e.mouthH, 0.08)));
   return parts;
 };

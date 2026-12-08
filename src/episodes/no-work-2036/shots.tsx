@@ -66,7 +66,7 @@ const k01 = (lt: number, a: number, b: number) => ease(clamp01((lt - a) / (b - a
 const startFrame = (c: ShotCtx) => Math.round((c.t - c.lt) * 30);
 
 /** StreetSet ×3.5 so floors, cars and lamps match Slavoski (road |x| < 12.25, pavements to 21.35). */
-const BigStreet: React.FC<React.ComponentProps<typeof StreetSet> & { t?: number; future?: "bright" | "corp" | false; day?: boolean }> = ({ t = 0, future = "bright", day = false, ...props }) => (
+export const BigStreet: React.FC<React.ComponentProps<typeof StreetSet> & { t?: number; future?: "bright" | "corp" | false; day?: boolean }> = ({ t = 0, future = "bright", day = false, ...props }) => (
   <>
     <group scale={CITY}>
       <StreetSet {...props} lampsOn={day ? false : props.lampsOn} modify={day ? (sp, i) => ({ power: 0.35, ...(props.modify?.(sp, i) ?? {}) }) : props.modify} />
