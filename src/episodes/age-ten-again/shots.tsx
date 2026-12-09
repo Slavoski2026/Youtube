@@ -309,7 +309,7 @@ const handUp = (lt: number, at: number) => {
 /** Classmates in their seats (everyone but Slavoski). `look` turns heads toward him. */
 const Classmates: React.FC<{ t: number; look?: number }> = ({ t, look = 0 }) => (
   <>
-    {DESKS.filter((d) => d !== MY_DESK).map((d, i) => {
+    {DESKS.filter((d) => d[0] !== MY_DESK[0] || d[2] !== MY_DESK[2]).map((d, i) => {
       const p = kidAt(d);
       const toMe = Math.atan2(ME[0] - p[0], ME[2] - p[2]) - Math.PI;
       const yawTo = Math.max(-1.1, Math.min(1.1, Math.atan2(Math.sin(toMe), Math.cos(toMe))));
@@ -345,7 +345,8 @@ const c1Class: ShotFn = (c) => {
 
 /** "…every answer": over his shoulder, the board fills with right answers and ticks. */
 const c1Board: ShotFn = (c) => {
-  const cam = move({ position: [1.3, 4.5, 7.6], target: [-0.2, 4.3, -6.9] }, { position: [1.1, 4.45, 6.8], target: [-0.2, 4.35, -6.9] }, c);
+  // between his row and the row behind, so his raised hand is in the foreground
+  const cam = move({ position: [1.1, 3.95, 5.1], target: [0.1, 3.95, -6.9] }, { position: [1.0, 3.95, 4.5], target: [0.1, 4.0, -6.9] }, c);
   const me = seatedPose(KCHAIR_TOP, KID_SCALE, { ...handUp(1, 0), lShoulder: [0.7, 0.05], lElbow: 0.9, headPitch: 0.25 });
   return (
     <Shot mood="day" camera={cam} fog={false} keyDir={[-0.9, 0.9, 0.2]} shadowSize={14}>
