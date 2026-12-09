@@ -879,7 +879,8 @@ export const SchoolFront: React.FC<{ position?: V3; lit?: boolean }> = ({ positi
       {[2.6, 8.2].map((y) =>
         Array.from({ length: 8 }, (_, i) => {
           const x = -w / 2 + 2.5 + i * ((w - 5) / 7);
-          if (Math.abs(x) < 3.5 && y < 5) return null;
+          // keep the bay above the entrance clear for the sign and the clock
+          if (Math.abs(x) < 3.5) return null;
           return (
             <group key={`${y}:${i}`} position={[x, y, 0]}>
               <mesh position={[0, 0, 0.02]}>
@@ -930,6 +931,25 @@ export const SchoolFront: React.FC<{ position?: V3; lit?: boolean }> = ({ positi
         </mesh>
       ))}
       <CanvasPanel position={[0, SCHOOL.doorH + 1.9, 0.05]} w={9} h={1.4} px={900} draw={drawSchoolSign} />
+      {/* school clock above the sign */}
+      <group position={[0, 9.4, 0.06]}>
+        <mesh>
+          <CircleG args={[1.0, 20]} />
+          <Flat color="#E6E0D4" />
+        </mesh>
+        <mesh position={[0, 0, 0.01]}>
+          <CircleG args={[0.82, 20]} />
+          <Flat color="#F6F2E6" />
+        </mesh>
+        <mesh position={[0, 0.25, 0.02]}>
+          <planeGeometry args={[0.07, 0.5]} />
+          <Flat color="#1D274B" />
+        </mesh>
+        <mesh position={[0.2, 0, 0.02]} rotation={[0, 0, -Math.PI / 2]}>
+          <planeGeometry args={[0.07, 0.4]} />
+          <Flat color="#1D274B" />
+        </mesh>
+      </group>
     </group>
   );
 };
@@ -987,6 +1007,82 @@ export const KCHAIR_TOP = 0.86;
 export const DESKS: V3[] = [-4.4, 0, 4.4].flatMap((x) => [-1.6, 1.8, 5.2].map((z): V3 => [x, 0, z]));
 export const MY_DESK: V3 = [0, 0, 1.8];
 
+/** The classroom's back wall decorations (the wall itself is drawn by Classroom). */
+const ClassBackWall: React.FC = () => {
+  const z = 9.98;
+  const kids = ["#C8372D", "#24748F", "#E8C24A", "#2F7A5A", "#5A4A78", "#E8862A"];
+  return (
+    <group>
+      {/* pinboard with children's drawings */}
+      <mesh position={[-4.2, 4.9, z - 0.04]} rotation={[0, Math.PI, 0]}>
+        <BoxG args={[7.4, 3.2, 0.08]} />
+        <Flat color="#7A5A3E" />
+      </mesh>
+      <mesh position={[-4.2, 4.9, z - 0.09]} rotation={[0, Math.PI, 0]}>
+        <planeGeometry args={[7.0, 2.8]} />
+        <Flat color="#B8875A" />
+      </mesh>
+      {Array.from({ length: 8 }, (_, i) => {
+        const cx = -6.9 + (i % 4) * 1.8 + (random(`pd${i}`) - 0.5) * 0.2;
+        const cy = 5.6 - Math.floor(i / 4) * 1.35;
+        return (
+          <group key={i} position={[cx, cy, z - 0.1]} rotation={[0, Math.PI, (random(`pr${i}`) - 0.5) * 0.2]}>
+            <mesh>
+              <planeGeometry args={[1.3, 1.0]} />
+              <Flat color="#F6F2E6" />
+            </mesh>
+            <mesh position={[0, -0.05, 0.005]}>
+              <CircleG args={[0.28, 6]} />
+              <Flat color={kids[i % kids.length]} />
+            </mesh>
+            <mesh position={[0, 0.38, 0.005]}>
+              <CircleG args={[0.05, 6]} />
+              <Flat color="#C8372D" />
+            </mesh>
+          </group>
+        );
+      })}
+      {/* coat pegs and bags */}
+      <mesh position={[4.6, 4.1, z - 0.06]}>
+        <BoxG args={[7.6, 0.18, 0.12]} />
+        <Flat color="#7A5A3E" />
+      </mesh>
+      {Array.from({ length: 6 }, (_, i) => (
+        <group key={i} position={[1.4 + i * 1.3, 0, z - 0.3]}>
+          <mesh position={[0, 4.0, 0.12]}>
+            <CylG args={[0.05, 0.05, 0.3, 6]} />
+            <Flat color="#4A4A52" />
+          </mesh>
+          {i % 3 !== 2 ? (
+            <mesh position={[0, 3.35, 0.02]} rotation={[0.06, 0, (random(`bg${i}`) - 0.5) * 0.12]}>
+              <BoxG args={[0.85, 1.1, 0.45]} />
+              <Flat color={kids[(i + 2) % kids.length]} />
+            </mesh>
+          ) : null}
+        </group>
+      ))}
+      {/* low cubbies with coloured trays */}
+      <mesh position={[4.6, 0.8, z - 0.45]} castShadow receiveShadow>
+        <BoxG args={[7.6, 1.6, 0.8]} />
+        <Flat color="#D9C9A0" />
+      </mesh>
+      {Array.from({ length: 10 }, (_, i) => (
+        <mesh key={i} position={[1.4 + (i % 5) * 1.6, 0.42 + Math.floor(i / 5) * 0.72, z - 0.86]}>
+          <BoxG args={[1.3, 0.5, 0.06]} />
+          <Flat color={kids[i % kids.length]} />
+        </mesh>
+      ))}
+      {/* bunting along the top */}
+      {Array.from({ length: 14 }, (_, i) => (
+        <mesh key={i} position={[-9.75 + i * 1.5, 7.5, z - 0.03]} rotation={[0, Math.PI, Math.PI]}>
+          <CircleG args={[0.4, 3]} />
+          <Flat color={kids[i % kids.length]} />
+        </mesh>
+      ))}
+    </group>
+  );
+};
+
 export const Classroom: React.FC<{ board?: (ctx: CanvasRenderingContext2D, W: number, H: number) => void }> = ({ board }) => (
   <group>
     <mesh position={[0, -0.05, 1]} receiveShadow>
@@ -1012,6 +1108,43 @@ export const Classroom: React.FC<{ board?: (ctx: CanvasRenderingContext2D, W: nu
       <BoxG args={[0.2, 9, 18]} />
       <Flat color="#DCCFA8" />
     </mesh>
+    <mesh position={[0, 4.5, 10.1]} receiveShadow>
+      <BoxG args={[22, 9, 0.2]} />
+      <Flat color="#E8DCB8" />
+    </mesh>
+    <mesh position={[0, 9.1, 1.5]}>
+      <BoxG args={[22.4, 0.2, 17.6]} />
+      <Flat color="#F2EEE6" />
+    </mesh>
+    {[-4, 4].map((x) =>
+      [-3, 2.5, 8].map((z) => (
+        <mesh key={`${x}:${z}`} position={[x, 8.98, z]} rotation={[Math.PI / 2, 0, 0]}>
+          <planeGeometry args={[3.2, 1.0]} />
+          <Glow color="#FFF8E6" />
+        </mesh>
+      )),
+    )}
+    {/* back wall: pinboard of drawings, coat pegs with bags, cubbies */}
+    <ClassBackWall />
+    {/* right wall: the door and a poster */}
+    <mesh position={[10.86, 2.6, 6.5]} rotation={[0, -Math.PI / 2, 0]}>
+      <planeGeometry args={[2.4, 5.2]} />
+      <Flat color="#7A5A3E" />
+    </mesh>
+    <mesh position={[10.84, 2.6, 7.4]} rotation={[0, -Math.PI / 2, 0]}>
+      <CircleG args={[0.12, 8]} />
+      <Flat color="#E8C24A" />
+    </mesh>
+    <mesh position={[10.86, 4.8, 1.0]} rotation={[0, -Math.PI / 2, 0]}>
+      <planeGeometry args={[3.4, 2.4]} />
+      <Flat color="#F6F2E6" />
+    </mesh>
+    {[0, 1, 2].map((i) => (
+      <mesh key={i} position={[10.84, 5.4 - i * 0.6, 1.0]} rotation={[0, -Math.PI / 2, 0]}>
+        <planeGeometry args={[2.6, 0.22]} />
+        <Flat color={["#C8372D", "#24748F", "#2F7A5A"][i]} />
+      </mesh>
+    ))}
     {/* left-wall windows (bright day) */}
     {[-4, 1, 6].map((z) => (
       <group key={z}>
