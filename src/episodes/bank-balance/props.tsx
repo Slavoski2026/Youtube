@@ -827,8 +827,9 @@ export const BigButton: React.FC<{ position: V3; color: string; lines: [string, 
       <CylG args={[0.5, 0.5, 0.22, 16]} />
       <Glow color={new THREE.Color(color).lerp(new THREE.Color("#FFFFFF"), lit * 0.25).getStyle()} />
     </mesh>
-    <Halo position={[0, 2.5, 0]} size={2.2 + lit * 2.2} color={color} opacity={0.25 + lit * 0.45} />
-    <pointLight position={[0, 3.0, 0.6]} color={color} intensity={4 + lit * 18} distance={6} decay={2} />
+    <Halo position={[0, 2.45, 0]} size={1.6 + lit * 1.4} color={color} opacity={0.2 + lit * 0.4} />
+    {/* low and in front, so it lights the pedestal and his hands, not his whole face */}
+    <pointLight position={[0, 2.5, 1.0]} color={color} intensity={2 + lit * 7} distance={4} decay={2} />
     <CanvasPanel
       position={[0, 1.15, 0.66]}
       w={1.24}

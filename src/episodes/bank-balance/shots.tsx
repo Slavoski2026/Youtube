@@ -989,7 +989,7 @@ const c6Show: ShotFn = (c) => {
 
 /** "…or hidden forever?": HIDE lights up; he looks from one to the other, then at us. */
 const c6Hide: ShotFn = (c) => {
-  const cam = move({ position: [0, 3.25, 11.4], target: [0, 3.1, 0] }, { position: [0, 3.2, 10.4], target: [0, 3.1, 0] }, c);
+  const cam = move({ position: [0, 3.3, 13.4], target: [0, 3.05, 0] }, { position: [0, 3.25, 12.6], target: [0, 3.05, 0] }, c);
   const hide = k01(c.lt, 0.0, 0.35);
   const back = k01(c.lt, 1.0, 1.4);
   const pose = choosePose(1 - hide * 0.6, hide, { headYaw: 0.45 * hide * (1 - back), headPitch: -0.1 * (1 - back), expression: back > 0.5 ? "smile" : "worried" });
