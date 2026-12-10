@@ -181,13 +181,46 @@ export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
   add("head", "head", look.skin, head);
   add("lEar", "ear", look.skin, chain(head, T(0.66, -0.02, -0.02)));
   add("rEar", "ear", look.skin, chain(head, T(-0.66, -0.02, -0.02)));
-  // Hair: cap, back, fringe, sideburns
+  // Hair: cap, back, fringe, sideburns (or a hood, a cap, long hair, a bun, none)
   // Cap top sits above the head's crown (radius 0.68 × 1.06 ≈ 0.72), so no skin shows through on top.
-  add("hairCap", "box", look.hair, chain(head, T(0, 0.58, -0.04), R(-0.1, 0, 0), S(1.32, 0.36, 1.3)));
-  add("hairBack", "box", look.hair, chain(head, T(0, 0.12, -0.5), S(1.24, 0.7, 0.36)));
-  add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9, 0.2, 0.28)));
-  add("lSideburn", "box", look.hair, chain(head, T(0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
-  add("rSideburn", "box", look.hair, chain(head, T(-0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+  const style = look.hood ? "none" : (look.hairStyle ?? "short");
+  if (style !== "none") {
+    if (!look.cap) {
+      add("hairCap", "box", look.hair, chain(head, T(0, 0.58, -0.04), R(-0.1, 0, 0), S(1.32, 0.36, 1.3)));
+      add("hairFringe", "box", look.hair, chain(head, T(0.1, 0.43, 0.5), R(0.35, 0, -0.1), S(0.9, 0.2, 0.28)));
+    }
+    if (style === "long") {
+      add("hairBack", "box", look.hair, chain(head, T(0, -0.22, -0.44), S(1.3, 1.45, 0.42)));
+      add("lSideburn", "box", look.hair, chain(head, T(0.62, -0.18, -0.04), S(0.18, 1.2, 0.62)));
+      add("rSideburn", "box", look.hair, chain(head, T(-0.62, -0.18, -0.04), S(0.18, 1.2, 0.62)));
+    } else {
+      add("hairBack", "box", look.hair, chain(head, T(0, 0.12, -0.5), S(1.24, 0.7, 0.36)));
+      add("lSideburn", "box", look.hair, chain(head, T(0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+      add("rSideburn", "box", look.hair, chain(head, T(-0.6, 0.18, 0.05), S(0.16, 0.42, 0.5)));
+    }
+    if (style === "bun") add("hairBun", "fist", look.hair, chain(head, T(0, 0.62, -0.42), S(1.25, 1.25, 1.25)));
+  }
+  if (look.cap) {
+    add("capCrown", "box", look.cap, chain(head, T(0, 0.58, -0.03), R(-0.08, 0, 0), S(1.38, 0.36, 1.36)));
+    add("capBrim", "box", look.cap, chain(head, T(0, 0.47, 0.74), R(0.12, 0, 0), S(1.0, 0.07, 0.56)));
+  }
+  if (look.hood) {
+    add("hoodTop", "box", look.hood, chain(head, T(0, 0.6, -0.12), S(1.56, 0.36, 1.42)));
+    add("hoodBack", "box", look.hood, chain(head, T(0, -0.08, -0.6), S(1.56, 1.36, 0.36)));
+    add("lHood", "box", look.hood, chain(head, T(0.71, -0.02, -0.08), S(0.18, 1.3, 1.22)));
+    add("rHood", "box", look.hood, chain(head, T(-0.71, -0.02, -0.08), S(0.18, 1.3, 1.22)));
+  }
+  if (look.vest) {
+    add("vest", "box", look.vest, chain(torso, T(0, 0.74, 0), S(d.torsoW + 0.05, d.torsoH - 0.22, d.torsoD + 0.05)));
+    for (const [i, y] of [0.48, 0.86].entries()) add(`vestStripe${i}`, "box", "#E8EEF5", chain(torso, T(0, y, 0), S(d.torsoW + 0.08, 0.08, d.torsoD + 0.08)));
+  }
+  if (look.chain) {
+    const cy = 0.05 + d.torsoH - 0.22;
+    const cz = d.torsoD / 2 + (look.vest ? 0.05 : 0.025);
+    add("lChain", "box", look.chain, chain(torso, T(0.13, cy, cz), R(0, 0, 0.55), S(0.05, 0.42, 0.03)));
+    add("rChain", "box", look.chain, chain(torso, T(-0.13, cy, cz), R(0, 0, -0.55), S(0.05, 0.42, 0.03)));
+    add("pendant", "box", look.chain, chain(torso, T(0, cy - 0.2, cz + 0.01), R(0, 0, Math.PI / 4), S(0.13, 0.13, 0.04)));
+  }
 
   // Face
   const e = EXPR[pose.expression];
@@ -206,6 +239,11 @@ export const heroParts = (pose: Pose, look: HeroLook = SLAVOSKI): Part[] => {
   }
   add("nose", "box", look.skinShade, chain(head, T(0, -0.08, faceZ + 0.06), R(0.15, 0, 0), S(0.14, 0.2, 0.16)));
   add("mouth", "box", P.mouth, chain(head, T(e.mouthX, -0.32, faceZ - 0.04), R(0, 0, e.mouthTilt), S(e.mouthW, e.mouthH, 0.08)));
+  if (look.shades) {
+    add("shades", "box", look.shades, chain(head, T(0, 0.11, faceZ + 0.06), S(0.74, 0.22, 0.06)));
+    add("lShadeArm", "box", look.shades, chain(head, T(0.5, 0.13, 0.32), R(0, -0.5, 0), S(0.05, 0.05, 0.62)));
+    add("rShadeArm", "box", look.shades, chain(head, T(-0.5, 0.13, 0.32), R(0, 0.5, 0), S(0.05, 0.05, 0.62)));
+  }
   return parts;
 };
 

@@ -11,6 +11,18 @@ export type HeroLook = {
   shoe: string;
   /** Eye whites (red-tinted for tired, burning eyes). */
   eyeWhite?: string;
+  /** Hair shape: "short" (the default blocky cap), "long" (to the shoulders), "bun", or "none" (bald). */
+  hairStyle?: "short" | "long" | "bun" | "none";
+  /** Sunglasses (frame colour): a dark band over the eyes. */
+  shades?: string;
+  /** Baseball cap colour (replaces the hair cap and fringe). */
+  cap?: string;
+  /** Hood up (colour): frames the face, hides the hair. */
+  hood?: string;
+  /** High-visibility vest colour, worn over the jacket, with two reflective stripes. */
+  vest?: string;
+  /** Neck chain colour (a V on the chest with a pendant). */
+  chain?: string;
 };
 
 /** Slavoski: orange zip jacket, dark jeans, light block sneakers, dark-brown blocky hair. */
