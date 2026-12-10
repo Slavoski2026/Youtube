@@ -1,0 +1,791 @@
+{
+  "slug": "bank-balance",
+  "audio": "voiceover/bank-balance.mp3",
+  "durationInSeconds": 43.46775510204082,
+  "words": [
+    {
+      "text": "Overnight,",
+      "startMs": 0,
+      "endMs": 800,
+      "timestampMs": 400,
+      "confidence": null
+    },
+    {
+      "text": " everyone's",
+      "startMs": 880,
+      "endMs": 1360,
+      "timestampMs": 1120,
+      "confidence": null
+    },
+    {
+      "text": " bank",
+      "startMs": 1440,
+      "endMs": 1600,
+      "timestampMs": 1520,
+      "confidence": null
+    },
+    {
+      "text": " balance",
+      "startMs": 1680,
+      "endMs": 2000,
+      "timestampMs": 1840,
+      "confidence": null
+    },
+    {
+      "text": " appears",
+      "startMs": 2080,
+      "endMs": 2320,
+      "timestampMs": 2200,
+      "confidence": null
+    },
+    {
+      "text": " above",
+      "startMs": 2440,
+      "endMs": 2560,
+      "timestampMs": 2500,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 2640,
+      "endMs": 2720,
+      "timestampMs": 2680,
+      "confidence": null
+    },
+    {
+      "text": " head.",
+      "startMs": 2800,
+      "endMs": 3280,
+      "timestampMs": 3040,
+      "confidence": null
+    },
+    {
+      "text": " Yours",
+      "startMs": 3520,
+      "endMs": 3760,
+      "timestampMs": 3640,
+      "confidence": null
+    },
+    {
+      "text": " says",
+      "startMs": 3840,
+      "endMs": 4080,
+      "timestampMs": 3960,
+      "confidence": null
+    },
+    {
+      "text": " twelve",
+      "startMs": 4240,
+      "endMs": 4480,
+      "timestampMs": 4360,
+      "confidence": null
+    },
+    {
+      "text": " pounds",
+      "startMs": 4640,
+      "endMs": 4960,
+      "timestampMs": 4800,
+      "confidence": null
+    },
+    {
+      "text": " forty-seven.",
+      "startMs": 5040,
+      "endMs": 5680,
+      "timestampMs": 5360,
+      "confidence": null
+    },
+    {
+      "text": " Day",
+      "startMs": 6240,
+      "endMs": 6400,
+      "timestampMs": 6320,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 6480,
+      "endMs": 7200,
+      "timestampMs": 6840,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 7280,
+      "endMs": 7360,
+      "timestampMs": 7320,
+      "confidence": null
+    },
+    {
+      "text": " guy",
+      "startMs": 7400,
+      "endMs": 7520,
+      "timestampMs": 7460,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 7560,
+      "endMs": 7600,
+      "timestampMs": 7580,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 7680,
+      "endMs": 7720,
+      "timestampMs": 7700,
+      "confidence": null
+    },
+    {
+      "text": " designer",
+      "startMs": 7760,
+      "endMs": 8160,
+      "timestampMs": 7960,
+      "confidence": null
+    },
+    {
+      "text": " clothes",
+      "startMs": 8240,
+      "endMs": 8560,
+      "timestampMs": 8400,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 8600,
+      "endMs": 8640,
+      "timestampMs": 8620,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 8680,
+      "endMs": 8720,
+      "timestampMs": 8700,
+      "confidence": null
+    },
+    {
+      "text": " sports",
+      "startMs": 8880,
+      "endMs": 9040,
+      "timestampMs": 8960,
+      "confidence": null
+    },
+    {
+      "text": " car?",
+      "startMs": 9120,
+      "endMs": 9560,
+      "timestampMs": 9340,
+      "confidence": null
+    },
+    {
+      "text": " Three",
+      "startMs": 9760,
+      "endMs": 9920,
+      "timestampMs": 9840,
+      "confidence": null
+    },
+    {
+      "text": " pounds",
+      "startMs": 10000,
+      "endMs": 10320,
+      "timestampMs": 10160,
+      "confidence": null
+    },
+    {
+      "text": " twelve.",
+      "startMs": 10400,
+      "endMs": 11000,
+      "timestampMs": 10700,
+      "confidence": null
+    },
+    {
+      "text": " Fake",
+      "startMs": 11200,
+      "endMs": 11440,
+      "timestampMs": 11320,
+      "confidence": null
+    },
+    {
+      "text": " rich",
+      "startMs": 11520,
+      "endMs": 11680,
+      "timestampMs": 11600,
+      "confidence": null
+    },
+    {
+      "text": " people",
+      "startMs": 11760,
+      "endMs": 12000,
+      "timestampMs": 11880,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 12080,
+      "endMs": 12160,
+      "timestampMs": 12120,
+      "confidence": null
+    },
+    {
+      "text": " exposed",
+      "startMs": 12280,
+      "endMs": 12720,
+      "timestampMs": 12500,
+      "confidence": null
+    },
+    {
+      "text": " everywhere.",
+      "startMs": 12880,
+      "endMs": 13720,
+      "timestampMs": 13300,
+      "confidence": null
+    },
+    {
+      "text": " Week",
+      "startMs": 14000,
+      "endMs": 14240,
+      "timestampMs": 14120,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 14320,
+      "endMs": 14960,
+      "timestampMs": 14640,
+      "confidence": null
+    },
+    {
+      "text": " dating",
+      "startMs": 15040,
+      "endMs": 15360,
+      "timestampMs": 15200,
+      "confidence": null
+    },
+    {
+      "text": " changes",
+      "startMs": 15440,
+      "endMs": 15840,
+      "timestampMs": 15640,
+      "confidence": null
+    },
+    {
+      "text": " overnight.",
+      "startMs": 15920,
+      "endMs": 16720,
+      "timestampMs": 16320,
+      "confidence": null
+    },
+    {
+      "text": " People",
+      "startMs": 16880,
+      "endMs": 17120,
+      "timestampMs": 17000,
+      "confidence": null
+    },
+    {
+      "text": " check",
+      "startMs": 17200,
+      "endMs": 17360,
+      "timestampMs": 17280,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 17440,
+      "endMs": 17520,
+      "timestampMs": 17480,
+      "confidence": null
+    },
+    {
+      "text": " number",
+      "startMs": 17600,
+      "endMs": 17840,
+      "timestampMs": 17720,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 18000,
+      "endMs": 18160,
+      "timestampMs": 18080,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 18240,
+      "endMs": 18320,
+      "timestampMs": 18280,
+      "confidence": null
+    },
+    {
+      "text": " face.",
+      "startMs": 18400,
+      "endMs": 19000,
+      "timestampMs": 18700,
+      "confidence": null
+    },
+    {
+      "text": " Week",
+      "startMs": 19280,
+      "endMs": 19440,
+      "timestampMs": 19360,
+      "confidence": null
+    },
+    {
+      "text": " two:",
+      "startMs": 19600,
+      "endMs": 20240,
+      "timestampMs": 19920,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 20320,
+      "endMs": 20360,
+      "timestampMs": 20340,
+      "confidence": null
+    },
+    {
+      "text": " richest",
+      "startMs": 20400,
+      "endMs": 20640,
+      "timestampMs": 20520,
+      "confidence": null
+    },
+    {
+      "text": " person",
+      "startMs": 20720,
+      "endMs": 20960,
+      "timestampMs": 20840,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 21040,
+      "endMs": 21120,
+      "timestampMs": 21080,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 21200,
+      "endMs": 21280,
+      "timestampMs": 21240,
+      "confidence": null
+    },
+    {
+      "text": " street?",
+      "startMs": 21360,
+      "endMs": 21680,
+      "timestampMs": 21520,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 22000,
+      "endMs": 22080,
+      "timestampMs": 22040,
+      "confidence": null
+    },
+    {
+      "text": " quiet",
+      "startMs": 22160,
+      "endMs": 22480,
+      "timestampMs": 22320,
+      "confidence": null
+    },
+    {
+      "text": " cleaner",
+      "startMs": 22560,
+      "endMs": 22880,
+      "timestampMs": 22720,
+      "confidence": null
+    },
+    {
+      "text": " who's",
+      "startMs": 22960,
+      "endMs": 23120,
+      "timestampMs": 23040,
+      "confidence": null
+    },
+    {
+      "text": " been",
+      "startMs": 23160,
+      "endMs": 23200,
+      "timestampMs": 23180,
+      "confidence": null
+    },
+    {
+      "text": " saving",
+      "startMs": 23360,
+      "endMs": 23600,
+      "timestampMs": 23480,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 23680,
+      "endMs": 23920,
+      "timestampMs": 23800,
+      "confidence": null
+    },
+    {
+      "text": " forty",
+      "startMs": 24040,
+      "endMs": 24240,
+      "timestampMs": 24140,
+      "confidence": null
+    },
+    {
+      "text": " years.",
+      "startMs": 24320,
+      "endMs": 25000,
+      "timestampMs": 24660,
+      "confidence": null
+    },
+    {
+      "text": " Month",
+      "startMs": 25280,
+      "endMs": 25520,
+      "timestampMs": 25400,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 25600,
+      "endMs": 26240,
+      "timestampMs": 25920,
+      "confidence": null
+    },
+    {
+      "text": " thieves",
+      "startMs": 26320,
+      "endMs": 26560,
+      "timestampMs": 26440,
+      "confidence": null
+    },
+    {
+      "text": " start",
+      "startMs": 26640,
+      "endMs": 26800,
+      "timestampMs": 26720,
+      "confidence": null
+    },
+    {
+      "text": " following",
+      "startMs": 26880,
+      "endMs": 27280,
+      "timestampMs": 27080,
+      "confidence": null
+    },
+    {
+      "text": " anyone",
+      "startMs": 27440,
+      "endMs": 27760,
+      "timestampMs": 27600,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 27840,
+      "endMs": 27920,
+      "timestampMs": 27880,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 27960,
+      "endMs": 28000,
+      "timestampMs": 27980,
+      "confidence": null
+    },
+    {
+      "text": " big",
+      "startMs": 28080,
+      "endMs": 28240,
+      "timestampMs": 28160,
+      "confidence": null
+    },
+    {
+      "text": " number.",
+      "startMs": 28320,
+      "endMs": 28640,
+      "timestampMs": 28480,
+      "confidence": null
+    },
+    {
+      "text": " So",
+      "startMs": 29120,
+      "endMs": 29360,
+      "timestampMs": 29240,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 29520,
+      "endMs": 29600,
+      "timestampMs": 29560,
+      "confidence": null
+    },
+    {
+      "text": " rich",
+      "startMs": 29680,
+      "endMs": 29920,
+      "timestampMs": 29800,
+      "confidence": null
+    },
+    {
+      "text": " pull",
+      "startMs": 30000,
+      "endMs": 30240,
+      "timestampMs": 30120,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 30320,
+      "endMs": 30480,
+      "timestampMs": 30400,
+      "confidence": null
+    },
+    {
+      "text": " their",
+      "startMs": 30560,
+      "endMs": 30640,
+      "timestampMs": 30600,
+      "confidence": null
+    },
+    {
+      "text": " money",
+      "startMs": 30720,
+      "endMs": 30880,
+      "timestampMs": 30800,
+      "confidence": null
+    },
+    {
+      "text": " out",
+      "startMs": 30960,
+      "endMs": 31040,
+      "timestampMs": 31000,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 31120,
+      "endMs": 31160,
+      "timestampMs": 31140,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 31200,
+      "endMs": 31240,
+      "timestampMs": 31220,
+      "confidence": null
+    },
+    {
+      "text": " banks.",
+      "startMs": 31280,
+      "endMs": 31880,
+      "timestampMs": 31580,
+      "confidence": null
+    },
+    {
+      "text": " Every",
+      "startMs": 32080,
+      "endMs": 32400,
+      "timestampMs": 32240,
+      "confidence": null
+    },
+    {
+      "text": " number",
+      "startMs": 32480,
+      "endMs": 32720,
+      "timestampMs": 32600,
+      "confidence": null
+    },
+    {
+      "text": " drops",
+      "startMs": 32800,
+      "endMs": 33120,
+      "timestampMs": 32960,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 33160,
+      "endMs": 33200,
+      "timestampMs": 33180,
+      "confidence": null
+    },
+    {
+      "text": " zero…",
+      "startMs": 33360,
+      "endMs": 34160,
+      "timestampMs": 33760,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 34240,
+      "endMs": 34320,
+      "timestampMs": 34280,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 34400,
+      "endMs": 34720,
+      "timestampMs": 34560,
+      "confidence": null
+    },
+    {
+      "text": " knows",
+      "startMs": 34800,
+      "endMs": 34960,
+      "timestampMs": 34880,
+      "confidence": null
+    },
+    {
+      "text": " who's",
+      "startMs": 35040,
+      "endMs": 35280,
+      "timestampMs": 35160,
+      "confidence": null
+    },
+    {
+      "text": " really",
+      "startMs": 35400,
+      "endMs": 35520,
+      "timestampMs": 35460,
+      "confidence": null
+    },
+    {
+      "text": " rich",
+      "startMs": 35600,
+      "endMs": 35760,
+      "timestampMs": 35680,
+      "confidence": null
+    },
+    {
+      "text": " anymore.",
+      "startMs": 35840,
+      "endMs": 36240,
+      "timestampMs": 36040,
+      "confidence": null
+    },
+    {
+      "text": " Except",
+      "startMs": 36720,
+      "endMs": 37040,
+      "timestampMs": 36880,
+      "confidence": null
+    },
+    {
+      "text": " you.",
+      "startMs": 37120,
+      "endMs": 37360,
+      "timestampMs": 37240,
+      "confidence": null
+    },
+    {
+      "text": " Still",
+      "startMs": 37760,
+      "endMs": 38000,
+      "timestampMs": 37880,
+      "confidence": null
+    },
+    {
+      "text": " twelve",
+      "startMs": 38080,
+      "endMs": 38320,
+      "timestampMs": 38200,
+      "confidence": null
+    },
+    {
+      "text": " forty-seven.",
+      "startMs": 38400,
+      "endMs": 39520,
+      "timestampMs": 38960,
+      "confidence": null
+    },
+    {
+      "text": " So…",
+      "startMs": 39600,
+      "endMs": 40240,
+      "timestampMs": 39920,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 40320,
+      "endMs": 40400,
+      "timestampMs": 40360,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 40480,
+      "endMs": 40560,
+      "timestampMs": 40520,
+      "confidence": null
+    },
+    {
+      "text": " want",
+      "startMs": 40640,
+      "endMs": 40720,
+      "timestampMs": 40680,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 40760,
+      "endMs": 40800,
+      "timestampMs": 40780,
+      "confidence": null
+    },
+    {
+      "text": " number",
+      "startMs": 40880,
+      "endMs": 41120,
+      "timestampMs": 41000,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 41200,
+      "endMs": 41360,
+      "timestampMs": 41280,
+      "confidence": null
+    },
+    {
+      "text": " show,",
+      "startMs": 41440,
+      "endMs": 42080,
+      "timestampMs": 41760,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 42200,
+      "endMs": 42320,
+      "timestampMs": 42260,
+      "confidence": null
+    },
+    {
+      "text": " hidden",
+      "startMs": 42480,
+      "endMs": 42720,
+      "timestampMs": 42600,
+      "confidence": null
+    },
+    {
+      "text": " forever?",
+      "startMs": 42800,
+      "endMs": 43440,
+      "timestampMs": 43120,
+      "confidence": null
+    }
+  ]
+}
