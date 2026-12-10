@@ -21,7 +21,8 @@ export type BankBalanceProps = VoiceoverProps;
 export const estimatedBankBalance = (): VoiceoverManifest => estimateManifest(SLUG, BLOCKS);
 
 const LEAD = 0.12;
-const VOICE_VOLUME = 1.6;
+/** 1.45, not 1.6: this take peaks at -3.8 dB, and 1.6 pushed it to full scale. */
+const VOICE_VOLUME = 1.45;
 
 export const schedule = (words: VoiceoverManifest["words"]) => scheduleShots(words, BLOCKS, SHOTS, LEAD);
 
