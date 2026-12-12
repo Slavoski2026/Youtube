@@ -5,6 +5,7 @@
  *     -> public/voiceover/<slug>.mp3 + public/voiceover/<slug>.json (VoiceoverManifest)
  *   Add `--cuts public/voiceover/<slug>.mp3.cuts.json` (and pass the shortened mp3 as --audio) when the
  *   pauses were cut with scripts/tighten-pauses.ts: word times from the original take are remapped.
+ *   Add `--tempo <x>` too when tighten-pauses also sped the take up: times are then divided by x.
  *
  *   npm run import-audio -- --audio "<content_url>" --out sfx/<slug>.mp3
  *     -> public/sfx/<slug>.mp3 (or music/...)
@@ -94,7 +95,8 @@ const main = async () => {
   // --words were transcribed from the original take: shift each word back by the pauses cut before it.
   const cutsFile = flag("cuts");
   const cuts: { at: number; removed: number }[] = cutsFile ? JSON.parse(readFileSync(cutsFile, "utf8")) : [];
-  const remap = (t: number) => t - cuts.filter((c) => c.at < t).reduce((s, c) => s + Math.min(c.removed, t - c.at), 0);
+  const tempo = Number(flag("tempo") ?? 1);
+  const remap = (t: number) => (t - cuts.filter((c) => c.at < t).reduce((s, c) => s + Math.min(c.removed, t - c.at), 0)) / tempo;
   if (resolve(audio) !== mp3) await download(audio, mp3);
   const words = scribeToCaptions(
     extractWords(await readJson(wordsUrl)).map((w) => ({ ...w, start: remap(w.start), end: remap(w.end) })),

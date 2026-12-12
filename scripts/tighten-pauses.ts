@@ -2,11 +2,14 @@
  * Shortens the pauses in a voiceover take without touching the speech (no regeneration, no credits).
  *
  *   npx tsx scripts/tighten-pauses.ts --in <take.mp3> --out <voiceover.mp3> [--cap 0.22]
- *       [--keep "8.18:0.45,59.72:0.45"] [--noise -40] [--min 0.25]
+ *       [--keep "8.18:0.45,59.72:0.45"] [--noise -40] [--min 0.25] [--tempo 1.06]
  *
  * Every silence longer than --min seconds (quieter than --noise dB) is cut down to --cap seconds,
  * keeping half of the kept length on each side of the cut. --keep lists comic beats to leave longer:
  * `<silence start in the take>:<seconds to keep>` (a silence within 0.15 s of that start matches).
+ *
+ * --tempo speeds the whole result up (pitch kept, ffmpeg atempo) when pauses alone can't reach a target
+ * length; keep it small (≤ 1.1). Pass the same --tempo to the import so word times are scaled too.
  *
  * Writes the shortened mp3 and `<out>.cuts.json`: `[{ at, removed }]` in take-time seconds.
  * Pass that file to `npm run import-voiceover -- ... --cuts <file>` so Scribe word times from the
@@ -29,6 +32,7 @@ if (!input || !output) throw new Error("--in and --out are required");
 const cap = Number(flag("cap") ?? 0.22);
 const noise = Number(flag("noise") ?? -40);
 const min = Number(flag("min") ?? 0.25);
+const tempo = Number(flag("tempo") ?? 1);
 const keep = (flag("keep") ?? "")
   .split(",")
   .filter(Boolean)
@@ -72,7 +76,7 @@ keepIntervals.push([cursor, duration + 1]);
 const select = keepIntervals.map(([a, b]) => `between(t,${a.toFixed(4)},${b.toFixed(4)})`).join("+");
 execFileSync(
   "ffmpeg",
-  ["-y", "-hide_banner", "-loglevel", "error", "-i", input, "-af", `aselect='${select}',asetpts=N/SR/TB`, "-c:a", "libmp3lame", "-q:a", "2", output],
+  ["-y", "-hide_banner", "-loglevel", "error", "-i", input, "-af", `aselect='${select}',asetpts=N/SR/TB${tempo !== 1 ? `,atempo=${tempo}` : ""}`, "-c:a", "libmp3lame", "-q:a", "2", output],
   { stdio: "inherit" },
 );
 
@@ -80,5 +84,6 @@ const cuts: Cut[] = removals.map((r) => ({ at: +r.from.toFixed(4), removed: +(r.
 writeFileSync(`${output}.cuts.json`, JSON.stringify(cuts, null, 2));
 const removed = cuts.reduce((t, c) => t + c.removed, 0);
 console.log(
-  `${removals.length} pauses shortened, ${removed.toFixed(2)} s removed: ${duration.toFixed(2)} s -> ${(duration - removed).toFixed(2)} s`,
+  `${removals.length} pauses shortened, ${removed.toFixed(2)} s removed: ${duration.toFixed(2)} s -> ${(duration - removed).toFixed(2)} s` +
+    (tempo !== 1 ? `, x${tempo} -> ${((duration - removed) / tempo).toFixed(2)} s (import with --tempo ${tempo})` : ""),
 );

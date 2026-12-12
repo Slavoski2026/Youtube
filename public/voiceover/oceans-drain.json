@@ -1,0 +1,1302 @@
+{
+  "slug": "oceans-drain",
+  "audio": "voiceover/oceans-drain.mp3",
+  "durationInSeconds": 57.93959183673469,
+  "words": [
+    {
+      "text": "Overnight,",
+      "startMs": 92,
+      "endMs": 534,
+      "timestampMs": 313,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 748,
+      "endMs": 987,
+      "timestampMs": 868,
+      "confidence": null
+    },
+    {
+      "text": " ocean",
+      "startMs": 1098,
+      "endMs": 1355,
+      "timestampMs": 1226,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 1392,
+      "endMs": 1557,
+      "timestampMs": 1475,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 1631,
+      "endMs": 1852,
+      "timestampMs": 1741,
+      "confidence": null
+    },
+    {
+      "text": " drains",
+      "startMs": 1962,
+      "endMs": 2257,
+      "timestampMs": 2109,
+      "confidence": null
+    },
+    {
+      "text": " away.",
+      "startMs": 2312,
+      "endMs": 2588,
+      "timestampMs": 2450,
+      "confidence": null
+    },
+    {
+      "text": " All",
+      "startMs": 2955,
+      "endMs": 3065,
+      "timestampMs": 3010,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 3120,
+      "endMs": 3194,
+      "timestampMs": 3157,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 3231,
+      "endMs": 3359,
+      "timestampMs": 3295,
+      "confidence": null
+    },
+    {
+      "text": " Day",
+      "startMs": 3584,
+      "endMs": 3731,
+      "timestampMs": 3658,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 3805,
+      "endMs": 4007,
+      "timestampMs": 3906,
+      "confidence": null
+    },
+    {
+      "text": " cargo",
+      "startMs": 4177,
+      "endMs": 4435,
+      "timestampMs": 4306,
+      "confidence": null
+    },
+    {
+      "text": " ships",
+      "startMs": 4490,
+      "endMs": 4711,
+      "timestampMs": 4601,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 4748,
+      "endMs": 4877,
+      "timestampMs": 4812,
+      "confidence": null
+    },
+    {
+      "text": " stuck",
+      "startMs": 4987,
+      "endMs": 5171,
+      "timestampMs": 5079,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 5208,
+      "endMs": 5263,
+      "timestampMs": 5235,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 5300,
+      "endMs": 5355,
+      "timestampMs": 5327,
+      "confidence": null
+    },
+    {
+      "text": " mud",
+      "startMs": 5447,
+      "endMs": 5668,
+      "timestampMs": 5557,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 5830,
+      "endMs": 5940,
+      "timestampMs": 5885,
+      "confidence": null
+    },
+    {
+      "text": " millions",
+      "startMs": 6087,
+      "endMs": 6455,
+      "timestampMs": 6271,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 6492,
+      "endMs": 6584,
+      "timestampMs": 6538,
+      "confidence": null
+    },
+    {
+      "text": " sea",
+      "startMs": 6639,
+      "endMs": 6787,
+      "timestampMs": 6713,
+      "confidence": null
+    },
+    {
+      "text": " creatures",
+      "startMs": 6823,
+      "endMs": 7155,
+      "timestampMs": 6989,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 7173,
+      "endMs": 7265,
+      "timestampMs": 7219,
+      "confidence": null
+    },
+    {
+      "text": " stranded.",
+      "startMs": 7375,
+      "endMs": 7799,
+      "timestampMs": 7587,
+      "confidence": null
+    },
+    {
+      "text": " Britain",
+      "startMs": 8030,
+      "endMs": 8453,
+      "timestampMs": 8242,
+      "confidence": null
+    },
+    {
+      "text": " isn't",
+      "startMs": 8527,
+      "endMs": 8711,
+      "timestampMs": 8619,
+      "confidence": null
+    },
+    {
+      "text": " an",
+      "startMs": 8748,
+      "endMs": 8821,
+      "timestampMs": 8784,
+      "confidence": null
+    },
+    {
+      "text": " island",
+      "startMs": 8895,
+      "endMs": 9116,
+      "timestampMs": 9005,
+      "confidence": null
+    },
+    {
+      "text": " anymore.",
+      "startMs": 9152,
+      "endMs": 9539,
+      "timestampMs": 9346,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 9738,
+      "endMs": 9793,
+      "timestampMs": 9765,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 9830,
+      "endMs": 9922,
+      "timestampMs": 9876,
+      "confidence": null
+    },
+    {
+      "text": " walk",
+      "startMs": 9977,
+      "endMs": 10161,
+      "timestampMs": 10069,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 10198,
+      "endMs": 10382,
+      "timestampMs": 10290,
+      "confidence": null
+    },
+    {
+      "text": " Dover",
+      "startMs": 10418,
+      "endMs": 10658,
+      "timestampMs": 10538,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 10694,
+      "endMs": 10786,
+      "timestampMs": 10740,
+      "confidence": null
+    },
+    {
+      "text": " France",
+      "startMs": 10842,
+      "endMs": 11191,
+      "timestampMs": 11016,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 11246,
+      "endMs": 11302,
+      "timestampMs": 11274,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 11338,
+      "endMs": 11504,
+      "timestampMs": 11421,
+      "confidence": null
+    },
+    {
+      "text": " seven",
+      "startMs": 11670,
+      "endMs": 11909,
+      "timestampMs": 11789,
+      "confidence": null
+    },
+    {
+      "text": " hours.",
+      "startMs": 12001,
+      "endMs": 12332,
+      "timestampMs": 12166,
+      "confidence": null
+    },
+    {
+      "text": " Millions",
+      "startMs": 12639,
+      "endMs": 13007,
+      "timestampMs": 12823,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 13043,
+      "endMs": 13136,
+      "timestampMs": 13089,
+      "confidence": null
+    },
+    {
+      "text": " shipwrecks",
+      "startMs": 13209,
+      "endMs": 13633,
+      "timestampMs": 13421,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 13669,
+      "endMs": 13798,
+      "timestampMs": 13734,
+      "confidence": null
+    },
+    {
+      "text": " suddenly",
+      "startMs": 13890,
+      "endMs": 14185,
+      "timestampMs": 14037,
+      "confidence": null
+    },
+    {
+      "text": " exposed,",
+      "startMs": 14221,
+      "endMs": 14792,
+      "timestampMs": 14507,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 14953,
+      "endMs": 15027,
+      "timestampMs": 14990,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15064,
+      "endMs": 15137,
+      "timestampMs": 15100,
+      "confidence": null
+    },
+    {
+      "text": " biggest",
+      "startMs": 15303,
+      "endMs": 15579,
+      "timestampMs": 15441,
+      "confidence": null
+    },
+    {
+      "text": " treasure",
+      "startMs": 15634,
+      "endMs": 15892,
+      "timestampMs": 15763,
+      "confidence": null
+    },
+    {
+      "text": " hunt",
+      "startMs": 15947,
+      "endMs": 16112,
+      "timestampMs": 16030,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 16149,
+      "endMs": 16223,
+      "timestampMs": 16186,
+      "confidence": null
+    },
+    {
+      "text": " history",
+      "startMs": 16370,
+      "endMs": 16756,
+      "timestampMs": 16563,
+      "confidence": null
+    },
+    {
+      "text": " begins.",
+      "startMs": 16830,
+      "endMs": 17290,
+      "timestampMs": 17060,
+      "confidence": null
+    },
+    {
+      "text": " And",
+      "startMs": 17471,
+      "endMs": 17544,
+      "timestampMs": 17507,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17563,
+      "endMs": 17636,
+      "timestampMs": 17599,
+      "confidence": null
+    },
+    {
+      "text": " Titanic?",
+      "startMs": 17673,
+      "endMs": 18151,
+      "timestampMs": 17912,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 18433,
+      "endMs": 18470,
+      "timestampMs": 18451,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 18506,
+      "endMs": 18617,
+      "timestampMs": 18562,
+      "confidence": null
+    },
+    {
+      "text": " walk",
+      "startMs": 18672,
+      "endMs": 18838,
+      "timestampMs": 18755,
+      "confidence": null
+    },
+    {
+      "text": " right",
+      "startMs": 18985,
+      "endMs": 19132,
+      "timestampMs": 19058,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 19187,
+      "endMs": 19279,
+      "timestampMs": 19233,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 19316,
+      "endMs": 19408,
+      "timestampMs": 19362,
+      "confidence": null
+    },
+    {
+      "text": " it,",
+      "startMs": 19445,
+      "endMs": 19518,
+      "timestampMs": 19482,
+      "confidence": null
+    },
+    {
+      "text": " nearly",
+      "startMs": 19690,
+      "endMs": 20039,
+      "timestampMs": 19864,
+      "confidence": null
+    },
+    {
+      "text": " four",
+      "startMs": 20076,
+      "endMs": 20242,
+      "timestampMs": 20159,
+      "confidence": null
+    },
+    {
+      "text": " kilometers",
+      "startMs": 20315,
+      "endMs": 20812,
+      "timestampMs": 20564,
+      "confidence": null
+    },
+    {
+      "text": " below",
+      "startMs": 20904,
+      "endMs": 21254,
+      "timestampMs": 21079,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 21290,
+      "endMs": 21401,
+      "timestampMs": 21346,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 21419,
+      "endMs": 21530,
+      "timestampMs": 21474,
+      "confidence": null
+    },
+    {
+      "text": " sea",
+      "startMs": 21585,
+      "endMs": 21750,
+      "timestampMs": 21668,
+      "confidence": null
+    },
+    {
+      "text": " used",
+      "startMs": 21806,
+      "endMs": 21934,
+      "timestampMs": 21870,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 21971,
+      "endMs": 22026,
+      "timestampMs": 21999,
+      "confidence": null
+    },
+    {
+      "text": " be.",
+      "startMs": 22082,
+      "endMs": 22229,
+      "timestampMs": 22155,
+      "confidence": null
+    },
+    {
+      "text": " Creatures",
+      "startMs": 22404,
+      "endMs": 22808,
+      "timestampMs": 22606,
+      "confidence": null
+    },
+    {
+      "text": " almost",
+      "startMs": 22845,
+      "endMs": 23140,
+      "timestampMs": 22992,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 23268,
+      "endMs": 23600,
+      "timestampMs": 23434,
+      "confidence": null
+    },
+    {
+      "text": " has",
+      "startMs": 23655,
+      "endMs": 23765,
+      "timestampMs": 23710,
+      "confidence": null
+    },
+    {
+      "text": " seen",
+      "startMs": 23820,
+      "endMs": 23968,
+      "timestampMs": 23894,
+      "confidence": null
+    },
+    {
+      "text": " alive",
+      "startMs": 24004,
+      "endMs": 24409,
+      "timestampMs": 24207,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 24464,
+      "endMs": 24575,
+      "timestampMs": 24520,
+      "confidence": null
+    },
+    {
+      "text": " lying",
+      "startMs": 24667,
+      "endMs": 24943,
+      "timestampMs": 24805,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 24980,
+      "endMs": 25035,
+      "timestampMs": 25007,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 25072,
+      "endMs": 25145,
+      "timestampMs": 25108,
+      "confidence": null
+    },
+    {
+      "text": " mud:",
+      "startMs": 25237,
+      "endMs": 25458,
+      "timestampMs": 25348,
+      "confidence": null
+    },
+    {
+      "text": " giant",
+      "startMs": 25663,
+      "endMs": 25957,
+      "timestampMs": 25810,
+      "confidence": null
+    },
+    {
+      "text": " squid,",
+      "startMs": 26068,
+      "endMs": 26454,
+      "timestampMs": 26261,
+      "confidence": null
+    },
+    {
+      "text": " anglerfish,",
+      "startMs": 26697,
+      "endMs": 27286,
+      "timestampMs": 26991,
+      "confidence": null
+    },
+    {
+      "text": " things",
+      "startMs": 27522,
+      "endMs": 27798,
+      "timestampMs": 27660,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 27835,
+      "endMs": 27927,
+      "timestampMs": 27881,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 27964,
+      "endMs": 28038,
+      "timestampMs": 28001,
+      "confidence": null
+    },
+    {
+      "text": " deep",
+      "startMs": 28185,
+      "endMs": 28369,
+      "timestampMs": 28277,
+      "confidence": null
+    },
+    {
+      "text": " dark.",
+      "startMs": 28479,
+      "endMs": 28792,
+      "timestampMs": 28636,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 28933,
+      "endMs": 29007,
+      "timestampMs": 28970,
+      "confidence": null
+    },
+    {
+      "text": " deepest",
+      "startMs": 29062,
+      "endMs": 29320,
+      "timestampMs": 29191,
+      "confidence": null
+    },
+    {
+      "text": " point,",
+      "startMs": 29412,
+      "endMs": 29651,
+      "timestampMs": 29531,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 29795,
+      "endMs": 29869,
+      "timestampMs": 29832,
+      "confidence": null
+    },
+    {
+      "text": " Mariana",
+      "startMs": 29906,
+      "endMs": 30274,
+      "timestampMs": 30090,
+      "confidence": null
+    },
+    {
+      "text": " Trench,",
+      "startMs": 30347,
+      "endMs": 30642,
+      "timestampMs": 30495,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 30855,
+      "endMs": 30947,
+      "timestampMs": 30901,
+      "confidence": null
+    },
+    {
+      "text": " eleven",
+      "startMs": 31002,
+      "endMs": 31407,
+      "timestampMs": 31205,
+      "confidence": null
+    },
+    {
+      "text": " kilometers",
+      "startMs": 31481,
+      "endMs": 31977,
+      "timestampMs": 31729,
+      "confidence": null
+    },
+    {
+      "text": " deep.",
+      "startMs": 32051,
+      "endMs": 32272,
+      "timestampMs": 32161,
+      "confidence": null
+    },
+    {
+      "text": " Drop",
+      "startMs": 32430,
+      "endMs": 32596,
+      "timestampMs": 32513,
+      "confidence": null
+    },
+    {
+      "text": " Mount",
+      "startMs": 32651,
+      "endMs": 32798,
+      "timestampMs": 32724,
+      "confidence": null
+    },
+    {
+      "text": " Everest",
+      "startMs": 32872,
+      "endMs": 33203,
+      "timestampMs": 33037,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 33258,
+      "endMs": 33387,
+      "timestampMs": 33322,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 33575,
+      "endMs": 33648,
+      "timestampMs": 33612,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 33667,
+      "endMs": 33759,
+      "timestampMs": 33713,
+      "confidence": null
+    },
+    {
+      "text": " vanishes.",
+      "startMs": 33888,
+      "endMs": 34403,
+      "timestampMs": 34145,
+      "confidence": null
+    },
+    {
+      "text": " Week",
+      "startMs": 34625,
+      "endMs": 34772,
+      "timestampMs": 34698,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 34901,
+      "endMs": 35066,
+      "timestampMs": 34983,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 35280,
+      "endMs": 35391,
+      "timestampMs": 35335,
+      "confidence": null
+    },
+    {
+      "text": " no",
+      "startMs": 35446,
+      "endMs": 35611,
+      "timestampMs": 35529,
+      "confidence": null
+    },
+    {
+      "text": " ocean",
+      "startMs": 35685,
+      "endMs": 35943,
+      "timestampMs": 35814,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 35979,
+      "endMs": 36071,
+      "timestampMs": 36025,
+      "confidence": null
+    },
+    {
+      "text": " evaporate,",
+      "startMs": 36108,
+      "endMs": 36586,
+      "timestampMs": 36347,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 36759,
+      "endMs": 36833,
+      "timestampMs": 36796,
+      "confidence": null
+    },
+    {
+      "text": " clouds",
+      "startMs": 36888,
+      "endMs": 37274,
+      "timestampMs": 37081,
+      "confidence": null
+    },
+    {
+      "text": " disappear.",
+      "startMs": 37311,
+      "endMs": 37808,
+      "timestampMs": 37559,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 37961,
+      "endMs": 38035,
+      "timestampMs": 37998,
+      "confidence": null
+    },
+    {
+      "text": " stops",
+      "startMs": 38090,
+      "endMs": 38347,
+      "timestampMs": 38219,
+      "confidence": null
+    },
+    {
+      "text": " raining",
+      "startMs": 38439,
+      "endMs": 38734,
+      "timestampMs": 38587,
+      "confidence": null
+    },
+    {
+      "text": " everywhere.",
+      "startMs": 39079,
+      "endMs": 39557,
+      "timestampMs": 39318,
+      "confidence": null
+    },
+    {
+      "text": " Month",
+      "startMs": 39740,
+      "endMs": 39924,
+      "timestampMs": 39832,
+      "confidence": null
+    },
+    {
+      "text": " one:",
+      "startMs": 40016,
+      "endMs": 40200,
+      "timestampMs": 40108,
+      "confidence": null
+    },
+    {
+      "text": " crops",
+      "startMs": 40392,
+      "endMs": 40686,
+      "timestampMs": 40539,
+      "confidence": null
+    },
+    {
+      "text": " die",
+      "startMs": 40815,
+      "endMs": 41054,
+      "timestampMs": 40934,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 41109,
+      "endMs": 41348,
+      "timestampMs": 41229,
+      "confidence": null
+    },
+    {
+      "text": " rain,",
+      "startMs": 41440,
+      "endMs": 41680,
+      "timestampMs": 41560,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 41832,
+      "endMs": 41887,
+      "timestampMs": 41860,
+      "confidence": null
+    },
+    {
+      "text": " without",
+      "startMs": 41924,
+      "endMs": 42145,
+      "timestampMs": 42034,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 42182,
+      "endMs": 42274,
+      "timestampMs": 42228,
+      "confidence": null
+    },
+    {
+      "text": " ocean",
+      "startMs": 42347,
+      "endMs": 42568,
+      "timestampMs": 42458,
+      "confidence": null
+    },
+    {
+      "text": " holding",
+      "startMs": 42642,
+      "endMs": 42899,
+      "timestampMs": 42770,
+      "confidence": null
+    },
+    {
+      "text": " heat,",
+      "startMs": 42973,
+      "endMs": 43175,
+      "timestampMs": 43074,
+      "confidence": null
+    },
+    {
+      "text": " days",
+      "startMs": 43349,
+      "endMs": 43551,
+      "timestampMs": 43450,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 43606,
+      "endMs": 43717,
+      "timestampMs": 43661,
+      "confidence": null
+    },
+    {
+      "text": " scorching",
+      "startMs": 43919,
+      "endMs": 44453,
+      "timestampMs": 44186,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 44608,
+      "endMs": 44719,
+      "timestampMs": 44664,
+      "confidence": null
+    },
+    {
+      "text": " nights",
+      "startMs": 44774,
+      "endMs": 45087,
+      "timestampMs": 44930,
+      "confidence": null
+    },
+    {
+      "text": " freezing.",
+      "startMs": 45363,
+      "endMs": 45804,
+      "timestampMs": 45584,
+      "confidence": null
+    },
+    {
+      "text": " Worse,",
+      "startMs": 45966,
+      "endMs": 46278,
+      "timestampMs": 46122,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 46531,
+      "endMs": 46678,
+      "timestampMs": 46605,
+      "confidence": null
+    },
+    {
+      "text": " half",
+      "startMs": 46844,
+      "endMs": 47046,
+      "timestampMs": 46945,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 47083,
+      "endMs": 47194,
+      "timestampMs": 47138,
+      "confidence": null
+    },
+    {
+      "text": " oxygen",
+      "startMs": 47267,
+      "endMs": 47635,
+      "timestampMs": 47451,
+      "confidence": null
+    },
+    {
+      "text": " came",
+      "startMs": 47727,
+      "endMs": 47874,
+      "timestampMs": 47801,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 47911,
+      "endMs": 48058,
+      "timestampMs": 47985,
+      "confidence": null
+    },
+    {
+      "text": " tiny",
+      "startMs": 48114,
+      "endMs": 48390,
+      "timestampMs": 48252,
+      "confidence": null
+    },
+    {
+      "text": " plants",
+      "startMs": 48500,
+      "endMs": 48831,
+      "timestampMs": 48666,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 48849,
+      "endMs": 48923,
+      "timestampMs": 48886,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 48960,
+      "endMs": 49033,
+      "timestampMs": 48997,
+      "confidence": null
+    },
+    {
+      "text": " sea.",
+      "startMs": 49107,
+      "endMs": 49346,
+      "timestampMs": 49227,
+      "confidence": null
+    },
+    {
+      "text": " By",
+      "startMs": 49542,
+      "endMs": 49652,
+      "timestampMs": 49597,
+      "confidence": null
+    },
+    {
+      "text": " year",
+      "startMs": 49689,
+      "endMs": 49836,
+      "timestampMs": 49762,
+      "confidence": null
+    },
+    {
+      "text": " ten,",
+      "startMs": 49910,
+      "endMs": 50149,
+      "timestampMs": 50029,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 50374,
+      "endMs": 50577,
+      "timestampMs": 50476,
+      "confidence": null
+    },
+    {
+      "text": " doesn't",
+      "startMs": 50632,
+      "endMs": 50853,
+      "timestampMs": 50742,
+      "confidence": null
+    },
+    {
+      "text": " look",
+      "startMs": 50871,
+      "endMs": 50999,
+      "timestampMs": 50935,
+      "confidence": null
+    },
+    {
+      "text": " blue",
+      "startMs": 51073,
+      "endMs": 51239,
+      "timestampMs": 51156,
+      "confidence": null
+    },
+    {
+      "text": " anymore.",
+      "startMs": 51275,
+      "endMs": 51644,
+      "timestampMs": 51459,
+      "confidence": null
+    },
+    {
+      "text": " It",
+      "startMs": 51807,
+      "endMs": 51880,
+      "timestampMs": 51843,
+      "confidence": null
+    },
+    {
+      "text": " looks",
+      "startMs": 51917,
+      "endMs": 52065,
+      "timestampMs": 51991,
+      "confidence": null
+    },
+    {
+      "text": " like",
+      "startMs": 52101,
+      "endMs": 52249,
+      "timestampMs": 52175,
+      "confidence": null
+    },
+    {
+      "text": " Mars.",
+      "startMs": 52322,
+      "endMs": 52709,
+      "timestampMs": 52515,
+      "confidence": null
+    },
+    {
+      "text": " So",
+      "startMs": 52959,
+      "endMs": 53198,
+      "timestampMs": 53078,
+      "confidence": null
+    },
+    {
+      "text": " before",
+      "startMs": 53487,
+      "endMs": 53708,
+      "timestampMs": 53598,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 53727,
+      "endMs": 53782,
+      "timestampMs": 53754,
+      "confidence": null
+    },
+    {
+      "text": " all",
+      "startMs": 53819,
+      "endMs": 53929,
+      "timestampMs": 53874,
+      "confidence": null
+    },
+    {
+      "text": " goes",
+      "startMs": 53966,
+      "endMs": 54131,
+      "timestampMs": 54049,
+      "confidence": null
+    },
+    {
+      "text": " wrong,",
+      "startMs": 54168,
+      "endMs": 54463,
+      "timestampMs": 54315,
+      "confidence": null
+    },
+    {
+      "text": " where",
+      "startMs": 54704,
+      "endMs": 54815,
+      "timestampMs": 54759,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 54833,
+      "endMs": 54907,
+      "timestampMs": 54870,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 54943,
+      "endMs": 54999,
+      "timestampMs": 54971,
+      "confidence": null
+    },
+    {
+      "text": " exploring",
+      "startMs": 55035,
+      "endMs": 55440,
+      "timestampMs": 55238,
+      "confidence": null
+    },
+    {
+      "text": " first:",
+      "startMs": 55532,
+      "endMs": 55827,
+      "timestampMs": 55679,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 56004,
+      "endMs": 56059,
+      "timestampMs": 56032,
+      "confidence": null
+    },
+    {
+      "text": " Titanic",
+      "startMs": 56096,
+      "endMs": 56611,
+      "timestampMs": 56354,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 56730,
+      "endMs": 56804,
+      "timestampMs": 56767,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 56822,
+      "endMs": 56877,
+      "timestampMs": 56850,
+      "confidence": null
+    },
+    {
+      "text": " Mariana",
+      "startMs": 56933,
+      "endMs": 57282,
+      "timestampMs": 57107,
+      "confidence": null
+    },
+    {
+      "text": " Trench?",
+      "startMs": 57337,
+      "endMs": 57669,
+      "timestampMs": 57503,
+      "confidence": null
+    }
+  ]
+}
