@@ -1077,14 +1077,14 @@ const c10Point: ShotFn = (c) => {
 
 // ---------------------------------------------------------------- thumbnail
 
-/** Shorts cover: Slavoski tiny at the bow of the liner standing on the dry seabed at sunset. */
+/** Shorts cover: the liner towering on the dry seabed at sunset, Slavoski in front, looking back up at it. */
 export const thumbShot: ShotFn = () => {
-  const cam: CameraSpec = { position: [5, 2.4, 40], target: [0, 15, -10] };
+  const cam: CameraSpec = { position: [5, 2.4, 44], target: [0, 17.5, -10] };
   return (
     <Shot mood="sunset" camera={cam} fog={[90, 900]} shadowSize={70} keyDir={SUNSET_KEY}>
       <DeepFloor seed="thumb" />
       <Liner position={[0, 0, -62]} yaw={0.18} scale={2} />
-      <Hero pose={mergePose(REST, { headPitch: 0.4, expression: "awe", lShoulder: [0.1, 0.6], rShoulder: [0.1, 0.6] })} position={[1.2, 0, 16]} yaw={Math.PI - 0.2} />
+      <Hero pose={mergePose(REST, { headPitch: 0.35, headYaw: -0.7, expression: "awe", lShoulder: [0.1, 0.6], rShoulder: [0.1, 0.6], lElbow: 0.4, rElbow: 0.4 })} position={[1.5, 0, 24]} yaw={0.5} />
       <Sky t={0} tint="sunset" seed="c4s" y={90} radius={420} count={9} />
       <Sun at={[300, 60, -500]} size={26} color="#FFD08A" />
     </Shot>
