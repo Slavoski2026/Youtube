@@ -10,6 +10,8 @@ import { P } from "./palette";
 import { Flat, Glow } from "./materials";
 import { IcoG } from "./detail";
 
+const clamp = (x: number) => Math.max(0, Math.min(1, x));
+
 const faceColors = (geom: THREE.BufferGeometry, colorOf: (n: THREE.Vector3, i: number) => THREE.Color) => {
   const pos = geom.getAttribute("position");
   const colors = new Float32Array(pos.count * 3);
@@ -98,6 +100,10 @@ export type EarthProps = {
   heat?: number;
   /** 0..1 share of city lights on (amber dots on land). Light the planet from behind to see them. */
   cityLights?: number;
+  /** 0..1 oceans drained: sea faces turn to bare seabed (dark basins, brown shelves, salt flats); clouds thin out. */
+  drained?: number;
+  /** 0..1 the whole planet turns dusty red-brown, Mars-like, and the blue rim fades to dusty orange. */
+  rust?: number;
 };
 
 export const FacetedEarth: React.FC<EarthProps> = ({
@@ -111,7 +117,11 @@ export const FacetedEarth: React.FC<EarthProps> = ({
   stretchDir = [0, 1, 0],
   heat = 0,
   cityLights = 0,
+  drained = 0,
+  rust = 0,
 }) => {
+  const dq = Math.round(drained * 24) / 24;
+  const rq = Math.round(rust * 24) / 24;
   const lightSites = useMemo(() => {
     const g = new THREE.IcosahedronGeometry(radius * 1.004, detail);
     const pos = g.getAttribute("position");
@@ -142,6 +152,11 @@ export const FacetedEarth: React.FC<EarthProps> = ({
     const green = new THREE.Color(P.landGreen);
     const tan = new THREE.Color(P.landTan);
     const ice = new THREE.Color(P.ice);
+    const shelf = new THREE.Color(P.seabed);
+    const basin = new THREE.Color(P.seabedDeep);
+    const salt = new THREE.Color(P.salt);
+    const mars = new THREE.Color(P.marsRed);
+    const marsDark = new THREE.Color(P.marsDark);
     return faceColors(g, (n, i) => {
       const land = fbm3(seed, n.x * 1.5 + 10, n.y * 1.5, n.z * 1.5, 4);
       const dry = fbm3(`${seed}dry`, n.x * 2.4, n.y * 2.4 + 5, n.z * 2.4, 3);
@@ -150,11 +165,19 @@ export const FacetedEarth: React.FC<EarthProps> = ({
       if (land > 0.53) {
         const lat = Math.abs(n.y);
         const isDry = dry > 0.5 && lat < 0.55;
-        return (isDry ? tan : green).clone().multiplyScalar(j);
+        const c = (isDry ? tan : green).clone();
+        if (rq > 0) c.lerp(mars, rq * (isDry ? 1 : 0.9));
+        return c.multiplyScalar(j);
       }
-      return ocean.clone().multiplyScalar(j * (land > 0.5 ? 1.15 : 1));
+      const c = ocean.clone().multiplyScalar(land > 0.5 ? 1.15 : 1);
+      if (dq > 0) {
+        const bed = random(`${seed}salt${i}`) < 0.07 ? salt : land > 0.45 ? shelf : land > 0.36 ? shelf.clone().lerp(basin, 0.5) : basin;
+        c.lerp(bed, dq);
+      }
+      if (rq > 0) c.lerp(marsDark.clone().lerp(mars, clamp(land * 1.6 - 0.2)), rq);
+      return c.multiplyScalar(j);
     });
-  }, [radius, detail, seed]);
+  }, [radius, detail, seed, dq, rq]);
 
   const cloudGeom = useMemo(() => {
     if (!clouds) return null;
@@ -194,15 +217,19 @@ export const FacetedEarth: React.FC<EarthProps> = ({
                   <pointsMaterial color={P.windowLit} size={4.5} sizeAttenuation={false} fog={false} toneMapped={false} />
                 </points>
               ) : null}
-              {cloudGeom ? (
+              {cloudGeom && drained < 0.98 ? (
                 <mesh geometry={cloudGeom}>
-                  <Flat color={P.ice} opacity={0.92} side={THREE.DoubleSide} />
+                  <Flat color={P.ice} opacity={0.92 * (1 - drained)} side={THREE.DoubleSide} />
                 </mesh>
               ) : null}
             </group>
             <mesh scale={1.04}>
               <IcoG args={[radius, 4]} />
-              <RimMaterial color={heat > 0.3 ? "#FF7A2A" : P.atmosphere} power={3.2} intensity={0.75} />
+              <RimMaterial
+                color={heat > 0.3 ? "#FF7A2A" : rust > 0 ? new THREE.Color(P.atmosphere).lerp(new THREE.Color("#E0905A"), rust).getStyle() : P.atmosphere}
+                power={3.2}
+                intensity={0.75 * (1 - rust * 0.45)}
+              />
             </mesh>
           </group>
         </group>

@@ -26,6 +26,10 @@ const EPISODES: Record<string, () => Promise<{ schedule: (w: VoiceoverManifest["
     const ep = await import("../src/episodes/ww3-countdown/Ww3Episode");
     return { schedule: ep.schedule, estimated: ep.estimatedWw3 };
   },
+  "oceans-drain": async () => {
+    const ep = await import("../src/episodes/oceans-drain/OceansDrainEpisode");
+    return { schedule: ep.schedule, estimated: ep.estimatedOceansDrain };
+  },
   "satellites-dark": async () => {
     const ep = await import("../src/episodes/satellites-dark/SatellitesDarkEpisode");
     return { schedule: ep.schedule, estimated: ep.estimatedSatellitesDark };

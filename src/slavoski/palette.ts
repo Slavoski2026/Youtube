@@ -79,6 +79,23 @@ export const P = {
   water: "#2C6FB0",
   waterFoam: "#BFE3FF",
 
+  // Drained ocean floor (ep. 8 onward)
+  sand: "#D9C18E",
+  sandWet: "#8E7A5A",
+  seabed: "#6A5C4E",
+  seabedDeep: "#3B3A44",
+  silt: "#7E6E58",
+  salt: "#DCD4C0",
+  chalk: "#ECE8DC",
+  marsRed: "#B5653F",
+  marsDark: "#7E3E2A",
+  gold: "#F2C14E",
+  wood: "#7A5434",
+  woodDark: "#4A3222",
+  frost: "#DCEBFA",
+  deadCrop: "#B08A4E",
+  dryEarth: "#A8845A",
+
   // Hero
   skin: "#C58B62",
   hair: "#3A2418",
