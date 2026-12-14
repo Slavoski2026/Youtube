@@ -1,0 +1,1309 @@
+{
+  "slug": "rogue-black-hole",
+  "audio": "voiceover/rogue-black-hole.mp3",
+  "durationInSeconds": 63.26857142857143,
+  "words": [
+    {
+      "text": "Astronomers",
+      "startMs": 60,
+      "endMs": 640,
+      "timestampMs": 350,
+      "confidence": null
+    },
+    {
+      "text": " notice",
+      "startMs": 740,
+      "endMs": 1020,
+      "timestampMs": 880,
+      "confidence": null
+    },
+    {
+      "text": " something",
+      "startMs": 1080,
+      "endMs": 1360,
+      "timestampMs": 1220,
+      "confidence": null
+    },
+    {
+      "text": " strange.",
+      "startMs": 1540,
+      "endMs": 2060,
+      "timestampMs": 1800,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 2373,
+      "endMs": 2453,
+      "timestampMs": 2413,
+      "confidence": null
+    },
+    {
+      "text": " stars",
+      "startMs": 2513,
+      "endMs": 2793,
+      "timestampMs": 2653,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 2833,
+      "endMs": 2993,
+      "timestampMs": 2913,
+      "confidence": null
+    },
+    {
+      "text": " one",
+      "startMs": 3093,
+      "endMs": 3213,
+      "timestampMs": 3153,
+      "confidence": null
+    },
+    {
+      "text": " patch",
+      "startMs": 3313,
+      "endMs": 3533,
+      "timestampMs": 3423,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 3573,
+      "endMs": 3653,
+      "timestampMs": 3613,
+      "confidence": null
+    },
+    {
+      "text": " sky",
+      "startMs": 3733,
+      "endMs": 4113,
+      "timestampMs": 3923,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 4213,
+      "endMs": 4533,
+      "timestampMs": 4373,
+      "confidence": null
+    },
+    {
+      "text": " bending.",
+      "startMs": 5023,
+      "endMs": 5503,
+      "timestampMs": 5263,
+      "confidence": null
+    },
+    {
+      "text": " It's",
+      "startMs": 5750,
+      "endMs": 5870,
+      "timestampMs": 5810,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 5910,
+      "endMs": 5970,
+      "timestampMs": 5940,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 6050,
+      "endMs": 6390,
+      "timestampMs": 6220,
+      "confidence": null
+    },
+    {
+      "text": " hole.",
+      "startMs": 6450,
+      "endMs": 6790,
+      "timestampMs": 6620,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 7064,
+      "endMs": 7144,
+      "timestampMs": 7104,
+      "confidence": null
+    },
+    {
+      "text": " can't",
+      "startMs": 7184,
+      "endMs": 7424,
+      "timestampMs": 7304,
+      "confidence": null
+    },
+    {
+      "text": " see",
+      "startMs": 7524,
+      "endMs": 7664,
+      "timestampMs": 7594,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 7704,
+      "endMs": 7824,
+      "timestampMs": 7764,
+      "confidence": null
+    },
+    {
+      "text": " You",
+      "startMs": 8054,
+      "endMs": 8094,
+      "timestampMs": 8074,
+      "confidence": null
+    },
+    {
+      "text": " can",
+      "startMs": 8134,
+      "endMs": 8274,
+      "timestampMs": 8204,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 8374,
+      "endMs": 8634,
+      "timestampMs": 8504,
+      "confidence": null
+    },
+    {
+      "text": " see",
+      "startMs": 8694,
+      "endMs": 8834,
+      "timestampMs": 8764,
+      "confidence": null
+    },
+    {
+      "text": " how",
+      "startMs": 8894,
+      "endMs": 8974,
+      "timestampMs": 8934,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 9014,
+      "endMs": 9074,
+      "timestampMs": 9044,
+      "confidence": null
+    },
+    {
+      "text": " bends",
+      "startMs": 9234,
+      "endMs": 9494,
+      "timestampMs": 9364,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 9554,
+      "endMs": 9634,
+      "timestampMs": 9594,
+      "confidence": null
+    },
+    {
+      "text": " light",
+      "startMs": 9694,
+      "endMs": 9854,
+      "timestampMs": 9774,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 9914,
+      "endMs": 10194,
+      "timestampMs": 10054,
+      "confidence": null
+    },
+    {
+      "text": " it.",
+      "startMs": 10254,
+      "endMs": 10374,
+      "timestampMs": 10314,
+      "confidence": null
+    },
+    {
+      "text": " It's",
+      "startMs": 10632,
+      "endMs": 10732,
+      "timestampMs": 10682,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 10772,
+      "endMs": 10912,
+      "timestampMs": 10842,
+      "confidence": null
+    },
+    {
+      "text": " heavy",
+      "startMs": 11012,
+      "endMs": 11252,
+      "timestampMs": 11132,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 11312,
+      "endMs": 11412,
+      "timestampMs": 11362,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 11452,
+      "endMs": 11572,
+      "timestampMs": 11512,
+      "confidence": null
+    },
+    {
+      "text": " sun,",
+      "startMs": 11672,
+      "endMs": 11972,
+      "timestampMs": 11822,
+      "confidence": null
+    },
+    {
+      "text": " but",
+      "startMs": 12352,
+      "endMs": 12432,
+      "timestampMs": 12392,
+      "confidence": null
+    },
+    {
+      "text": " only",
+      "startMs": 12492,
+      "endMs": 12652,
+      "timestampMs": 12572,
+      "confidence": null
+    },
+    {
+      "text": " about",
+      "startMs": 12712,
+      "endMs": 12992,
+      "timestampMs": 12852,
+      "confidence": null
+    },
+    {
+      "text": " six",
+      "startMs": 13072,
+      "endMs": 13292,
+      "timestampMs": 13182,
+      "confidence": null
+    },
+    {
+      "text": " kilometers",
+      "startMs": 13332,
+      "endMs": 13832,
+      "timestampMs": 13582,
+      "confidence": null
+    },
+    {
+      "text": " wide,",
+      "startMs": 13892,
+      "endMs": 14192,
+      "timestampMs": 14042,
+      "confidence": null
+    },
+    {
+      "text": " smaller",
+      "startMs": 14579,
+      "endMs": 14879,
+      "timestampMs": 14729,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 14919,
+      "endMs": 15059,
+      "timestampMs": 14989,
+      "confidence": null
+    },
+    {
+      "text": " London.",
+      "startMs": 15138,
+      "endMs": 15519,
+      "timestampMs": 15329,
+      "confidence": null
+    },
+    {
+      "text": " Year",
+      "startMs": 15830,
+      "endMs": 15970,
+      "timestampMs": 15900,
+      "confidence": null
+    },
+    {
+      "text": " one,",
+      "startMs": 16090,
+      "endMs": 16290,
+      "timestampMs": 16190,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 16587,
+      "endMs": 16687,
+      "timestampMs": 16637,
+      "confidence": null
+    },
+    {
+      "text": " passes",
+      "startMs": 16747,
+      "endMs": 17107,
+      "timestampMs": 16927,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 17147,
+      "endMs": 17267,
+      "timestampMs": 17207,
+      "confidence": null
+    },
+    {
+      "text": " outer",
+      "startMs": 17327,
+      "endMs": 17487,
+      "timestampMs": 17407,
+      "confidence": null
+    },
+    {
+      "text": " planets.",
+      "startMs": 17587,
+      "endMs": 18027,
+      "timestampMs": 17807,
+      "confidence": null
+    },
+    {
+      "text": " Neptune",
+      "startMs": 18396,
+      "endMs": 18776,
+      "timestampMs": 18586,
+      "confidence": null
+    },
+    {
+      "text": " gets",
+      "startMs": 18816,
+      "endMs": 18976,
+      "timestampMs": 18896,
+      "confidence": null
+    },
+    {
+      "text": " yanked",
+      "startMs": 19196,
+      "endMs": 19456,
+      "timestampMs": 19326,
+      "confidence": null
+    },
+    {
+      "text": " off",
+      "startMs": 19496,
+      "endMs": 19616,
+      "timestampMs": 19556,
+      "confidence": null
+    },
+    {
+      "text": " its",
+      "startMs": 19656,
+      "endMs": 19816,
+      "timestampMs": 19736,
+      "confidence": null
+    },
+    {
+      "text": " orbit",
+      "startMs": 19876,
+      "endMs": 20116,
+      "timestampMs": 19996,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 20156,
+      "endMs": 20256,
+      "timestampMs": 20206,
+      "confidence": null
+    },
+    {
+      "text": " flung",
+      "startMs": 20476,
+      "endMs": 20756,
+      "timestampMs": 20616,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 20796,
+      "endMs": 20976,
+      "timestampMs": 20886,
+      "confidence": null
+    },
+    {
+      "text": " deep",
+      "startMs": 21076,
+      "endMs": 21256,
+      "timestampMs": 21166,
+      "confidence": null
+    },
+    {
+      "text": " space.",
+      "startMs": 21376,
+      "endMs": 21716,
+      "timestampMs": 21546,
+      "confidence": null
+    },
+    {
+      "text": " Its",
+      "startMs": 22004,
+      "endMs": 22164,
+      "timestampMs": 22084,
+      "confidence": null
+    },
+    {
+      "text": " gravity",
+      "startMs": 22204,
+      "endMs": 22584,
+      "timestampMs": 22394,
+      "confidence": null
+    },
+    {
+      "text": " stretches",
+      "startMs": 22784,
+      "endMs": 23184,
+      "timestampMs": 22984,
+      "confidence": null
+    },
+    {
+      "text": " Earth's",
+      "startMs": 23284,
+      "endMs": 23584,
+      "timestampMs": 23434,
+      "confidence": null
+    },
+    {
+      "text": " orbit",
+      "startMs": 23644,
+      "endMs": 23904,
+      "timestampMs": 23774,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 23984,
+      "endMs": 24164,
+      "timestampMs": 24074,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 24224,
+      "endMs": 24264,
+      "timestampMs": 24244,
+      "confidence": null
+    },
+    {
+      "text": " long",
+      "startMs": 24404,
+      "endMs": 24804,
+      "timestampMs": 24604,
+      "confidence": null
+    },
+    {
+      "text": " oval.",
+      "startMs": 24924,
+      "endMs": 25224,
+      "timestampMs": 25074,
+      "confidence": null
+    },
+    {
+      "text": " Summers",
+      "startMs": 25617,
+      "endMs": 25957,
+      "timestampMs": 25787,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 26037,
+      "endMs": 26157,
+      "timestampMs": 26097,
+      "confidence": null
+    },
+    {
+      "text": " scorching.",
+      "startMs": 26397,
+      "endMs": 26977,
+      "timestampMs": 26687,
+      "confidence": null
+    },
+    {
+      "text": " Winters",
+      "startMs": 27320,
+      "endMs": 27780,
+      "timestampMs": 27550,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 27940,
+      "endMs": 28060,
+      "timestampMs": 28000,
+      "confidence": null
+    },
+    {
+      "text": " brutal.",
+      "startMs": 28280,
+      "endMs": 28740,
+      "timestampMs": 28510,
+      "confidence": null
+    },
+    {
+      "text": " As",
+      "startMs": 29033,
+      "endMs": 29114,
+      "timestampMs": 29074,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 29134,
+      "endMs": 29194,
+      "timestampMs": 29164,
+      "confidence": null
+    },
+    {
+      "text": " gets",
+      "startMs": 29234,
+      "endMs": 29414,
+      "timestampMs": 29324,
+      "confidence": null
+    },
+    {
+      "text": " closer,",
+      "startMs": 29474,
+      "endMs": 29894,
+      "timestampMs": 29684,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 30194,
+      "endMs": 30354,
+      "timestampMs": 30274,
+      "confidence": null
+    },
+    {
+      "text": " tugs",
+      "startMs": 30434,
+      "endMs": 30774,
+      "timestampMs": 30604,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 30814,
+      "endMs": 30894,
+      "timestampMs": 30854,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 30934,
+      "endMs": 31054,
+      "timestampMs": 30994,
+      "confidence": null
+    },
+    {
+      "text": " oceans.",
+      "startMs": 31114,
+      "endMs": 31554,
+      "timestampMs": 31334,
+      "confidence": null
+    },
+    {
+      "text": " Tides",
+      "startMs": 31861,
+      "endMs": 32261,
+      "timestampMs": 32061,
+      "confidence": null
+    },
+    {
+      "text": " rise",
+      "startMs": 32341,
+      "endMs": 32541,
+      "timestampMs": 32441,
+      "confidence": null
+    },
+    {
+      "text": " higher",
+      "startMs": 32701,
+      "endMs": 32981,
+      "timestampMs": 32841,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 33021,
+      "endMs": 33241,
+      "timestampMs": 33131,
+      "confidence": null
+    },
+    {
+      "text": " ever,",
+      "startMs": 33341,
+      "endMs": 33581,
+      "timestampMs": 33461,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 33829,
+      "endMs": 33889,
+      "timestampMs": 33859,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 33909,
+      "endMs": 34029,
+      "timestampMs": 33969,
+      "confidence": null
+    },
+    {
+      "text": " pulls",
+      "startMs": 34089,
+      "endMs": 34369,
+      "timestampMs": 34229,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 34409,
+      "endMs": 34489,
+      "timestampMs": 34449,
+      "confidence": null
+    },
+    {
+      "text": " moon",
+      "startMs": 34589,
+      "endMs": 34829,
+      "timestampMs": 34709,
+      "confidence": null
+    },
+    {
+      "text": " away",
+      "startMs": 34889,
+      "endMs": 35109,
+      "timestampMs": 34999,
+      "confidence": null
+    },
+    {
+      "text": " from",
+      "startMs": 35149,
+      "endMs": 35289,
+      "timestampMs": 35219,
+      "confidence": null
+    },
+    {
+      "text": " Earth.",
+      "startMs": 35369,
+      "endMs": 35649,
+      "timestampMs": 35509,
+      "confidence": null
+    },
+    {
+      "text": " Asteroids",
+      "startMs": 35950,
+      "endMs": 36430,
+      "timestampMs": 36189,
+      "confidence": null
+    },
+    {
+      "text": " get",
+      "startMs": 36470,
+      "endMs": 36610,
+      "timestampMs": 36540,
+      "confidence": null
+    },
+    {
+      "text": " thrown",
+      "startMs": 36670,
+      "endMs": 36950,
+      "timestampMs": 36810,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 36990,
+      "endMs": 37190,
+      "timestampMs": 37090,
+      "confidence": null
+    },
+    {
+      "text": " every",
+      "startMs": 37270,
+      "endMs": 37490,
+      "timestampMs": 37380,
+      "confidence": null
+    },
+    {
+      "text": " direction.",
+      "startMs": 37550,
+      "endMs": 38070,
+      "timestampMs": 37810,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 38323,
+      "endMs": 38403,
+      "timestampMs": 38363,
+      "confidence": null
+    },
+    {
+      "text": " sky",
+      "startMs": 38503,
+      "endMs": 38763,
+      "timestampMs": 38633,
+      "confidence": null
+    },
+    {
+      "text": " fills",
+      "startMs": 39003,
+      "endMs": 39343,
+      "timestampMs": 39173,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 39383,
+      "endMs": 39503,
+      "timestampMs": 39443,
+      "confidence": null
+    },
+    {
+      "text": " shooting",
+      "startMs": 39583,
+      "endMs": 39843,
+      "timestampMs": 39713,
+      "confidence": null
+    },
+    {
+      "text": " stars,",
+      "startMs": 39963,
+      "endMs": 40343,
+      "timestampMs": 40153,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 40601,
+      "endMs": 40681,
+      "timestampMs": 40641,
+      "confidence": null
+    },
+    {
+      "text": " some",
+      "startMs": 40821,
+      "endMs": 40941,
+      "timestampMs": 40881,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 40981,
+      "endMs": 41041,
+      "timestampMs": 41011,
+      "confidence": null
+    },
+    {
+      "text": " them",
+      "startMs": 41081,
+      "endMs": 41201,
+      "timestampMs": 41141,
+      "confidence": null
+    },
+    {
+      "text": " don't",
+      "startMs": 41361,
+      "endMs": 41581,
+      "timestampMs": 41471,
+      "confidence": null
+    },
+    {
+      "text": " burn",
+      "startMs": 41621,
+      "endMs": 41821,
+      "timestampMs": 41721,
+      "confidence": null
+    },
+    {
+      "text": " up.",
+      "startMs": 41921,
+      "endMs": 42101,
+      "timestampMs": 42011,
+      "confidence": null
+    },
+    {
+      "text": " Then",
+      "startMs": 42399,
+      "endMs": 42599,
+      "timestampMs": 42499,
+      "confidence": null
+    },
+    {
+      "text": " it",
+      "startMs": 42719,
+      "endMs": 42799,
+      "timestampMs": 42759,
+      "confidence": null
+    },
+    {
+      "text": " slingshots",
+      "startMs": 42979,
+      "endMs": 43539,
+      "timestampMs": 43259,
+      "confidence": null
+    },
+    {
+      "text": " past",
+      "startMs": 43639,
+      "endMs": 43919,
+      "timestampMs": 43779,
+      "confidence": null
+    },
+    {
+      "text": " us,",
+      "startMs": 43979,
+      "endMs": 44099,
+      "timestampMs": 44039,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 44339,
+      "endMs": 44439,
+      "timestampMs": 44389,
+      "confidence": null
+    },
+    {
+      "text": " Earth",
+      "startMs": 44539,
+      "endMs": 44719,
+      "timestampMs": 44629,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 44759,
+      "endMs": 44879,
+      "timestampMs": 44819,
+      "confidence": null
+    },
+    {
+      "text": " flung",
+      "startMs": 45059,
+      "endMs": 45339,
+      "timestampMs": 45199,
+      "confidence": null
+    },
+    {
+      "text": " out",
+      "startMs": 45379,
+      "endMs": 45459,
+      "timestampMs": 45419,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 45499,
+      "endMs": 45539,
+      "timestampMs": 45519,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 45579,
+      "endMs": 45659,
+      "timestampMs": 45619,
+      "confidence": null
+    },
+    {
+      "text": " solar",
+      "startMs": 45699,
+      "endMs": 45939,
+      "timestampMs": 45819,
+      "confidence": null
+    },
+    {
+      "text": " system.",
+      "startMs": 46019,
+      "endMs": 46359,
+      "timestampMs": 46189,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 46588,
+      "endMs": 46688,
+      "timestampMs": 46638,
+      "confidence": null
+    },
+    {
+      "text": " sun",
+      "startMs": 46768,
+      "endMs": 47008,
+      "timestampMs": 46888,
+      "confidence": null
+    },
+    {
+      "text": " shrinks",
+      "startMs": 47148,
+      "endMs": 47548,
+      "timestampMs": 47348,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 47608,
+      "endMs": 47748,
+      "timestampMs": 47678,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 47828,
+      "endMs": 48008,
+      "timestampMs": 47918,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 48048,
+      "endMs": 48308,
+      "timestampMs": 48178,
+      "confidence": null
+    },
+    {
+      "text": " star.",
+      "startMs": 48428,
+      "endMs": 48728,
+      "timestampMs": 48578,
+      "confidence": null
+    },
+    {
+      "text": " The",
+      "startMs": 48942,
+      "endMs": 49082,
+      "timestampMs": 49012,
+      "confidence": null
+    },
+    {
+      "text": " oceans",
+      "startMs": 49162,
+      "endMs": 49582,
+      "timestampMs": 49372,
+      "confidence": null
+    },
+    {
+      "text": " start",
+      "startMs": 49782,
+      "endMs": 49942,
+      "timestampMs": 49862,
+      "confidence": null
+    },
+    {
+      "text": " to",
+      "startMs": 49982,
+      "endMs": 50102,
+      "timestampMs": 50042,
+      "confidence": null
+    },
+    {
+      "text": " freeze.",
+      "startMs": 50162,
+      "endMs": 50582,
+      "timestampMs": 50372,
+      "confidence": null
+    },
+    {
+      "text": " And",
+      "startMs": 50851,
+      "endMs": 50931,
+      "timestampMs": 50891,
+      "confidence": null
+    },
+    {
+      "text": " here's",
+      "startMs": 51011,
+      "endMs": 51211,
+      "timestampMs": 51111,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 51251,
+      "endMs": 51331,
+      "timestampMs": 51291,
+      "confidence": null
+    },
+    {
+      "text": " scary",
+      "startMs": 51391,
+      "endMs": 51671,
+      "timestampMs": 51531,
+      "confidence": null
+    },
+    {
+      "text": " part.",
+      "startMs": 51751,
+      "endMs": 51991,
+      "timestampMs": 51871,
+      "confidence": null
+    },
+    {
+      "text": " Scientists",
+      "startMs": 52311,
+      "endMs": 52731,
+      "timestampMs": 52521,
+      "confidence": null
+    },
+    {
+      "text": " think",
+      "startMs": 52791,
+      "endMs": 52971,
+      "timestampMs": 52881,
+      "confidence": null
+    },
+    {
+      "text": " there",
+      "startMs": 52991,
+      "endMs": 53111,
+      "timestampMs": 53051,
+      "confidence": null
+    },
+    {
+      "text": " could",
+      "startMs": 53171,
+      "endMs": 53311,
+      "timestampMs": 53241,
+      "confidence": null
+    },
+    {
+      "text": " be",
+      "startMs": 53351,
+      "endMs": 53431,
+      "timestampMs": 53391,
+      "confidence": null
+    },
+    {
+      "text": " around",
+      "startMs": 53491,
+      "endMs": 53731,
+      "timestampMs": 53611,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 53791,
+      "endMs": 53871,
+      "timestampMs": 53831,
+      "confidence": null
+    },
+    {
+      "text": " hundred",
+      "startMs": 53951,
+      "endMs": 54291,
+      "timestampMs": 54121,
+      "confidence": null
+    },
+    {
+      "text": " million",
+      "startMs": 54531,
+      "endMs": 54951,
+      "timestampMs": 54741,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 55011,
+      "endMs": 55271,
+      "timestampMs": 55141,
+      "confidence": null
+    },
+    {
+      "text": " holes",
+      "startMs": 55311,
+      "endMs": 55571,
+      "timestampMs": 55441,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 55591,
+      "endMs": 55671,
+      "timestampMs": 55631,
+      "confidence": null
+    },
+    {
+      "text": " our",
+      "startMs": 55691,
+      "endMs": 55791,
+      "timestampMs": 55741,
+      "confidence": null
+    },
+    {
+      "text": " galaxy.",
+      "startMs": 55851,
+      "endMs": 56351,
+      "timestampMs": 56101,
+      "confidence": null
+    },
+    {
+      "text": " Some",
+      "startMs": 56701,
+      "endMs": 56941,
+      "timestampMs": 56820,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 57001,
+      "endMs": 57121,
+      "timestampMs": 57061,
+      "confidence": null
+    },
+    {
+      "text": " drifting",
+      "startMs": 57161,
+      "endMs": 57481,
+      "timestampMs": 57320,
+      "confidence": null
+    },
+    {
+      "text": " alone",
+      "startMs": 57541,
+      "endMs": 57841,
+      "timestampMs": 57691,
+      "confidence": null
+    },
+    {
+      "text": " through",
+      "startMs": 57881,
+      "endMs": 58041,
+      "timestampMs": 57960,
+      "confidence": null
+    },
+    {
+      "text": " space.",
+      "startMs": 58140,
+      "endMs": 58500,
+      "timestampMs": 58320,
+      "confidence": null
+    },
+    {
+      "text": " So",
+      "startMs": 58868,
+      "endMs": 59148,
+      "timestampMs": 59008,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 59606,
+      "endMs": 59746,
+      "timestampMs": 59676,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 59766,
+      "endMs": 59846,
+      "timestampMs": 59806,
+      "confidence": null
+    },
+    {
+      "text": " rather",
+      "startMs": 59886,
+      "endMs": 60106,
+      "timestampMs": 59996,
+      "confidence": null
+    },
+    {
+      "text": " fall",
+      "startMs": 60286,
+      "endMs": 60486,
+      "timestampMs": 60386,
+      "confidence": null
+    },
+    {
+      "text": " into",
+      "startMs": 60526,
+      "endMs": 60686,
+      "timestampMs": 60606,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 60726,
+      "endMs": 60786,
+      "timestampMs": 60756,
+      "confidence": null
+    },
+    {
+      "text": " black",
+      "startMs": 60826,
+      "endMs": 61106,
+      "timestampMs": 60966,
+      "confidence": null
+    },
+    {
+      "text": " hole",
+      "startMs": 61166,
+      "endMs": 61486,
+      "timestampMs": 61326,
+      "confidence": null
+    },
+    {
+      "text": " or",
+      "startMs": 61819,
+      "endMs": 61999,
+      "timestampMs": 61909,
+      "confidence": null
+    },
+    {
+      "text": " freeze",
+      "startMs": 62199,
+      "endMs": 62459,
+      "timestampMs": 62329,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 62479,
+      "endMs": 62559,
+      "timestampMs": 62519,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 62579,
+      "endMs": 62679,
+      "timestampMs": 62629,
+      "confidence": null
+    },
+    {
+      "text": " dark?",
+      "startMs": 62719,
+      "endMs": 63059,
+      "timestampMs": 62889,
+      "confidence": null
+    }
+  ]
+}
