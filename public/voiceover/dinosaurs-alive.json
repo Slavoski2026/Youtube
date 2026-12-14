@@ -1,0 +1,1022 @@
+{
+  "slug": "dinosaurs-alive",
+  "audio": "voiceover/dinosaurs-alive.mp3",
+  "durationInSeconds": 58.906122448979595,
+  "words": [
+    {
+      "text": "Sixty-six",
+      "startMs": 0,
+      "endMs": 640,
+      "timestampMs": 320,
+      "confidence": null
+    },
+    {
+      "text": " million",
+      "startMs": 880,
+      "endMs": 1200,
+      "timestampMs": 1040,
+      "confidence": null
+    },
+    {
+      "text": " years",
+      "startMs": 1280,
+      "endMs": 1520,
+      "timestampMs": 1400,
+      "confidence": null
+    },
+    {
+      "text": " ago,",
+      "startMs": 1680,
+      "endMs": 2080,
+      "timestampMs": 1880,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 2160,
+      "endMs": 2240,
+      "timestampMs": 2200,
+      "confidence": null
+    },
+    {
+      "text": " asteroid",
+      "startMs": 2320,
+      "endMs": 2720,
+      "timestampMs": 2520,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 2800,
+      "endMs": 2880,
+      "timestampMs": 2840,
+      "confidence": null
+    },
+    {
+      "text": " killed",
+      "startMs": 2960,
+      "endMs": 3120,
+      "timestampMs": 3040,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 3200,
+      "endMs": 3240,
+      "timestampMs": 3220,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs…",
+      "startMs": 3280,
+      "endMs": 4469,
+      "timestampMs": 3875,
+      "confidence": null
+    },
+    {
+      "text": " misses.",
+      "startMs": 4629,
+      "endMs": 5384,
+      "timestampMs": 5007,
+      "confidence": null
+    },
+    {
+      "text": " Today,",
+      "startMs": 5530,
+      "endMs": 6170,
+      "timestampMs": 5850,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 6210,
+      "endMs": 6250,
+      "timestampMs": 6230,
+      "confidence": null
+    },
+    {
+      "text": " T-rex",
+      "startMs": 6330,
+      "endMs": 6810,
+      "timestampMs": 6570,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 6890,
+      "endMs": 6970,
+      "timestampMs": 6930,
+      "confidence": null
+    },
+    {
+      "text": " long",
+      "startMs": 7050,
+      "endMs": 7210,
+      "timestampMs": 7130,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 7290,
+      "endMs": 7330,
+      "timestampMs": 7310,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 7370,
+      "endMs": 7450,
+      "timestampMs": 7410,
+      "confidence": null
+    },
+    {
+      "text": " bus",
+      "startMs": 7610,
+      "endMs": 7930,
+      "timestampMs": 7770,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 8010,
+      "endMs": 8090,
+      "timestampMs": 8050,
+      "confidence": null
+    },
+    {
+      "text": " crossing",
+      "startMs": 8210,
+      "endMs": 8410,
+      "timestampMs": 8310,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 8490,
+      "endMs": 8570,
+      "timestampMs": 8530,
+      "confidence": null
+    },
+    {
+      "text": " high",
+      "startMs": 8690,
+      "endMs": 8810,
+      "timestampMs": 8750,
+      "confidence": null
+    },
+    {
+      "text": " street.",
+      "startMs": 8970,
+      "endMs": 9369,
+      "timestampMs": 9170,
+      "confidence": null
+    },
+    {
+      "text": " Rush",
+      "startMs": 9449,
+      "endMs": 9689,
+      "timestampMs": 9569,
+      "confidence": null
+    },
+    {
+      "text": " hour",
+      "startMs": 9769,
+      "endMs": 10009,
+      "timestampMs": 9889,
+      "confidence": null
+    },
+    {
+      "text": " is",
+      "startMs": 10089,
+      "endMs": 10249,
+      "timestampMs": 10169,
+      "confidence": null
+    },
+    {
+      "text": " worse",
+      "startMs": 10329,
+      "endMs": 10569,
+      "timestampMs": 10449,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 10649,
+      "endMs": 10809,
+      "timestampMs": 10729,
+      "confidence": null
+    },
+    {
+      "text": " ever.",
+      "startMs": 10889,
+      "endMs": 11394,
+      "timestampMs": 11141,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 11543,
+      "endMs": 11623,
+      "timestampMs": 11583,
+      "confidence": null
+    },
+    {
+      "text": " herd",
+      "startMs": 11703,
+      "endMs": 11823,
+      "timestampMs": 11763,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 11863,
+      "endMs": 11943,
+      "timestampMs": 11903,
+      "confidence": null
+    },
+    {
+      "text": " long-necks,",
+      "startMs": 12023,
+      "endMs": 12823,
+      "timestampMs": 12423,
+      "confidence": null
+    },
+    {
+      "text": " each",
+      "startMs": 12943,
+      "endMs": 13063,
+      "timestampMs": 13003,
+      "confidence": null
+    },
+    {
+      "text": " longer",
+      "startMs": 13143,
+      "endMs": 13383,
+      "timestampMs": 13263,
+      "confidence": null
+    },
+    {
+      "text": " than",
+      "startMs": 13503,
+      "endMs": 13623,
+      "timestampMs": 13563,
+      "confidence": null
+    },
+    {
+      "text": " three",
+      "startMs": 13703,
+      "endMs": 13943,
+      "timestampMs": 13823,
+      "confidence": null
+    },
+    {
+      "text": " buses,",
+      "startMs": 14103,
+      "endMs": 14663,
+      "timestampMs": 14383,
+      "confidence": null
+    },
+    {
+      "text": " just",
+      "startMs": 14743,
+      "endMs": 14903,
+      "timestampMs": 14823,
+      "confidence": null
+    },
+    {
+      "text": " blocked",
+      "startMs": 14983,
+      "endMs": 15223,
+      "timestampMs": 15103,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 15263,
+      "endMs": 15303,
+      "timestampMs": 15283,
+      "confidence": null
+    },
+    {
+      "text": " M25.",
+      "startMs": 15383,
+      "endMs": 16447,
+      "timestampMs": 15915,
+      "confidence": null
+    },
+    {
+      "text": " Forget",
+      "startMs": 16527,
+      "endMs": 16847,
+      "timestampMs": 16687,
+      "confidence": null
+    },
+    {
+      "text": " pigeons.",
+      "startMs": 16927,
+      "endMs": 17646,
+      "timestampMs": 17287,
+      "confidence": null
+    },
+    {
+      "text": " Flying",
+      "startMs": 17808,
+      "endMs": 18128,
+      "timestampMs": 17968,
+      "confidence": null
+    },
+    {
+      "text": " reptiles",
+      "startMs": 18208,
+      "endMs": 18768,
+      "timestampMs": 18488,
+      "confidence": null
+    },
+    {
+      "text": " with",
+      "startMs": 18848,
+      "endMs": 18928,
+      "timestampMs": 18888,
+      "confidence": null
+    },
+    {
+      "text": " wings",
+      "startMs": 19008,
+      "endMs": 19248,
+      "timestampMs": 19128,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 19328,
+      "endMs": 19408,
+      "timestampMs": 19368,
+      "confidence": null
+    },
+    {
+      "text": " wide",
+      "startMs": 19568,
+      "endMs": 19728,
+      "timestampMs": 19648,
+      "confidence": null
+    },
+    {
+      "text": " as",
+      "startMs": 19808,
+      "endMs": 19848,
+      "timestampMs": 19828,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 19888,
+      "endMs": 19968,
+      "timestampMs": 19928,
+      "confidence": null
+    },
+    {
+      "text": " small",
+      "startMs": 20048,
+      "endMs": 20288,
+      "timestampMs": 20168,
+      "confidence": null
+    },
+    {
+      "text": " plane",
+      "startMs": 20448,
+      "endMs": 20768,
+      "timestampMs": 20608,
+      "confidence": null
+    },
+    {
+      "text": " are",
+      "startMs": 20848,
+      "endMs": 20928,
+      "timestampMs": 20888,
+      "confidence": null
+    },
+    {
+      "text": " nesting",
+      "startMs": 21008,
+      "endMs": 21328,
+      "timestampMs": 21168,
+      "confidence": null
+    },
+    {
+      "text": " on",
+      "startMs": 21408,
+      "endMs": 21488,
+      "timestampMs": 21448,
+      "confidence": null
+    },
+    {
+      "text": " Big",
+      "startMs": 21568,
+      "endMs": 21728,
+      "timestampMs": 21648,
+      "confidence": null
+    },
+    {
+      "text": " Ben.",
+      "startMs": 21808,
+      "endMs": 22388,
+      "timestampMs": 22098,
+      "confidence": null
+    },
+    {
+      "text": " Farms",
+      "startMs": 22428,
+      "endMs": 22788,
+      "timestampMs": 22608,
+      "confidence": null
+    },
+    {
+      "text": " need",
+      "startMs": 22868,
+      "endMs": 22948,
+      "timestampMs": 22908,
+      "confidence": null
+    },
+    {
+      "text": " fences",
+      "startMs": 23028,
+      "endMs": 23508,
+      "timestampMs": 23268,
+      "confidence": null
+    },
+    {
+      "text": " ten",
+      "startMs": 23668,
+      "endMs": 23828,
+      "timestampMs": 23748,
+      "confidence": null
+    },
+    {
+      "text": " metres",
+      "startMs": 23908,
+      "endMs": 24148,
+      "timestampMs": 24028,
+      "confidence": null
+    },
+    {
+      "text": " high.",
+      "startMs": 24228,
+      "endMs": 24847,
+      "timestampMs": 24537,
+      "confidence": null
+    },
+    {
+      "text": " And",
+      "startMs": 24967,
+      "endMs": 25087,
+      "timestampMs": 25027,
+      "confidence": null
+    },
+    {
+      "text": " nobody",
+      "startMs": 25247,
+      "endMs": 25647,
+      "timestampMs": 25447,
+      "confidence": null
+    },
+    {
+      "text": " walks",
+      "startMs": 25727,
+      "endMs": 25967,
+      "timestampMs": 25847,
+      "confidence": null
+    },
+    {
+      "text": " home",
+      "startMs": 26047,
+      "endMs": 26127,
+      "timestampMs": 26087,
+      "confidence": null
+    },
+    {
+      "text": " alone",
+      "startMs": 26207,
+      "endMs": 26447,
+      "timestampMs": 26327,
+      "confidence": null
+    },
+    {
+      "text": " after",
+      "startMs": 26567,
+      "endMs": 26687,
+      "timestampMs": 26627,
+      "confidence": null
+    },
+    {
+      "text": " dark…",
+      "startMs": 26767,
+      "endMs": 27547,
+      "timestampMs": 27157,
+      "confidence": null
+    },
+    {
+      "text": " raptors",
+      "startMs": 27627,
+      "endMs": 28107,
+      "timestampMs": 27867,
+      "confidence": null
+    },
+    {
+      "text": " hunt",
+      "startMs": 28227,
+      "endMs": 28347,
+      "timestampMs": 28287,
+      "confidence": null
+    },
+    {
+      "text": " in",
+      "startMs": 28427,
+      "endMs": 28507,
+      "timestampMs": 28467,
+      "confidence": null
+    },
+    {
+      "text": " packs.",
+      "startMs": 28707,
+      "endMs": 29067,
+      "timestampMs": 28887,
+      "confidence": null
+    },
+    {
+      "text": " But",
+      "startMs": 29515,
+      "endMs": 29675,
+      "timestampMs": 29595,
+      "confidence": null
+    },
+    {
+      "text": " here's",
+      "startMs": 29915,
+      "endMs": 30155,
+      "timestampMs": 30035,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 30195,
+      "endMs": 30235,
+      "timestampMs": 30215,
+      "confidence": null
+    },
+    {
+      "text": " catch.",
+      "startMs": 30315,
+      "endMs": 30715,
+      "timestampMs": 30515,
+      "confidence": null
+    },
+    {
+      "text": " While",
+      "startMs": 30944,
+      "endMs": 31104,
+      "timestampMs": 31024,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs",
+      "startMs": 31184,
+      "endMs": 31744,
+      "timestampMs": 31464,
+      "confidence": null
+    },
+    {
+      "text": " ruled,",
+      "startMs": 31824,
+      "endMs": 32464,
+      "timestampMs": 32144,
+      "confidence": null
+    },
+    {
+      "text": " mammals",
+      "startMs": 32504,
+      "endMs": 32864,
+      "timestampMs": 32684,
+      "confidence": null
+    },
+    {
+      "text": " stayed",
+      "startMs": 32944,
+      "endMs": 33184,
+      "timestampMs": 33064,
+      "confidence": null
+    },
+    {
+      "text": " tiny",
+      "startMs": 33264,
+      "endMs": 33664,
+      "timestampMs": 33464,
+      "confidence": null
+    },
+    {
+      "text": " and",
+      "startMs": 33704,
+      "endMs": 33744,
+      "timestampMs": 33724,
+      "confidence": null
+    },
+    {
+      "text": " hid",
+      "startMs": 33824,
+      "endMs": 33984,
+      "timestampMs": 33904,
+      "confidence": null
+    },
+    {
+      "text": " underground.",
+      "startMs": 34104,
+      "endMs": 34759,
+      "timestampMs": 34431,
+      "confidence": null
+    },
+    {
+      "text": " Without",
+      "startMs": 34906,
+      "endMs": 35226,
+      "timestampMs": 35066,
+      "confidence": null
+    },
+    {
+      "text": " that",
+      "startMs": 35306,
+      "endMs": 35386,
+      "timestampMs": 35346,
+      "confidence": null
+    },
+    {
+      "text": " asteroid…",
+      "startMs": 35546,
+      "endMs": 36263,
+      "timestampMs": 35904,
+      "confidence": null
+    },
+    {
+      "text": " humans",
+      "startMs": 36383,
+      "endMs": 36663,
+      "timestampMs": 36523,
+      "confidence": null
+    },
+    {
+      "text": " might",
+      "startMs": 36743,
+      "endMs": 36903,
+      "timestampMs": 36823,
+      "confidence": null
+    },
+    {
+      "text": " never",
+      "startMs": 37063,
+      "endMs": 37303,
+      "timestampMs": 37183,
+      "confidence": null
+    },
+    {
+      "text": " have",
+      "startMs": 37383,
+      "endMs": 37463,
+      "timestampMs": 37423,
+      "confidence": null
+    },
+    {
+      "text": " existed.",
+      "startMs": 37543,
+      "endMs": 38179,
+      "timestampMs": 37861,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 38359,
+      "endMs": 38439,
+      "timestampMs": 38399,
+      "confidence": null
+    },
+    {
+      "text": " cities.",
+      "startMs": 38599,
+      "endMs": 39199,
+      "timestampMs": 38899,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 39319,
+      "endMs": 39399,
+      "timestampMs": 39359,
+      "confidence": null
+    },
+    {
+      "text": " phones.",
+      "startMs": 39559,
+      "endMs": 40119,
+      "timestampMs": 39839,
+      "confidence": null
+    },
+    {
+      "text": " No",
+      "startMs": 40439,
+      "endMs": 40599,
+      "timestampMs": 40519,
+      "confidence": null
+    },
+    {
+      "text": " you.",
+      "startMs": 40679,
+      "endMs": 40999,
+      "timestampMs": 40839,
+      "confidence": null
+    },
+    {
+      "text": " Just",
+      "startMs": 41479,
+      "endMs": 41639,
+      "timestampMs": 41559,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs…",
+      "startMs": 41719,
+      "endMs": 42665,
+      "timestampMs": 42192,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 42705,
+      "endMs": 42745,
+      "timestampMs": 42725,
+      "confidence": null
+    },
+    {
+      "text": " another",
+      "startMs": 42825,
+      "endMs": 43145,
+      "timestampMs": 42985,
+      "confidence": null
+    },
+    {
+      "text": " sixty-six",
+      "startMs": 43385,
+      "endMs": 43945,
+      "timestampMs": 43665,
+      "confidence": null
+    },
+    {
+      "text": " million",
+      "startMs": 44185,
+      "endMs": 44505,
+      "timestampMs": 44345,
+      "confidence": null
+    },
+    {
+      "text": " years.",
+      "startMs": 44585,
+      "endMs": 44985,
+      "timestampMs": 44785,
+      "confidence": null
+    },
+    {
+      "text": " Then",
+      "startMs": 45400,
+      "endMs": 45560,
+      "timestampMs": 45480,
+      "confidence": null
+    },
+    {
+      "text": " again…",
+      "startMs": 45760,
+      "endMs": 46360,
+      "timestampMs": 46060,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs",
+      "startMs": 46480,
+      "endMs": 46920,
+      "timestampMs": 46700,
+      "confidence": null
+    },
+    {
+      "text": " never",
+      "startMs": 47080,
+      "endMs": 47320,
+      "timestampMs": 47200,
+      "confidence": null
+    },
+    {
+      "text": " fully",
+      "startMs": 47480,
+      "endMs": 47720,
+      "timestampMs": 47600,
+      "confidence": null
+    },
+    {
+      "text": " left.",
+      "startMs": 47800,
+      "endMs": 48275,
+      "timestampMs": 48038,
+      "confidence": null
+    },
+    {
+      "text": " Birds",
+      "startMs": 48459,
+      "endMs": 48859,
+      "timestampMs": 48659,
+      "confidence": null
+    },
+    {
+      "text": " ARE",
+      "startMs": 49019,
+      "endMs": 49259,
+      "timestampMs": 49139,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs.",
+      "startMs": 49379,
+      "endMs": 50122,
+      "timestampMs": 49751,
+      "confidence": null
+    },
+    {
+      "text": " That",
+      "startMs": 50308,
+      "endMs": 50468,
+      "timestampMs": 50388,
+      "confidence": null
+    },
+    {
+      "text": " pigeon",
+      "startMs": 50508,
+      "endMs": 50788,
+      "timestampMs": 50648,
+      "confidence": null
+    },
+    {
+      "text": " outside",
+      "startMs": 50948,
+      "endMs": 51108,
+      "timestampMs": 51028,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 51148,
+      "endMs": 51188,
+      "timestampMs": 51168,
+      "confidence": null
+    },
+    {
+      "text": " window?",
+      "startMs": 51268,
+      "endMs": 51777,
+      "timestampMs": 51523,
+      "confidence": null
+    },
+    {
+      "text": " A",
+      "startMs": 51913,
+      "endMs": 51993,
+      "timestampMs": 51953,
+      "confidence": null
+    },
+    {
+      "text": " distant",
+      "startMs": 52073,
+      "endMs": 52393,
+      "timestampMs": 52233,
+      "confidence": null
+    },
+    {
+      "text": " cousin",
+      "startMs": 52473,
+      "endMs": 52713,
+      "timestampMs": 52593,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 52793,
+      "endMs": 52873,
+      "timestampMs": 52833,
+      "confidence": null
+    },
+    {
+      "text": " the",
+      "startMs": 52913,
+      "endMs": 52953,
+      "timestampMs": 52933,
+      "confidence": null
+    },
+    {
+      "text": " T-rex.",
+      "startMs": 53033,
+      "endMs": 53808,
+      "timestampMs": 53420,
+      "confidence": null
+    },
+    {
+      "text": " So…",
+      "startMs": 54128,
+      "endMs": 54768,
+      "timestampMs": 54448,
+      "confidence": null
+    },
+    {
+      "text": " would",
+      "startMs": 54888,
+      "endMs": 55008,
+      "timestampMs": 54948,
+      "confidence": null
+    },
+    {
+      "text": " you",
+      "startMs": 55088,
+      "endMs": 55168,
+      "timestampMs": 55128,
+      "confidence": null
+    },
+    {
+      "text": " give",
+      "startMs": 55248,
+      "endMs": 55328,
+      "timestampMs": 55288,
+      "confidence": null
+    },
+    {
+      "text": " up",
+      "startMs": 55408,
+      "endMs": 55488,
+      "timestampMs": 55448,
+      "confidence": null
+    },
+    {
+      "text": " your",
+      "startMs": 55608,
+      "endMs": 55728,
+      "timestampMs": 55668,
+      "confidence": null
+    },
+    {
+      "text": " whole",
+      "startMs": 55808,
+      "endMs": 56048,
+      "timestampMs": 55928,
+      "confidence": null
+    },
+    {
+      "text": " existence",
+      "startMs": 56128,
+      "endMs": 56688,
+      "timestampMs": 56408,
+      "confidence": null
+    },
+    {
+      "text": " for",
+      "startMs": 56768,
+      "endMs": 56848,
+      "timestampMs": 56808,
+      "confidence": null
+    },
+    {
+      "text": " a",
+      "startMs": 56928,
+      "endMs": 57008,
+      "timestampMs": 56968,
+      "confidence": null
+    },
+    {
+      "text": " world",
+      "startMs": 57088,
+      "endMs": 57408,
+      "timestampMs": 57248,
+      "confidence": null
+    },
+    {
+      "text": " full",
+      "startMs": 57488,
+      "endMs": 57728,
+      "timestampMs": 57608,
+      "confidence": null
+    },
+    {
+      "text": " of",
+      "startMs": 57808,
+      "endMs": 57848,
+      "timestampMs": 57828,
+      "confidence": null
+    },
+    {
+      "text": " dinosaurs?",
+      "startMs": 57888,
+      "endMs": 58928,
+      "timestampMs": 58408,
+      "confidence": null
+    }
+  ]
+}
